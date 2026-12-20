@@ -1,0 +1,48 @@
+name: weekly-ad-intel
+on:
+  schedule:
+    - cron: "0 2 * * 1"        # 每周一 02:00 UTC
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [templates/**, pipeline/build_site.py, config/**]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: weekly
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Fetch + normalize + match + media + annotate + site
+        if: github.event_name != 'push'
+        env:
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: make all
+      - name: Rebuild site only
+        if: github.event_name == 'push'
+        run: make site
+      - run: make test
+      - name: Commit data snapshot
+        if: github.event_name != 'push'
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "data: weekly snapshot ${{ github.run_started_at }}"
+          file_pattern: data/** site/**
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - id: deploy
+        uses: actions/deploy-pages@v4

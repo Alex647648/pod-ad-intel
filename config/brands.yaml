@@ -1,0 +1,120 @@
+# 对标品牌名单。加一个品牌只需加一条；meta_page_id 可留空，用 domain 查。
+brands:
+  - name: "Pawfect House"
+    category: "家庭礼品铺量"
+    domain: pawfecthouse.com
+    admanage_slug: the-pawfect-house-family-gift
+    meta_page_id: "104247294997243"
+  - name: "Macorner"
+    category: "家庭礼品铺量"
+    domain: macorner.co
+    admanage_slug: macorner
+    meta_page_id: "1559827794330303"
+  - name: "TrendingCustom"
+    category: "家庭礼品"
+    domain: trendingcustom.com
+    admanage_slug: personalized-family-gifts
+    meta_page_id: "1562252470694113"
+  - name: "Pet Printed"
+    category: "宠物照片礼品"
+    domain: pet-printed.com
+    admanage_slug: pet-printed-101532993053203
+    meta_page_id: "101532993053203"
+  - name: "Fiestas of Pet Lover"
+    category: "宠物照片礼品"
+    domain: petfiestas.com
+    admanage_slug: fiestas-of-pet-lover
+    meta_page_id: "385623261306063"
+  - name: "ByHeart Jewelry"
+    category: "宠物主题首饰"
+    domain: byheartjewelry.com
+    admanage_slug: byheart-jewelry
+    meta_page_id: "103902492808892"
+  - name: "ChappyWrap"
+    category: "绣名毛毯"
+    domain: chappywrap.com
+    admanage_slug: chappywrap
+    meta_page_id: "319885057656"
+  - name: "GiftSong"
+    category: "定制歌曲"
+    domain: giftsong.ai
+    admanage_slug: giftsong
+    meta_page_id: "629884636867229"
+  - name: "Crown & Paw"
+    category: "宠物肖像"
+    domain: crownandpaw.com
+    admanage_slug: crown-and-paw
+    meta_page_id: "549714382218113"
+  - name: "The Night Sky"
+    category: "星图"
+    domain: thenightsky.com
+    admanage_slug: the-night-sky
+    meta_page_id: "1498422623510969"
+  - name: "Mapiful"
+    category: "街道地图海报"
+    domain: mapiful.com
+    admanage_slug: mapiful
+    meta_page_id: "1483070478613068"
+  - name: "Artifact Uprising"
+    category: "照片书"
+    domain: artifactuprising.com
+    admanage_slug: artifact-uprising
+    meta_page_id: "365955500127580"
+  - name: "Cuddle Clones"
+    category: "宠物毛绒复刻"
+    domain: cuddleclones.com
+    admanage_slug: cuddle-clones
+    meta_page_id: "159786040742961"
+  - name: "Mixtiles"
+    category: "照片墙饰"
+    domain: mixtiles.com
+    admanage_slug: mixtiles
+    meta_page_id: "809772659057569"
+  - name: "West & Willow"
+    category: "宠物肖像"
+    domain: westandwillow.com
+    admanage_slug: west-and-willow
+    meta_page_id: "101676114584040"
+  - name: "MYKA"
+    category: "定制首饰"
+    domain: myka.com
+    admanage_slug: myka
+    meta_page_id: "112619474984407"
+  - name: "Oak and Luna"
+    category: "定制首饰"
+    domain: oakandluna.com
+    admanage_slug: oak-and-luna
+    meta_page_id: "755782481282515"
+  - name: "Made by Mary"
+    category: "定制首饰"
+    domain: madebymary.com
+    admanage_slug: made-by-mary
+    meta_page_id: "365892133521300"
+  - name: "Displate"
+    category: "金属海报"
+    domain: displate.com
+    admanage_slug: displate
+    meta_page_id: "623375534361141"
+  - name: "Desenio"
+    category: "墙艺海报"
+    domain: desenio.co.uk
+    admanage_slug: desenio
+    meta_page_id: "144873565563070"
+  - name: "Orbital Clothing"
+    category: "服饰"
+    domain: orbitalclothing.com
+    admanage_slug: ""
+    meta_page_id: ""
+    note: "AdManage 未收录"
+
+limits:
+  meta_pages_per_brand: 4        # Meta 广告库每品牌翻页数（首页 30 条，后续每页 10 条）
+  media_max_mb_per_run: 300
+  annotate_min_confidence: 0.6   # 低于此置信度的标注进入 review.csv
+  raw_retention_weeks: 26
+media:
+  download_videos: true          # false 则只下载缩略图
+  allowed_hosts: [thumbnail2.admanage.ai, files.adscan.ai, media.adscan.ai]
+site:
+  include_videos: false          # 公开站点默认只放缩略图，视频跳转原文件
+  title: "POD对标品牌广告素材浏览看板"

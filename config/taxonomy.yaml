@@ -1,0 +1,206 @@
+# 标注分类体系：LLM 标注与人工复核共用。改类别走 PR。
+mechanisms:
+  - name: "身份认同"
+    seed_count: 23
+    examples:
+      - "Show off your love for your furry friend with these unique cat face joggers 🐱❤ Order here 👉 pawfecthouse.com/TKN-PSP-MQ7"
+      - "Family plaque for Dad, Father's Day and sports fans"
+  - name: "送礼焦虑解除"
+    seed_count: 21
+    examples:
+      - "Perfect personalized gift for family ❤ Order here 👉 pawfecthouse.com/AC-M006 US & International shipping✈ #gifts #person"
+      - "Gift for kids, shipped from the US"
+  - name: "价格锚定"
+    seed_count: 17
+    examples:
+      - "Perfect as a thoughtful gift — or a little something just for you ✨ Enjoy 20% OFF for a limited time 🎁"
+      - "A style made for gifting, just added to sale! Enjoy 20% off Harborview Herringbone Cranberry."
+  - name: "哀伤疗愈"
+    seed_count: 15
+    examples:
+      - "Remembrance ornament for lost loved ones"
+      - "Now you can honor your loved ones on a personalized doormat."
+  - name: "怀旧记忆"
+    seed_count: 14
+    examples:
+      - "🖼️💖 Turn your cherished photo into a heartfelt token for your ride-or-die. This watercolor art jewelry dish"
+      - "Still talking about the trips you and your husband took together? Turn the places you've visited into a cozy blanket"
+  - name: "情感承诺"
+    seed_count: 14
+    examples:
+      - "Whether it's for his travels or daily routine, this personalized leather bag becomes a constant reminder of your love."
+      - "Heirloom Quality, From Our Family To Yours. The Softest Blanket, Made For A Lifetime"
+  - name: "幽默自嘲"
+    seed_count: 13
+    examples:
+      - "Father figure vibes, no dad bod excuses 😏💙 #macorner #funnygift #personalizedgift"
+      - "Can't stop laughing at this adorable couple's elf ornament! Get yours now! 😂🎄"
+  - name: "损失厌恶/截止"
+    seed_count: 12
+    examples:
+      - "Keepsake for couples, shipped worldwide, holiday deadline"
+      - "Father's Day is just around the corner, and it's time to shower your old man with some love!"
+  - name: "家庭纽带"
+    seed_count: 12
+    examples:
+      - "Grandparent gift celebrating bonds with grandkids"
+      - "Family mug gift for mothers and grandmothers"
+  - name: "审美认同"
+    seed_count: 12
+    examples:
+      - "Simple, Timeless, And Available in Both Classic and Seasonal Colors"
+      - "A Moment in Silver & Gold"
+  - name: "低决策成本"
+    seed_count: 11
+    examples:
+      - "Great personalized items for family ❤ Order here 👉 pawfecthouse.com/SSL-TH006 US & International shipping✈️"
+      - "Amazing personalized blanket for family ❤ Order here 👉 pawfecthouse.com/BK-L026 US & International shipping✈️"
+  - name: "人生节点"
+    seed_count: 10
+    examples:
+      - "Your daughter has a tiny new stocking to hang this Christmas 🥹 Give her an ornament with that little stocking"
+      - "Grandma, how is your granddaughter a senior already? 🎓 Celebrate the young woman she's becoming"
+  - name: "省力承诺"
+    seed_count: 9
+    examples:
+      - "—"
+      - "—"
+  - name: "归属感"
+    seed_count: 8
+    examples:
+      - "Show your squad how much they mean! Everyone gets a piece! 🧩💞 #necklace #friendshipgoals"
+      - "Our names, a piece for each of us. However far apart we live, we still fit together. 🤍"
+  - name: "社会证明"
+    seed_count: 7
+    examples:
+      - "⭐️ Trusted by 30,000+ Gift Givers ⭐️ You can't wrap up 15 years of memories. But now you can put them in a song."
+      - "💖 You've captured your special moment - now wear it forever! Our custom star map jewellery, crafted with precious metals"
+  - name: "情感替代"
+    seed_count: 5
+    examples:
+      - "A blanket that hugs you back! 🐱💤 Capture your pet's cutest photo on a soft fleece blanket."
+      - "同上文案视频版"
+  - name: "掌控感"
+    seed_count: 4
+    examples:
+      - "Create your own personalized wine glass with your pet's photo."
+      - "🐾 Recognize that face? Upload a photo of your dog and we'll turn it into a portrait on a whiskey bottle"
+  - name: "从众"
+    seed_count: 4
+    examples:
+      - "Now you can honour your furry friend on a mug."
+      - "—"
+  - name: "拟人化情感"
+    seed_count: 4
+    examples:
+      - "“Dear dog dad,” 🎄 The Christmas gift where the dog writes the card: a heartfelt note on a mug"
+      - "Some cats already carry themselves like they're waiting for tea service."
+  - name: "新奇感"
+    seed_count: 4
+    examples:
+      - "The gift every pet lover will adore! 🐾😍 Your dog or cat peeks through the wall of the mug with a lifelike 3D effect."
+      - "Cute Santa hat sketch style. 🎄😍"
+  - name: "情感投射"
+    seed_count: 4
+    examples:
+      - "You were thinking of someone special, weren't you? ✍️ A name, a secret word, or the initials of those who matter most."
+      - "A few years ago, two people met in oregon and had absolutely no idea what was about to unfold,"
+  - name: "信任修复"
+    seed_count: 4
+    examples:
+      - "“Looks like cheap social media jewellery” — that's exactly what I thought. Then I tried it ✨"
+      - "—"
+  - name: "风险消除"
+    seed_count: 4
+    examples:
+      - "The PAW-fect way to show off your pet! 🐾 Unlimited Revisions 🐾 Free Previews"
+      - "—"
+  - name: "好奇"
+    seed_count: 4
+    examples:
+      - "This might be the most personal thing you'll ever hang on your wall 👀"
+      - "—"
+  - name: "自我提升"
+    seed_count: 3
+    examples:
+      - "A cat this majestic was never meant to stay as a tiny thumbnail in your camera roll. 🍵🐾"
+      - "—"
+  - name: "独一无二"
+    seed_count: 2
+    examples:
+      - "The perfect gift for dog lovers. A unique masterpiece of your own dog."
+      - "There are millions of necklaces online. None of them are like yours."
+  - name: "自我觉察"
+    seed_count: 2
+    examples:
+      - "You've seen the hidden photo necklaces by now. Maybe three different ones scrolled past you this week."
+      - "Your camera roll already proves who really runs the house. 🐾🖤"
+  - name: "理性背书"
+    seed_count: 2
+    examples:
+      - "Soft, durable, and machine washable, a ChappyWrap is a holiday gift that will be loved long after the season."
+      - "Five reasons to try Mapiful: 💖Turn your favorite memory into a timeless piece of art."
+  - name: "道德许可"
+    seed_count: 2
+    examples:
+      - "Crown & Paw Truly Care About Animal Welfare, We've Donated Over $250,000 To Non-Profits"
+      - "—"
+  - name: "拥有想象"
+    seed_count: 2
+    examples:
+      - "—"
+      - "—"
+  - name: "异议预判"
+    seed_count: 2
+    examples:
+      - "—"
+      - "—"
+  - name: "互惠/感恩"
+    seed_count: 1
+    examples:
+      - "Your nail tech has been making your nails look amazing all year 💕 Give her a Christmas tree made of nail designs"
+  - name: "节日仪式"
+    seed_count: 1
+    examples:
+      - "🎅 “Santa, all I want is my dog on a blanket!” 🐾Make it happen with a Custom Pet Portrait Christmas Blanket!"
+  - name: "权威/从众"
+    seed_count: 1
+    examples:
+      - "—"
+hook_types:  # 前 30 个高频类型；其余归入“其他”
+  - "问句"
+  - "折扣"
+  - "产品直给"
+  - "社会证明"
+  - "纪念"
+  - "哀伤"
+  - "幽默"
+  - "里程碑"
+  - "送礼直给"
+  - "全员送礼"
+  - "年度大促"
+  - "母亲节"
+  - "拟人温暖"
+  - "节日问句"
+  - "宣言"
+  - "搜索词式"
+  - "传家"
+  - "生日"
+  - "金句"
+  - "流程"
+  - "代际幽默"
+  - "婚礼"
+  - "三步"
+  - "本地化"
+  - "反应"
+  - "父亲节"
+  - "贺卡"
+  - "氛围"
+  - "系列"
+  - "年度仪式"
+  - "其他"
+
+formats: [视频, 图片, 目录, 轮播]
+metrics:
+  effect_proxy: "投放天数 + 变体数（AdManage）；Meta 不公开单条花费与转化"
+  brand_level_only: [触达, 地区占比, 性别占比, 年龄段]
