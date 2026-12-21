@@ -512,7 +512,7 @@ dash.calc('brand_mech', { title: '品牌主打机制', description: '每个品�
     const tx = document.createElement('div'); tx.className = 'tx cl'; const body = a['文案摘录（原文）'] && a['文案摘录（原文）'] !== '—' ? a['文案摘录（原文）'] : (a['关键台词'] && a['关键台词'] !== '—' ? a['关键台词'] : a['标题或钩子']); tx.textContent = body; tx.title = '点击展开'; tx.addEventListener('click', () => tx.classList.toggle('cl')); c.append(tx);
     const md = document.createElement('div'); md.className = 'md';
     const fmt = document.createElement('span'); fmt.className = 'fmt'; fmt.textContent = a['素材形式']; md.append(fmt);
-    const thumb = /^(https:\/\/|\/_blob\/|media\/)/.test(a['缩略图'] || '') ? a['缩略图'] : '';
+    const thumb = /^(https:\/\/|\/_blob\/|media\/|data:image\/)/.test(a['缩略图'] || '') ? a['缩略图'] : '';
     const vid = /^(https:\/\/|\/_blob\/|media\/)/.test(a['视频'] || '') ? a['视频'] : '';
     if (thumb || vid) {
       md.classList.add('has');

@@ -1,5 +1,5 @@
 /* pod-ad-intel service worker: media cache-first (immutable), data/page stale-while-revalidate */
-const VER = '2026-12-21-a0895c4b';
+const VER = '2026-12-21-6d295b36';
 const C_MEDIA = 'pai-media-v1', C_PAGE = 'pai-page-' + VER;
 self.addEventListener('install', (e) => { self.skipWaiting(); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('pai-page-') && k !== C_PAGE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
