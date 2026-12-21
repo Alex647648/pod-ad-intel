@@ -5,7 +5,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: [templates/**, pipeline/**, config/**, data/raw/**]
+    paths: [templates/**, pipeline/**, config/**, data/raw/**, .github/workflows/**]
 permissions:
   contents: write
   pages: write
