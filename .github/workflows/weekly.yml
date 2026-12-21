@@ -32,7 +32,15 @@ jobs:
         env:
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: make all
+        run: |
+          if [ -z "$FIRECRAWL_API_KEY" ]; then
+            echo "::warning::FIRECRAWL_API_KEY 未设置：跳过抓取，只用现有数据刷新媒体和站点"
+            make refresh
+          else
+            make fetch normalize match media
+            if [ -n "$ANTHROPIC_API_KEY" ]; then make annotate; else echo "::warning::ANTHROPIC_API_KEY 未设置：跳过自动标注"; fi
+            make site
+          fi
       - name: Refresh media + site (no secrets needed)
         if: github.event_name == 'push'
         run: make refresh
