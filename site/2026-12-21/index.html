@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>POD对标品牌广告素材浏览看板</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="claude:search" content="美国 POD 对标品牌 Meta 广告素材浏览看板：21 个个性化礼品品牌 503 条广告，按 Facebook 信息流卡片展示，可筛选品牌、形式、心理机制，卡片内播放视频，悬停查看投放数据；附品牌投放概览（在投/累计、触达地区与人群、每月新增、标题与落地页）。静态公开版（轻量：视频跳转原始文件），无需登录。">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<style>
+:root{--font-anthropic-sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;--font-anthropic-serif:Georgia,"Songti SC",serif;
+--color-bg:#f7f6f3;--color-panel:#ffffff;--color-fg:#1f1f1c;--color-fg-muted:#6b6a65;--color-border-line:#e3e1db;--color-bad:#b3261e;
+--cds-text-primary:#1f1f1c;--cds-text-secondary:#6b6a65;--cds-border:#dcd9d2;--cds-surface-popover:#ffffff;--cds-shadow-popover:0 8px 24px rgba(0,0,0,.12);--cds-chart-reference-tint:#f1efe9;--cds-chart-grid:#e6e4de;--cds-chart-axis:#8a8880;--cds-chart-muted:#c9c6bd;
+--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:20px;--cds-gap-xl:28px;--cds-pad-lg:16px;--cds-radius:10px;
+--cds-font-size-caption:12px;--cds-font-size-body:14px;--cds-font-size-heading:16px;--cds-font-size-title:26px;--cds-font-weight-medium:600}
+@media (prefers-color-scheme: dark){:root{--color-bg:#1b1b1a;--color-panel:#262624;--color-fg:#f0efea;--color-fg-muted:#a3a19a;--color-border-line:#3a3936;--cds-text-primary:#f0efea;--cds-text-secondary:#a3a19a;--cds-border:#44433f;--cds-surface-popover:#2d2d2b;--cds-shadow-popover:0 8px 24px rgba(0,0,0,.5);--cds-chart-reference-tint:#30302d;--cds-chart-grid:#3a3936;--cds-chart-axis:#8a8880;--cds-chart-muted:#55544f}}
+html,body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(--font-anthropic-sans)}
+.page{max-width:1480px;margin:0 auto;padding:24px 20px 60px}
+.dash-select{font:inherit;font-size:12px;padding:6px 8px;border:1px solid var(--color-border-line);border-radius:10px;background:var(--color-bg);color:var(--color-fg)}
+.dash-skeleton{opacity:.5}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--color-fg-muted);margin-bottom:16px}
+.topbar a{color:inherit}
+</style>
+<script>
+window.dash = (function () {
+  const sets = {}; const calcs = {}; const draws = {}; let params = {}; let loaded = false; const cache = {};
+  const colors = ['#1877F2', '#E4405F', '#F7B928', '#45BD62', '#8A3AB9', '#00A4EF', '#FF6F3C', '#2D6A4F'];
+  function data(id) {
+    if (sets[id]) return { status: 'ok', data: sets[id], columns: Object.keys(sets[id][0] || {}) };
+    if (calcs[id]) { if (!(id in cache)) { const c = calcs[id]; cache[id] = c.fn(...c.inputs.map((i) => data(i).data)); } return { status: 'ok', data: cache[id] }; }
+    return { status: loaded ? 'missing' : 'loading', data: [] };
+  }
+  function runAll() { for (const k in cache) delete cache[k]; Object.keys(draws).forEach((n) => draw(n)); }
+  function draw(name, fn) {
+    if (fn) { draws[name] = typeof fn === 'function' ? { update: fn } : fn; if (loaded) draw(name); return; }
+    const d = draws[name]; if (!d) return;
+    document.querySelectorAll('[data-draw="' + name + '"]').forEach((el) => {
+      try { if (d.mount && !el._made) { el._made = d.mount(el) || {}; } d.update(el, el._made); } catch (e) { console.error(name, e); }
+    });
+  }
+  return { data, draw, colors, params: () => params, setParams: (p) => { params = Object.assign({}, params); for (const k in p) { if (p[k] == null) delete params[k]; else params[k] = p[k]; } runAll(); }, resetParams: () => { params = {}; runAll(); }, calc: (id, o) => { calcs[id] = o; }, onData: (fn) => fn(), setLink: () => {}, refresh: () => {},
+    _load: (obj) => { Object.assign(sets, obj); loaded = true; runAll(); } };
+})();
+let _resizeT; addEventListener('resize', () => { clearTimeout(_resizeT); _resizeT = setTimeout(() => dash.setParams({}), 150); });
+</script>
+<link rel="preconnect" href="https://files.adscan.ai"><link rel="preconnect" href="https://thumbnail2.admanage.ai">
+<style>
+#boot{position:fixed;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#1877F2,#8A3AB9);transform-origin:left;animation:bootbar 1.4s ease-in-out infinite;z-index:99}
+@keyframes bootbar{0%{transform:scaleX(.05)}50%{transform:scaleX(.7)}100%{transform:scaleX(.05);transform-origin:right}}
+#boot-msg{position:fixed;top:8px;right:12px;font-size:12px;color:var(--color-fg-muted);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:8px;padding:4px 10px;z-index:99}
+</style>
+</head><body><div id="boot"></div><div id="boot-msg">正在加载数据…</div><div class="page">
+<div class="topbar"><span>数据截至 2026-12-21 · 来源：AdManage（Meta 广告库索引）、Meta 广告库（Adyntel）· 静态公开版（轻量：视频跳转原始文件）</span><span><a href="https://admanage.ai/ad-library" target="_blank" rel="noopener">AdManage</a> · <a href="https://www.facebook.com/ads/library/" target="_blank" rel="noopener">Meta Ad Library</a></span></div>
+<style>
+.adx{display:flex;flex-direction:column;gap:var(--cds-gap-xl);font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.adx h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.adx h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-xs)}
+.adx .sub{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0 0 var(--cds-gap-md)}
+.adx .lead{font-size:var(--cds-font-size-body);line-height:1.6;margin:var(--cds-gap-sm) 0 0;max-width:72ch}
+.adx .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--cds-gap-md)}
+.adx .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0}
+.adx .kpi .lab{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.adx .kpi .val{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;margin-top:var(--cds-gap-xs)}
+.adx .kpi .note{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:var(--cds-gap-xs)}
+.adx .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:var(--cds-gap-lg)}
+.adx .chart{position:relative;min-height:200px}
+.adx .chart svg{display:block;overflow:visible}
+.adx .lab-t,.adx .val-t{font-size:var(--cds-font-size-caption);fill:var(--cds-text-secondary)}
+.adx .val-t{font-variant-numeric:tabular-nums}
+.adx .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 8px;font-size:var(--cds-font-size-caption);line-height:1.45;max-width:280px;z-index:5}
+.adx .tip div:first-child{font-weight:var(--cds-font-weight-medium)}
+.adx .tip div+div{color:var(--cds-text-secondary)}
+.adx .legend{display:flex;gap:var(--cds-gap-md);flex-wrap:wrap;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-bottom:var(--cds-gap-sm)}
+.adx .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.adx .filters{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm);align-items:center;margin-bottom:var(--cds-gap-md)}
+.adx .filters input{font:inherit;font-size:var(--cds-font-size-caption);padding:6px 8px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-bg);color:var(--color-fg);min-width:160px}
+.adx .muted{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.adx .err{color:var(--color-bad);font-size:var(--cds-font-size-caption)}
+/* feed */
+.adx .feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:var(--cds-gap-lg)}
+.adx .ad{content-visibility:auto;contain-intrinsic-size:300px 560px;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;font-size:13px;line-height:1.4}
+.adx .ad .hd{display:flex;align-items:center;gap:10px;padding:10px 12px 6px}
+.adx .ad .av{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600;color:#fff;font-size:14px;flex:none}
+.adx .ad .pg{font-weight:600;font-size:13px}
+.adx .ad .sp{font-size:11.5px;color:var(--color-fg-muted)}
+.adx .ad .tx{padding:0 12px 8px;white-space:pre-wrap;word-break:break-word;color:var(--color-fg)}
+.adx .ad .tx.cl{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.adx .ad .md{position:relative;background:var(--cds-chart-reference-tint);border-top:1px solid var(--color-border-line);border-bottom:1px solid var(--color-border-line);min-height:170px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px;text-align:center;gap:6px}
+.adx .ad .md .ic{width:44px;height:44px;border-radius:50%;background:var(--color-panel);border:1px solid var(--color-border-line);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:var(--color-fg-muted)}
+.adx .ad .md .sc{font-size:12px;color:var(--color-fg-muted);max-width:28ch}
+.adx .ad .md .ql{font-size:12.5px;color:var(--color-fg);font-style:italic;max-width:30ch}
+.adx .ad .md.has{padding:0;min-height:240px;background:#000;display:block}
+.adx .ad .md.has.ld{background:linear-gradient(100deg,#1c1c1c 30%,#2a2a2a 50%,#1c1c1c 70%);background-size:200% 100%;animation:shim 1.2s linear infinite}
+@keyframes shim{to{background-position:-200% 0}}
+.adx .ad .md .th{opacity:0;transition:opacity .25s}
+.adx .ad .md .th.in{opacity:1}
+.adx .ad .md .spin{position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;border:3px solid rgba(255,255,255,.25);border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.adx .ad .md .vmsg{position:absolute;left:8px;right:8px;bottom:8px;font-size:11px;color:#fff;background:rgba(0,0,0,.6);border-radius:6px;padding:4px 8px;text-align:center}
+.adx .ad .md .vmsg a{color:#fff}
+.adx .ad .md a.nomedia{color:var(--color-fg);text-decoration:none}
+.adx .ad .md a.nomedia:hover{text-decoration:underline}
+.adx .chip.src-tag{opacity:.8}
+.adx .ad .md .nomedia{font-size:10.5px;color:var(--color-fg-muted);border:1px dashed var(--color-border-line);border-radius:4px;padding:2px 6px}
+.adx .sentinel{height:1px}
+.adx .ad .md .th{display:block;width:100%;max-height:420px;object-fit:contain;background:#000}
+.adx .ad .md .vd{display:block;width:100%;max-height:420px;min-height:170px;background:#000}
+.adx .ad .md a.play{display:flex;align-items:center;justify-content:center;text-decoration:none}
+.adx .ad .md .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:22px;cursor:pointer}
+.adx .ad .md .play:hover{background:rgba(0,0,0,.75)}
+.adx .ad .md .fmt{position:absolute;top:8px;left:8px;font-size:10.5px;padding:2px 6px;border-radius:4px;background:var(--color-panel);border:1px solid var(--color-border-line);color:var(--color-fg-muted)}
+.adx .ad .ft{display:flex;align-items:center;gap:10px;padding:8px 12px;background:var(--color-bg)}
+.adx .ad .ft .dm{font-size:11px;color:var(--color-fg-muted);text-transform:uppercase;letter-spacing:.02em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.adx .ad .ft .hl{font-weight:600;font-size:13px;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.adx .ad .ft .l{flex:1;min-width:0}
+.adx .ad .ft a.cta{text-decoration:none;color:inherit}
+.adx .ad .ft a.cta:hover{background:var(--cds-chart-reference-tint)}
+.adx .ad .ft a.cta.home{border-style:dashed}
+.adx .ad .ft .cta{flex:none;font-size:12px;font-weight:600;padding:6px 10px;border-radius:6px;background:var(--color-panel);border:1px solid var(--color-border-line);white-space:nowrap}
+.adx .ad .meta{display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px 10px;border-top:1px solid var(--color-border-line);align-items:center}
+.adx .ad .chip{font-size:10.5px;padding:2px 7px;border-radius:999px;border:1px solid var(--color-border-line);color:var(--color-fg-muted)}
+.adx .ad .chip.m{border-color:transparent;color:var(--color-fg)}
+.adx .ad .src{margin-left:auto;font-size:11px}
+.adx .ad a{color:inherit}
+.adx .pop{position:absolute;z-index:9;width:min(360px,92vw);background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:10px;padding:12px 14px;font-size:12.5px;line-height:1.5;pointer-events:none;color:var(--color-fg)}
+.adx .pop h4{margin:0 0 6px;font-size:13px;font-weight:600}
+.adx .pop dl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:0}
+.adx .pop dt{color:var(--color-fg-muted);white-space:nowrap}
+.adx .pop dd{margin:0;word-break:break-word}
+.adx .pop .full{margin-top:8px;padding-top:8px;border-top:1px solid var(--color-border-line);color:var(--color-fg-muted);white-space:pre-wrap;max-height:160px;overflow:hidden}
+.adx .feed{position:relative}
+.adx .fx{display:grid;grid-template-columns:232px minmax(0,1fr);gap:var(--cds-gap-lg);align-items:start}
+@media (max-width:860px){.adx .fx{grid-template-columns:1fr}.adx .rail{position:static;max-height:200px;flex-direction:row;flex-wrap:wrap}.adx .rail button{width:auto}}
+.adx .rail{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto;display:flex;flex-direction:column;gap:3px;padding-right:4px}
+.adx .rail button{display:flex;align-items:center;gap:8px;width:100%;text-align:left;font:inherit;font-size:12.5px;padding:6px 9px;border-radius:8px;border:1px solid transparent;background:transparent;color:var(--color-fg);cursor:pointer}
+.adx .rail button:hover{background:var(--cds-chart-reference-tint)}
+.adx .rail button.on{background:var(--color-panel);border-color:var(--color-border-line);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.adx .rail .dot{width:10px;height:10px;border-radius:50%;flex:none}
+.adx .rail .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.adx .rail .ct{font-size:11px;color:var(--color-fg-muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.adx .rail .all{margin-bottom:4px;border-bottom:1px solid var(--color-border-line);padding-bottom:6px;border-radius:0}
+.adx .prof{background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:10px;padding:14px 16px;margin-bottom:var(--cds-gap-md)}
+.adx .prof .ph{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.adx .prof .ph .av{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600;color:#fff;font-size:16px;flex:none}
+.adx .prof .ph h3{margin:0;font-size:16px;font-weight:600}
+.adx .prof .ph .sub{margin:2px 0 0}
+.adx .prof .ph .lk{margin-left:auto;font-size:12px;display:flex;gap:10px;flex-wrap:wrap}
+.adx .prof .ph .lk a{color:var(--color-fg-muted)}
+.adx .prof .ps{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px 14px;margin-top:12px}
+.adx .prof .ps .lab{font-size:11px;color:var(--color-fg-muted)}
+.adx .prof .ps .val{font-family:var(--font-anthropic-serif);font-size:19px;font-variant-numeric:tabular-nums;margin-top:2px;line-height:1.2}
+.adx .prof .ps .val small{font-family:var(--font-anthropic-sans);font-size:11px;color:var(--color-fg-muted);margin-left:3px}
+.adx .prof .rows{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px 18px;margin-top:12px;font-size:12px}
+.adx .prof .rows .k{color:var(--color-fg-muted);margin-right:6px}
+.adx .prof .chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.adx .chip{font-size:10.5px;padding:2px 7px;border-radius:999px;border:1px solid var(--color-border-line);color:var(--color-fg-muted)}
+.adx .chip.m{border-color:transparent;color:var(--color-fg)}
+.adx .gh{grid-column:1/-1;display:flex;align-items:center;gap:10px;padding-top:10px;border-top:1px solid var(--color-border-line);margin-top:6px}
+.adx .gh:first-child{border-top:0;margin-top:0;padding-top:0}
+.adx .gh .av{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600;color:#fff;font-size:12px;flex:none}
+.adx .gh h3{margin:0;font-size:14px;font-weight:600}
+.adx .gh .ct{font-size:12px;color:var(--color-fg-muted)}
+.adx .gh button{margin-left:auto;font:inherit;font-size:12px;padding:4px 10px;border-radius:6px;border:1px solid var(--color-border-line);background:var(--color-panel);color:var(--color-fg);cursor:pointer}
+.adx .h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-xs)}
+.adx .tbl-wrap{overflow:auto;max-height:420px}
+.adx .tbl{width:100%;border-collapse:collapse;font-size:var(--cds-font-size-caption)}
+.adx .tbl th,.adx .tbl td{padding:6px 8px;text-align:left;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.adx .tbl td.num,.adx .tbl th.num{text-align:right;font-variant-numeric:tabular-nums}
+.adx .tbl td.wrap{white-space:normal;max-width:36ch}
+.adx .tbl tr.dim{opacity:.45}
+.adx details{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.7}
+.adx details summary{cursor:pointer;font-weight:var(--cds-font-weight-medium)}
+.adx .more{text-align:center;margin-top:var(--cds-gap-md)}
+.adx .more button{font:inherit;font-size:var(--cds-font-size-caption);padding:6px 14px;border-radius:var(--cds-radius);border:1px solid var(--color-border-line);background:var(--color-panel);color:var(--color-fg);cursor:pointer}
+@media print{.adx .ad .tx.cl{display:block;-webkit-line-clamp:unset}.adx .more{display:none}}
+</style>
+
+<div class="adx" data-read lang="zh-CN">
+  <header id="top">
+    <h1>POD对标品牌广告素材浏览看板</h1>
+    <p class="lead" id="takeaway">素材库共 <b data-draw="h-n" data-source="kpi" data-field="n" data-row="0" class="dash-skeleton">—</b> 组广告，来自 <b data-draw="h-b" data-source="kpi" data-field="brands" data-row="0" class="dash-skeleton">—</b> 个品牌。视频占 <b data-draw="h-v" data-source="kpi" data-field="video_share" data-row="0" class="dash-skeleton">—</b>%，最常见的心理机制是“<b data-draw="h-m" data-source="kpi" data-field="top_mech" data-row="0" class="dash-skeleton">—</b>”。下方信息流按 Facebook 广告卡片版式还原每条素材：主页、正文、素材区、标题、CTA 和落地域名。有 <b data-draw="h-media" data-source="kpi" data-field="with_media" data-row="0" class="dash-skeleton">—</b> 条带原始缩略图，其中 <b data-draw="h-video" data-source="kpi" data-field="with_video" data-row="0" class="dash-skeleton">—</b> 条可在卡片内直接播放视频（点击播放后才开始加载，滚出视野自动暂停）；没有媒体的用形式标签和画面描述代替（主要是 Motion 库来源，该库只提供分镜摘要）。</p>
+  </header>
+
+  <section class="kpis" id="kpis">
+    <div class="card kpi" id="k-n" data-embeddable><div class="lab">素材总数</div><div class="val" data-draw="k-n" data-source="kpi" data-field="n" data-row="0" class="dash-skeleton">—</div><div class="note">含 253 组标注素材与补充的原始广告</div></div>
+    <div class="card kpi" id="k-v" data-embeddable><div class="lab">视频占比</div><div class="val" data-draw="k-v" data-source="kpi" data-field="video_share" data-row="0" class="dash-skeleton">—</div><div class="note">百分比，按形式大类</div></div>
+    <div class="card kpi" id="k-d" data-embeddable><div class="lab">投放天数中位数</div><div class="val" data-draw="k-d" data-source="kpi" data-field="median_days" data-row="0" class="dash-skeleton">—</div><div class="note">仅有天数的素材（约半数）</div></div>
+    <div class="card kpi" id="k-max" data-embeddable><div class="lab">最长投放</div><div class="val" data-draw="k-max" data-source="kpi" data-field="max_days" data-row="0" class="dash-skeleton">—</div><div class="note">天；<span data-draw="k-maxb" data-source="kpi" data-field="max_brand" data-row="0">—</span></div></div>
+    <div class="card kpi" id="k-media" data-embeddable><div class="lab">有原始图片或视频</div><div class="val" data-draw="k-media" data-source="kpi" data-field="with_media" data-row="0" class="dash-skeleton">—</div><div class="note">其中可播放视频 <span data-draw="k-video" data-source="kpi" data-field="with_video" data-row="0">—</span> 条</div></div>
+  </section>
+
+  <section class="grid2" id="charts">
+    <div class="card" id="c-mech" data-embeddable>
+      <h2>心理机制分布</h2>
+      <p class="sub">仅统计人工标注的 253 组，每组只标一个主机制</p>
+      <div class="chart" data-draw="mech-bars" data-source="mech_dist"></div>
+    </div>
+    <div class="card" id="c-fmt" data-embeddable>
+      <h2>各品牌素材形式</h2>
+      <div class="legend"><span><i class="sw sw0"></i>视频</span><span><i class="sw sw1"></i>图片</span><span><i class="sw sw2"></i>目录/动态</span><span><i class="sw sw3"></i>轮播</span></div>
+      <div class="chart" data-draw="fmt-bars" data-source="fmt_brand"></div>
+    </div>
+  </section>
+
+  <section class="grid2" id="charts2">
+    <div class="card" id="c-days" data-embeddable>
+      <h2>投放最久的 15 条</h2>
+      <p class="sub">天数来自 AdManage；Motion 库的素材没有天数</p>
+      <div class="chart" data-draw="days-bars" data-source="top_days"></div>
+    </div>
+    <div class="card" id="c-media" data-embeddable>
+      <h2>各品牌原始媒体覆盖</h2>
+      <div class="legend"><span><i class="sw sw0"></i>有视频</span><span><i class="sw sw1"></i>仅图片</span><span><i class="sw sw2"></i>无媒体</span></div>
+      <div class="chart" data-draw="media-bars" data-source="media_brand"></div>
+    </div>
+    <div class="card" id="c-mb" data-embeddable>
+      <h2>品牌主打机制</h2>
+      <p class="sub">仅统计人工标注的 253 组</p>
+      <div class="chart" data-draw="mb-bars" data-source="brand_mech"></div>
+    </div>
+  </section>
+
+
+  <section class="card" id="brand-sec">
+    <h2>品牌投放数据（AdManage 对 Meta 广告库的汇总）</h2>
+    <p class="sub">在投与累计广告数、Meta 估算触达、形式占比、最长投放、触达地区与人群；在下方品牌列表中选择品牌时这些图表同步高亮</p>
+    <div class="grid2">
+      <div id="c-region" data-embeddable>
+        <h3 class="h3">触达地区占比</h3>
+        <div class="legend"><span><i class="sw sw0"></i>美国</span><span><i class="sw sw1"></i>英国</span><span><i class="sw sw2"></i>其他</span></div>
+        <div class="chart" data-draw="region-bars" data-source="brands"></div>
+      </div>
+      <div id="c-gender" data-embeddable>
+        <h3 class="h3">触达人群：性别与主力年龄段</h3>
+        <div class="legend"><span><i class="sw sw1"></i>女性</span><span><i class="sw sw0"></i>男性</span></div>
+        <div class="chart" data-draw="gender-bars" data-source="brands"></div>
+      </div>
+      <div id="c-live" data-embeddable>
+        <h3 class="h3">在投 / 累计广告数</h3>
+        <div class="legend"><span><i class="sw sw0"></i>在投</span><span><i class="sw sw2"></i>已停</span></div>
+        <div class="chart" data-draw="live-bars" data-source="brands"></div>
+      </div>
+      <div id="c-monthly" data-embeddable>
+        <h3 class="h3">近 12 个月新增广告数</h3>
+        <p class="sub" data-draw="monthly-sub">—</p>
+        <div class="chart" data-draw="monthly-line" data-source="monthly"></div>
+      </div>
+    </div>
+    <h3 class="h3" style="margin-top:var(--cds-gap-lg)">品牌总览表</h3>
+    <div class="tbl-wrap"><table class="dash-table tbl" data-source="brands" data-row-key="品牌">
+      <thead><tr><th>品牌</th><th>品类</th><th>在投</th><th>累计</th><th>起始</th><th>估算触达</th><th>视频%</th><th>最长投放</th><th>主要市场</th><th>美国%</th><th>英国%</th><th>女性%</th><th>主力年龄</th><th>近12月新增</th></tr></thead>
+      <tbody data-draw="brand-rows"></tbody>
+    </table></div>
+    <div class="grid2" style="margin-top:var(--cds-gap-lg)">
+      <div id="c-headlines" data-embeddable>
+        <h3 class="h3">最常用标题（当前品牌筛选）</h3>
+        <div class="tbl-wrap"><table class="dash-table tbl" data-source="headlines" data-row-key="标题"><thead><tr><th>品牌</th><th>标题</th><th>广告数</th><th>最长投放</th></tr></thead><tbody data-draw="headline-rows"></tbody></table></div>
+      </div>
+      <div id="c-landing" data-embeddable>
+        <h3 class="h3">主要落地页（当前品牌筛选）</h3>
+        <div class="tbl-wrap"><table class="dash-table tbl" data-source="landing" data-row-key="落地页"><thead><tr><th>品牌</th><th>落地页</th><th>广告数</th><th>占比</th></tr></thead><tbody data-draw="landing-rows"></tbody></table></div>
+      </div>
+    </div>
+  </section>
+  <section class="card" id="feed-sec">
+    <h2>按品牌查看投放内容</h2>
+    <p class="sub">左侧选一个品牌，右侧先显示该品牌的投放画像（素材构成、投放时长、主打机制、规模与人群、常用标题和落地页），再按 Facebook 卡片版式列出它的全部素材；上方品牌投放图表同步高亮。选“全部品牌”时按品牌分组浏览，每组先展示 6 条。</p>
+    <div class="fx">
+      <nav class="rail" data-draw="rail" data-source="ads" aria-label="品牌列表"></nav>
+      <div class="fmain">
+        <div class="prof" data-draw="prof" data-source="ads"></div>
+        <div class="filters">
+          <select class="dash-select" data-draw="f-fmt" aria-label="素材形式"></select>
+          <select class="dash-select" data-draw="f-mech" aria-label="心理机制"></select>
+          <select class="dash-select" data-draw="f-media" aria-label="媒体"></select>
+          <select class="dash-select" id="f-sort" aria-label="排序"><option value="media">有视频优先</option><option value="days">按投放天数</option><option value="brand">按品牌</option></select>
+          <input type="search" id="f-q" placeholder="搜索文案、标题、画面" aria-label="搜索">
+          <span class="muted">显示 <b data-draw="f-count">—</b> 条</span>
+        </div>
+        <div class="feed" data-draw="feed" data-source="ads"></div>
+        <div class="more"><button type="button" id="more-btn" hidden>加载更多（还有 <span data-draw="f-rest">—</span> 条）</button></div>
+      </div>
+    </div>
+  </section>
+
+  <details id="notes">
+    <summary>数据口径</summary>
+    <p>素材文案、标题、CTA、落地页和投放天数来自 AdManage 对 Meta 公开广告库的索引；画面和台词来自 Motion（Runneth）广告库的分镜摘要。两家都不公开单条广告的花费和转化，所以用投放天数代表效果。Motion 库的素材没有天数，排序时排在后面。</p>
+    <p>卡片右下角的 CTA 按钮（Shop now 等）链接到该广告在 Meta 广告库中登记的落地页：实线按钮是按单条广告匹配到的产品/下单页（通过文案和素材 ID 与 Meta 广告库对应），虚线按钮表示该条未在 Meta 库前几页中找到，退回到品牌主页；悬浮窗里列出完整地址与 Meta 记录的投放起止日期和平台。</p>
+    <p>品牌级数据（在投/累计广告数、Meta 估算触达、形式占比、触达地区与人群、每月新增、常用标题、落地页）来自 AdManage 各品牌页，抓取于 2026-12-20；触达地区与人群占比是 Meta 对该品牌全部广告报告的触达份额，不是单条广告的数据，Orbital Clothing 不在该库中。</p>
+    <p>原始缩略图和 MP4 来自 AdManage 对 Meta 公开广告库的缓存（thumbnail2.admanage.ai / files.adscan.ai），已下载后作为附件存入看板，所以能在卡片内直接播放；覆盖 20 个品牌各自最常见的 10–23 条广告；Orbital Clothing 不在该库中。其中 119 条与人工标注的素材库按文案对上，其余作为“未标注”补充行加入。没有缓存媒体的素材区用版式还原代替。“形式大类”把“视频·证言+录屏”这类标签归为视频，“动态”“目录”归为目录广告。心理机制为人工标注，一条只标主机制。</p>
+  </details>
+</div>
+
+<script>
+window.ADX = (function () {
+  const N = (v) => (v === '' || v == null || isNaN(+v)) ? null : +v;
+  const nf = new Intl.NumberFormat('en-US');
+  function status(el, s) {
+    if (s.status !== 'loading') el.classList.remove('dash-skeleton');
+    if (s.status === 'ok') return true;
+    if (s.status === 'error') { el.replaceChildren(); const p = document.createElement('div'); p.className = 'err'; p.textContent = '这部分数据加载失败'; el.append(p); }
+    else el.textContent = '—';
+    return false;
+  }
+  function tip(el) {
+    let t = el.querySelector(':scope > .tip');
+    if (!t) { t = document.createElement('div'); t.className = 'tip'; t.hidden = true; el.append(t); }
+    return {
+      show(e, lines) {
+        t.replaceChildren(...lines.map((l) => { const d = document.createElement('div'); d.textContent = l; return d; }));
+        t.hidden = false;
+        const r = el.getBoundingClientRect(); const w = t.offsetWidth, h = t.offsetHeight;
+        let x = e.clientX - r.left + 12, y = e.clientY - r.top + 12;
+        if (x + w > r.width) x = Math.max(0, e.clientX - r.left - w - 12);
+        if (y + h > r.height + 40) y = Math.max(0, e.clientY - r.top - h - 8);
+        t.style.left = x + 'px'; t.style.top = y + 'px';
+      },
+      hide() { t.hidden = true; }
+    };
+  }
+  function measure(svg, labels, cls) {
+    let w = 0; const g = svg.append('g');
+    g.selectAll('text').data(labels).join('text').attr('class', cls || 'lab-t').text((d) => d).each(function () { w = Math.max(w, this.getComputedTextLength()); });
+    g.remove(); return w;
+  }
+  function hbar(el, items, aria) {
+    const W0 = Math.max(260, el.clientWidth || 400);
+    const key = W0 + '|' + JSON.stringify(items.map((d) => [d.label, d.text, d.segs.map((x) => x.v)]));
+    if (el.dataset.k === key && el.querySelector('svg')) return;
+    el.dataset.k = key;
+    el.replaceChildren();
+    const W = Math.max(260, el.clientWidth || 400), rowH = 24, H = items.length * rowH + 6;
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', aria);
+    const lw = measure(svg, items.map((d) => d.label)), vw = measure(svg, items.map((d) => d.text), 'val-t');
+    const left = Math.min(lw + 10, W * 0.45), right = vw + 10;
+    const max = d3.max(items, (d) => d3.sum(d.segs, (s) => s.v)) || 1;
+    const x = d3.scaleLinear([0, max], [0, Math.max(20, W - left - right)]);
+    const tt = tip(el);
+    items.forEach((d, i) => {
+      const y = i * rowH;
+      svg.append('text').attr('class', 'lab-t').attr('x', left - 8).attr('y', y + rowH / 2 + 4).attr('text-anchor', 'end').text(d.label);
+      let x0 = 0;
+      d.segs.forEach((s) => { svg.append('rect').attr('x', left + x(x0)).attr('y', y + 4).attr('width', Math.max(0, x(s.v))).attr('height', rowH - 8).attr('rx', 2).style('fill', s.color); x0 += s.v; });
+      svg.append('text').attr('class', 'val-t').attr('x', left + x(x0) + 6).attr('y', y + rowH / 2 + 4).text(d.text);
+      svg.append('rect').attr('x', 0).attr('y', y).attr('width', W).attr('height', rowH).style('fill', 'transparent').on('pointermove', (e) => tt.show(e, d.tip)).on('pointerleave', () => tt.hide());
+    });
+  }
+  const palette = ['#1877F2', '#E4405F', '#F7B928', '#45BD62', '#8A3AB9', '#00A4EF', '#FF6F3C', '#2D6A4F', '#B5179E', '#7B2CBF'];
+  function color(name) { let h = 0; for (const c of String(name)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return palette[h % palette.length]; }
+  let _def = null;
+  const defBrand = () => { if (_def) return _def; const s = dash.data('ads'); if (s.status !== 'ok') return ''; _def = (d3.rollups(s.data, (v) => v.length, (a) => a['品牌']).sort((a, b) => b[1] - a[1])[0] || [''])[0]; return _def; };
+  const filt = () => { const p = dash.params() || {}; return { brand: p.brand === '*' ? '' : (p.brand || defBrand()), fmt: p.fmt || '', mech: p.mech || '', media: p.media || '', q: p.q || '', sort: p.sort || 'media', limit: +p.limit || 36 }; };
+  let vio = null;
+  function watchVideo(v, md, thumb) {
+    if (!('IntersectionObserver' in window)) return;
+    if (!vio) vio = new IntersectionObserver((es) => es.forEach((e) => {
+      const el = e.target; if (!e.isIntersecting) {
+        if (!el.paused) el.pause();
+        if (el._src && e.boundingClientRect.top && Math.abs(e.boundingClientRect.top) > innerHeight * 3 && el.readyState > 0) { el._t = el.currentTime; el.removeAttribute('src'); el.load(); el._unloaded = true; }
+      } else if (el._unloaded) { el.src = el._src; el.currentTime = el._t || 0; el._unloaded = false; }
+    }), { rootMargin: '200px 0px' });
+    v._src = v.src; vio.observe(v);
+  }
+  return { N, nf, status, tip, hbar, color, filt, watchVideo };
+})();
+</script>
+
+<script>
+dash.calc('kpi', {
+  title: '总览指标', description: '素材数、品牌数、视频占比、投放天数中位数与最长、有原始媒体与可播放视频的数量',
+  inputs: ['ads'],
+  fn: (ads) => {
+    const days = ads.map((a) => +a['天数数值']).filter((v) => v > 0).sort((a, b) => a - b);
+    const mx = ads.filter((a) => +a['天数数值'] === days[days.length - 1])[0] || {};
+    const mech = d3.rollups(ads.filter((a) => a['心理机制'] && a['心理机制'] !== '未标注'), (v) => v.length, (a) => a['心理机制']).sort((a, b) => b[1] - a[1])[0] || ['', 0];
+    const noCta = ads.filter((a) => !a['CTA'] || a['CTA'] === '无' || a['CTA'] === '—').length;
+    return [{ n: ads.length, brands: new Set(ads.map((a) => a['品牌'])).size,
+      video_share: Math.round(1000 * ads.filter((a) => a['形式大类'] === '视频').length / ads.length) / 10,
+      median_days: Math.round(d3.median(days)), max_days: days[days.length - 1], max_brand: mx['品牌'] || '',
+      no_cta_share: Math.round(1000 * noCta / ads.length) / 10, top_mech: mech[0],
+      with_media: ads.filter((a) => a['媒体'] === '有').length, with_video: ads.filter((a) => /^(https:|\/_blob\/|media\/)/.test(a['视频'] || '')).length }];
+  }
+});
+dash.calc('mech_dist', { title: '心理机制分布', description: '每种心理机制的素材数与占比', inputs: ['ads'],
+  fn: (ads) => { const t = ads.filter((a) => a['心理机制'] && a['心理机制'] !== '未标注'); return d3.rollups(t, (v) => v.length, (a) => a['心理机制']).map(([mech, n]) => ({ mech, n, share: Math.round(1000 * n / t.length) / 10 })).sort((a, b) => b.n - a.n); } });
+dash.calc('fmt_brand', { title: '各品牌素材形式', description: '每个品牌的视频、图片、目录、轮播素材数', inputs: ['ads'],
+  fn: (ads) => d3.rollups(ads, (v) => v, (a) => a['品牌']).map(([brand, v]) => { const r = { brand, total: v.length, 视频: 0, 图片: 0, 目录: 0, 轮播: 0 }; v.forEach((a) => { r[a['形式大类']] = (r[a['形式大类']] || 0) + 1; }); return r; }).sort((a, b) => b.视频 / b.total - a.视频 / a.total) });
+dash.calc('media_brand', { title: '各品牌原始媒体覆盖', description: '每个品牌有视频、仅图片、无媒体的素材数', inputs: ['ads'],
+  fn: (ads) => d3.rollups(ads, (v) => ({ video: v.filter((a) => /^(https:|\/_blob\/|media\/)/.test(a['视频'] || '')).length, image: v.filter((a) => !/^(https:|\/_blob\/|media\/)/.test(a['视频'] || '') && /^(https:|\/_blob\/|media\/)/.test(a['缩略图'] || '')).length, none: v.filter((a) => !/^(https:|\/_blob\/|media\/)/.test(a['缩略图'] || '')).length, total: v.length }), (a) => a['品牌']).map(([brand, r]) => ({ brand, ...r })).sort((a, b) => (b.video + b.image) / b.total - (a.video + a.image) / a.total) });
+dash.calc('top_days', { title: '投放最久的素材', description: '有投放天数的素材中最久的 15 条', inputs: ['ads'],
+  fn: (ads) => ads.filter((a) => +a['天数数值'] > 0).sort((a, b) => +b['天数数值'] - +a['天数数值']).slice(0, 15).map((a) => ({ id: a['id'], brand: a['品牌'], title: a['标题或钩子'], days: +a['天数数值'], mech: a['心理机制'] })) });
+dash.calc('brand_mech', { title: '品牌主打机制', description: '每个品牌出现最多的心理机制及其在该品牌素材中的占比', inputs: ['ads'],
+  fn: (ads) => d3.rollups(ads.filter((a) => a['心理机制'] && a['心理机制'] !== '未标注'), (v) => v, (a) => a['品牌']).map(([brand, v]) => { const [mech, n] = d3.rollups(v, (x) => x.length, (a) => a['心理机制']).sort((a, b) => b[1] - a[1])[0]; return { brand, mech, n, total: v.length, share: Math.round(100 * n / v.length) }; }).sort((a, b) => b.share - a.share) });
+</script>
+
+<script>
+(function () {
+  const P = window.ADX;
+  function one(name, id, field, fmt) {
+    dash.draw(name, (el) => { const s = dash.data(id); if (!P.status(el, s)) return; const v = s.data && s.data[0] ? s.data[0][field] : null; el.textContent = v == null || v === '' ? '—' : (fmt ? fmt(v) : String(v)); });
+  }
+  one('h-n', 'kpi', 'n', (v) => P.nf.format(v)); one('h-b', 'kpi', 'brands'); one('h-v', 'kpi', 'video_share'); one('h-m', 'kpi', 'top_mech'); one('h-media', 'kpi', 'with_media', (v) => P.nf.format(v)); one('h-video', 'kpi', 'with_video', (v) => P.nf.format(v));
+  one('k-n', 'kpi', 'n', (v) => P.nf.format(v)); one('k-v', 'kpi', 'video_share'); one('k-d', 'kpi', 'median_days'); one('k-max', 'kpi', 'max_days', (v) => P.nf.format(v)); one('k-maxb', 'kpi', 'max_brand'); one('k-media', 'kpi', 'with_media', (v) => P.nf.format(v)); one('k-video', 'kpi', 'with_video', (v) => P.nf.format(v));
+
+  dash.draw('mech-bars', (el) => {
+    const s = dash.data('mech_dist'); if (!P.status(el, s)) return;
+    P.hbar(el, s.data.slice(0, 16).map((d) => ({ label: d.mech, segs: [{ v: d.n, color: dash.colors[0] }], text: d.n + '（' + d.share + '%）', tip: [d.mech, '素材数 ' + d.n, '占比 ' + d.share + '%'] })), '各心理机制的素材数，横向条形图');
+  });
+  const fc = [dash.colors[0], dash.colors[1], 'var(--cds-chart-muted)', dash.colors[3]];
+  dash.draw('fmt-bars', (el) => {
+    const s = dash.data('fmt_brand'); if (!P.status(el, s)) return;
+    P.hbar(el, s.data.map((d) => ({ label: d.brand, segs: [{ v: d.视频, color: fc[0] }, { v: d.图片, color: fc[1] }, { v: d.目录, color: fc[2] }, { v: d.轮播, color: fc[3] }], text: Math.round(100 * d.视频 / d.total) + '% 视频', tip: [d.brand, '视频 ' + d.视频 + '，图片 ' + d.图片 + '，目录 ' + d.目录 + '，轮播 ' + d.轮播, '共 ' + d.total + ' 组'] })), '各品牌素材形式构成，横向堆叠条形图');
+  });
+  dash.draw('days-bars', (el) => {
+    const s = dash.data('top_days'); if (!P.status(el, s)) return;
+    P.hbar(el, s.data.map((d) => ({ label: d.brand + ' · ' + (d.title.length > 22 ? d.title.slice(0, 22) + '…' : d.title), segs: [{ v: d.days, color: dash.colors[0] }], text: P.nf.format(d.days) + ' 天', tip: [d.brand, d.title, '投放 ' + P.nf.format(d.days) + ' 天', '机制：' + d.mech] })), '投放最久的 15 条素材，横向条形图');
+  });
+  dash.draw('media-bars', (el) => {
+    const s = dash.data('media_brand'); if (!P.status(el, s)) return;
+    P.hbar(el, s.data.map((d) => ({ label: d.brand, segs: [{ v: d.video, color: fc[0] }, { v: d.image, color: fc[1] }, { v: d.none, color: fc[2] }], text: (d.video + d.image) + '/' + d.total, tip: [d.brand, '有视频 ' + d.video + '，仅图片 ' + d.image + '，无媒体 ' + d.none] })), '各品牌原始媒体覆盖，横向堆叠条形图');
+  });
+  dash.draw('mb-bars', (el) => {
+    const s = dash.data('brand_mech'); if (!P.status(el, s)) return;
+    P.hbar(el, s.data.map((d) => ({ label: d.brand, segs: [{ v: d.share, color: dash.colors[0] }], text: d.mech + ' ' + d.share + '%', tip: [d.brand, '主打机制：' + d.mech, d.n + ' / ' + d.total + ' 组'] })), '各品牌主打心理机制及占比，横向条形图');
+  });
+
+  function opts(name, field, key, all) {
+    dash.draw(name, (sel) => {
+      const s = dash.data('ads');
+      const vals = s.status === 'ok' ? Array.from(d3.rollup(s.data, (v) => v.length, (a) => a[field] || '未标注')).sort((a, b) => b[1] - a[1]) : [];
+      sel.replaceChildren(new Option(all, ''), ...vals.map(([k, n]) => new Option(k + '（' + n + '）', k)));
+      sel.value = P.filt()[key];
+      sel.onchange = () => dash.setParams({ [key]: sel.value || null, limit: null });
+    });
+  }
+  opts('f-fmt', '形式大类', 'fmt', '全部形式'); opts('f-mech', '心理机制', 'mech', '全部心理机制'); opts('f-media', '媒体', 'media', '有无原始媒体');
+
+  const MEDIA = (v) => /^(https:|\/_blob\/|media\/)/.test(v || '');
+  const pick = (name) => dash.setParams({ brand: name, limit: null });
+  dash.draw('rail', (el) => {
+    const s = dash.data('ads'); if (!P.status(el, s)) return;
+    const b = P.filt().brand;
+    const rows = d3.rollups(s.data, (v) => ({ n: v.length, vid: v.filter((a) => MEDIA(a['视频'])).length }), (a) => a['品牌']).sort((x, y) => y[1].n - x[1].n);
+    const key = b + '|' + rows.length + '|' + s.data.length; if (el.dataset.k === key) return; el.dataset.k = key;
+    const mk = (name, n, vid, on, cls) => { const bt = document.createElement('button'); bt.type = 'button'; bt.className = (on ? 'on ' : '') + (cls || ''); const dot = document.createElement('span'); dot.className = 'dot'; dot.style.background = name ? P.color(name) : 'var(--cds-chart-muted)'; const nm = document.createElement('span'); nm.className = 'nm'; nm.textContent = name || '全部品牌'; const ct = document.createElement('span'); ct.className = 'ct'; ct.textContent = n + (vid ? ' · ' + vid + '▶' : ''); bt.append(dot, nm, ct); bt.title = (name || '全部品牌') + '：' + n + ' 条素材' + (vid ? '，' + vid + ' 条可播放视频' : ''); bt.addEventListener('click', () => pick(name || '*')); return bt; };
+    el.replaceChildren(mk('', s.data.length, 0, !b, 'all'), ...rows.map(([name, r]) => mk(name, r.n, r.vid, b === name)));
+  });
+  function top(rows, field, k) { return d3.rollups(rows.filter((a) => a[field] && a[field] !== '未标注' && a[field] !== '—'), (v) => v.length, (a) => a[field]).sort((x, y) => y[1] - x[1]).slice(0, k); }
+  dash.draw('prof', (el) => {
+    const s = dash.data('ads'); if (!P.status(el, s)) return;
+    const b = P.filt().brand;
+    const key = b + '|' + s.data.length; if (el.dataset.k === key) return; el.dataset.k = key;
+    el.replaceChildren();
+    const rows = b ? s.data.filter((a) => a['品牌'] === b) : s.data;
+    const ph = document.createElement('div'); ph.className = 'ph';
+    const av = document.createElement('div'); av.className = 'av'; av.style.background = b ? P.color(b) : 'var(--cds-chart-muted)'; av.textContent = b ? ((b.replace(/[^A-Za-z0-9]/g, '').slice(0, 1).toUpperCase()) || '?') : '全';
+    const tw = document.createElement('div'); const h3 = document.createElement('h3'); h3.textContent = b || '全部品牌'; const sub = document.createElement('p'); sub.className = 'sub';
+    const cat = b ? (rows.find((a) => a['品类'])?.['品类'] || '') : new Set(s.data.map((a) => a['品牌'])).size + ' 个品牌';
+    sub.textContent = (cat ? cat + ' · ' : '') + rows.length + ' 条素材（' + rows.filter((a) => a['心理机制'] && a['心理机制'] !== '未标注').length + ' 条已标注）';
+    tw.append(h3, sub); ph.append(av, tw);
+    const lk = document.createElement('div'); lk.className = 'lk';
+    const addLink = (href, text) => { if (!/^https:\/\//.test(href || '')) return; const a = document.createElement('a'); a.href = href; a.target = '_blank'; a.rel = 'noopener'; a.textContent = text; lk.append(a); };
+    if (b) { const r0 = rows.find((a) => /^https:\/\//.test(a['来源链接'] || '')); if (r0) addLink(r0['来源链接'], '品牌广告库 ↗'); const home = rows.map((a) => a['落地页URL']).find((u) => /^https:\/\//.test(u || '')); if (home) addLink('https://' + home.replace(/^https?:\/\//, '').split('/')[0], '官网 ↗'); }
+    ph.append(lk); el.append(ph);
+    const ps = document.createElement('div'); ps.className = 'ps';
+    const stat = (lab, val, small) => { const d = document.createElement('div'); const l = document.createElement('div'); l.className = 'lab'; l.textContent = lab; const v = document.createElement('div'); v.className = 'val'; v.textContent = val; if (small) { const sm = document.createElement('small'); sm.textContent = small; v.append(sm); } d.append(l, v); ps.append(d); };
+    const fmtc = d3.rollup(rows, (v) => v.length, (a) => a['形式大类']);
+    const days = rows.map((a) => +a['天数数值']).filter((v) => v > 0).sort((x, y) => x - y);
+    stat('素材', String(rows.length), '条');
+    stat('视频占比', rows.length ? Math.round(100 * (fmtc.get('视频') || 0) / rows.length) + '%' : '—', '图片 ' + (fmtc.get('图片') || 0) + ' · 目录 ' + (fmtc.get('目录') || 0) + ' · 轮播 ' + (fmtc.get('轮播') || 0));
+    stat('可播放视频', String(rows.filter((a) => MEDIA(a['视频'])).length), '条 / 有图 ' + rows.filter((a) => MEDIA(a['缩略图'])).length);
+    stat('投放天数中位', days.length ? P.nf.format(Math.round(d3.median(days))) : '—', days.length ? '最长 ' + P.nf.format(days[days.length - 1]) + ' 天' : '无天数');
+    stat('单条落地页', String(rows.filter((a) => a['链接类型'] === '单条广告落地页').length), '条已匹配 Meta 库');
+    const bs = b ? (dash.data('brands').data || []).find((d) => d['品牌'] === b) : null;
+    if (bs) {
+      stat('在投 / 累计', P.nf.format(+bs['在投广告数'] || 0) + ' / ' + P.nf.format(+bs['累计广告数'] || 0), bs['投放起始'] ? '起始 ' + bs['投放起始'] : '');
+      stat('Meta 估算触达', bs['Meta估算触达'] || '—', bs['近12月新增广告'] ? '近 12 月新增 ' + P.nf.format(+bs['近12月新增广告']) : '');
+      stat('主要市场', (bs['主要市场'] || '—') + (bs['主要市场占比'] ? ' ' + bs['主要市场占比'] + '%' : ''), '美国 ' + (bs['美国占比'] || 0) + '% · 英国 ' + (bs['英国占比'] || 0) + '%');
+      if (bs['女性占比'] !== '' && bs['女性占比'] != null) stat('触达人群', '女 ' + bs['女性占比'] + '%', '主力 ' + (bs['主力年龄段'] || '—') + ' 岁' + (bs['主力年龄段占比'] ? ' ' + bs['主力年龄段占比'] + '%' : ''));
+    }
+    el.append(ps);
+    const rw = document.createElement('div'); rw.className = 'rows';
+    const line = (k, items, cls) => { if (!items.length) return; const d = document.createElement('div'); d.className = 'chips'; const kk = document.createElement('span'); kk.className = 'k'; kk.textContent = k; d.append(kk); items.forEach(([t, n]) => { const c = document.createElement('span'); c.className = 'chip' + (cls ? ' ' + cls : ''); if (cls) c.style.background = 'color-mix(in srgb, ' + dash.colors[0] + ' 14%, transparent)'; c.textContent = t + (n != null ? ' ' + n : ''); d.append(c); }); rw.append(d); };
+    line('主打机制', top(rows, '心理机制', 4), 'm'); line('钩子类型', top(rows, '钩子类型', 4)); line('CTA', d3.rollups(rows.filter((a) => a['CTA'] && a['CTA'] !== '无' && a['CTA'] !== '—'), (v) => v.length, (a) => a['CTA'].trim().toLowerCase()).sort((x, y) => y[1] - x[1]).slice(0, 3).map(([t, n]) => [t.replace(/\b\w/g, (c) => c.toUpperCase()), n]));
+    if (b) {
+      const hs = (dash.data('headlines').data || []).filter((d) => d['品牌'] === b).sort((x, y) => (+y['使用广告数'] || 0) - (+x['使用广告数'] || 0)).slice(0, 3).map((d) => [d['标题'], (+d['使用广告数'] || 0) + ' 条']);
+      const ls = (dash.data('landing').data || []).filter((d) => d['品牌'] === b).sort((x, y) => (+y['广告数'] || 0) - (+x['广告数'] || 0)).slice(0, 3).map((d) => [d['落地页'], d['占比'] + '%']);
+      line('常用标题', hs); line('主要落地页', ls);
+    } else { line('素材最多', d3.rollups(s.data, (v) => v.length, (a) => a['品牌']).sort((x, y) => y[1] - x[1]).slice(0, 5)); }
+    el.append(rw);
+  });
+
+  let fCache = { key: '', rows: null, data: null };
+  function filtered() {
+    const s = dash.data('ads'); if (s.status !== 'ok') return null;
+    const f = P.filt(), q = f.q.trim().toLowerCase();
+    const key = JSON.stringify([f.brand, f.fmt, f.mech, f.media, q, f.sort]);
+    if (fCache.data === s.data && fCache.key === key) return fCache.rows;
+    let r = s.data.filter((a) => (!f.brand || a['品牌'] === f.brand) && (!f.fmt || a['形式大类'] === f.fmt) && (!f.mech || (a['心理机制'] || '未标注') === f.mech) && (!f.media || a['媒体'] === f.media) && (!q || [a['文案摘录（原文）'], a['标题或钩子'], a['画面或故事线'], a['关键台词'], a['品牌']].join(' ').toLowerCase().includes(q)));
+    if (f.sort === 'days') r = r.slice().sort((a, b) => (+b['天数数值'] || 0) - (+a['天数数值'] || 0) || (b['媒体'] === '有' ? 1 : 0) - (a['媒体'] === '有' ? 1 : 0));
+    else if (f.sort === 'media') r = r.slice().sort((a, b) => (b['视频'] ? 2 : b['缩略图'] ? 1 : 0) - (a['视频'] ? 2 : a['缩略图'] ? 1 : 0) || (+b['天数数值'] || 0) - (+a['天数数值'] || 0));
+    else r = r.slice().sort((a, b) => a['品牌'].localeCompare(b['品牌']) || (+b['天数数值'] || 0) - (+a['天数数值'] || 0));
+    fCache = { key, rows: r, data: s.data };
+    return r;
+  }
+  dash.draw('f-count', (el) => { const r = filtered(); el.textContent = r ? String(r.length) : '—'; });
+
+  function card(a) {
+    const c = document.createElement('article'); c.className = 'ad'; c.dataset.where = 'id=' + a['id'];
+    const hd = document.createElement('div'); hd.className = 'hd';
+    const av = document.createElement('div'); av.className = 'av'; av.style.background = P.color(a['品牌']); av.textContent = (a['品牌'] || '?').replace(/[^A-Za-z0-9]/g, '').slice(0, 1).toUpperCase() || '?';
+    const nm = document.createElement('div'); const pg = document.createElement('div'); pg.className = 'pg'; pg.textContent = a['品牌']; const sp = document.createElement('div'); sp.className = 'sp';
+    const d = P.N(a['天数数值']); sp.textContent = 'Sponsored · ' + (d ? '投放 ' + P.nf.format(d) + ' 天' : (a['投放天数'] && a['投放天数'] !== '—' ? a['投放天数'] : '天数未知')) + (a['品类'] ? ' · ' + a['品类'] : '');
+    nm.append(pg, sp); hd.append(av, nm); c.append(hd);
+    const tx = document.createElement('div'); tx.className = 'tx cl'; const body = a['文案摘录（原文）'] && a['文案摘录（原文）'] !== '—' ? a['文案摘录（原文）'] : (a['关键台词'] && a['关键台词'] !== '—' ? a['关键台词'] : a['标题或钩子']); tx.textContent = body; tx.title = '点击展开'; tx.addEventListener('click', () => tx.classList.toggle('cl')); c.append(tx);
+    const md = document.createElement('div'); md.className = 'md';
+    const fmt = document.createElement('span'); fmt.className = 'fmt'; fmt.textContent = a['素材形式']; md.append(fmt);
+    const thumb = /^(https:\/\/|\/_blob\/|media\/)/.test(a['缩略图'] || '') ? a['缩略图'] : '';
+    const vid = /^(https:\/\/|\/_blob\/|media\/)/.test(a['视频'] || '') ? a['视频'] : '';
+    if (thumb || vid) {
+      md.classList.add('has');
+      md.classList.add('ld');
+      const mountVideo = (autoplay) => {
+        const v = document.createElement('video'); v.controls = true; v.playsInline = true; v.preload = autoplay ? 'auto' : 'metadata'; v.muted = false; if (thumb) v.poster = thumb; v.className = 'vd'; v.crossOrigin = null;
+        const spin = document.createElement('div'); spin.className = 'spin'; md.append(spin);
+        const done = () => { spin.remove(); md.classList.remove('ld'); };
+        v.addEventListener('loadeddata', done, { once: true }); v.addEventListener('canplay', done, { once: true }); v.addEventListener('playing', done, { once: true });
+        v.addEventListener('error', () => { done(); const m = document.createElement('div'); m.className = 'vmsg'; const lib = /^https:\/\//.test(a['Meta广告库'] || '') ? a['Meta广告库'] : ''; const exp = /fbcdn/.test(vid); m.textContent = exp ? 'Meta 临时链接已过期，' : '视频加载失败，'; const l = document.createElement('a'); l.href = (exp && lib) ? lib : vid; l.target = '_blank'; l.rel = 'noopener'; l.textContent = (exp && lib) ? '到 Meta 广告库观看 ↗' : '在新标签页打开原始文件 ↗'; m.append(l); if (!exp && lib) { const l2 = document.createElement('a'); l2.href = lib; l2.target = '_blank'; l2.rel = 'noopener'; l2.textContent = '，或到 Meta 广告库观看 ↗'; m.append(l2); } md.append(m); }, { once: true });
+        v.addEventListener('play', () => { document.querySelectorAll('.adx video').forEach((o) => { if (o !== v && !o.paused) o.pause(); }); });
+        v.src = vid; md.append(v); P.watchVideo(v, md, thumb);
+        if (autoplay) v.play().catch(() => {});
+        return v;
+      };
+      if (thumb) {
+        const img = document.createElement('img'); img.className = 'th'; img.loading = 'lazy'; img.decoding = 'async'; img.alt = a['标题或钩子'] || '';
+        img.addEventListener('load', () => { img.classList.add('in'); md.classList.remove('ld'); }, { once: true });
+        img.addEventListener('error', () => { md.classList.remove('ld'); img.alt = '缩略图加载失败'; }, { once: true });
+        img.src = thumb; md.append(img);
+        if (vid) {
+          const play = document.createElement('button'); play.type = 'button'; play.className = 'play'; play.setAttribute('aria-label', '播放视频'); play.textContent = '▶';
+          play.addEventListener('click', () => { play.remove(); md.classList.add('ld'); const v = mountVideo(true); img.remove(); });
+          md.append(play);
+        }
+      } else {
+        md.classList.remove('ld'); mountVideo(false);
+      }
+    } else {
+      const ic = document.createElement('div'); ic.className = 'ic'; ic.textContent = a['形式大类'] === '视频' ? '▶' : (a['形式大类'] === '目录' ? '⊞' : '▣'); md.append(ic);
+      const nm = document.createElement('span'); nm.className = 'nomedia'; nm.textContent = '无原始媒体 · ' + (/Motion/.test(a['来源库'] || '') ? 'Motion 库只提供分镜摘要' : /AdManage/.test(a['来源库'] || '') ? 'AdManage 文案/标题汇总条目（30–250 条广告共用，原素材已下架）' : '仅文案与画面描述'); md.append(nm);
+      const q0 = (a['文案摘录（原文）'] && a['文案摘录（原文）'] !== '—' ? a['文案摘录（原文）'] : a['标题或钩子'] || '').replace(/[\u{1F000}-\u{1FFFF}\u2600-\u27BF]/gu, '').trim().split(/[.!?—]/)[0].slice(0, 70).trim();
+      if (q0) { const sq = document.createElement('a'); sq.className = 'nomedia'; sq.style.marginLeft = '6px'; sq.href = 'https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&search_type=keyword_exact_phrase&q=' + encodeURIComponent('"' + q0 + '"'); sq.target = '_blank'; sq.rel = 'noopener'; sq.textContent = '在 Meta 广告库搜这句文案 ↗'; md.append(sq); }
+      if (a['画面或故事线'] && a['画面或故事线'] !== '—') { const sc = document.createElement('div'); sc.className = 'sc'; sc.textContent = a['画面或故事线']; md.append(sc); }
+      if (a['关键台词'] && a['关键台词'] !== '—' && a['关键台词'] !== body) { const ql = document.createElement('div'); ql.className = 'ql'; ql.textContent = '“' + a['关键台词'] + '”'; md.append(ql); }
+    }
+    c.append(md);
+    const ft = document.createElement('div'); ft.className = 'ft'; const l = document.createElement('div'); l.className = 'l';
+    const dm = document.createElement('div'); dm.className = 'dm'; dm.textContent = (a['落地页'] || '').replace(/^https?:\/\//, '').split('/')[0] || a['来源库'];
+    const hl = document.createElement('div'); hl.className = 'hl'; hl.textContent = a['标题或钩子']; l.append(dm, hl);
+    const lurl = /^https:\/\//.test(a['落地页URL'] || '') ? a['落地页URL'] : '';
+    const cta = document.createElement(lurl ? 'a' : 'div'); cta.className = 'cta'; cta.textContent = (a['CTA'] && a['CTA'] !== '无' && a['CTA'] !== '—') ? a['CTA'] : 'Learn more'; if (!a['CTA'] || a['CTA'] === '无' || a['CTA'] === '—') cta.style.opacity = 0.45;
+    if (lurl) { cta.href = lurl; cta.target = '_blank'; cta.rel = 'noopener nofollow'; cta.title = (a['链接类型'] || '') + '：' + lurl; if (a['链接类型'] && a['链接类型'].indexOf('品牌主页') >= 0) cta.classList.add('home'); }
+    if (lurl) { l.title = lurl; }
+    ft.append(l, cta); c.append(ft);
+    const meta = document.createElement('div'); meta.className = 'meta';
+    const m1 = document.createElement('span'); m1.className = 'chip m'; m1.style.background = 'color-mix(in srgb, ' + dash.colors[0] + ' 14%, transparent)'; m1.textContent = a['心理机制'] || '未标注'; if (!a['心理机制'] || a['心理机制'] === '未标注') m1.style.background = 'transparent'; meta.append(m1);
+    if (a['钩子类型']) { const m2 = document.createElement('span'); m2.className = 'chip'; m2.textContent = a['钩子类型']; meta.append(m2); }
+    const MS = { 'Motion卡片·人工核对': ['媒体：Motion 卡片 · 已核对', ''], 'Motion卡片·自动对齐': ['媒体：Motion 卡片', ''], 'Motion卡片·近似': ['媒体：近似匹配', '同品牌同主题中最接近的一张，可能不是原素材'], 'Motion卡片·品牌页新增': ['Motion 品牌页新增', 'Motion 品牌页上的其他广告，未做心理机制标注'], 'Meta快照': ['媒体：Meta 快照', 'Meta 广告库临时链接，每周刷新'] };
+    const ms = MS[a['媒体来源'] || '']; if (ms) { const m4 = document.createElement('span'); m4.className = 'chip src-tag'; m4.textContent = ms[0]; m4.title = ms[1] || a['媒体来源']; if (/近似/.test(a['媒体来源'])) m4.style.borderStyle = 'dashed'; meta.append(m4); }
+    if (a['可复用点'] && a['可复用点'] !== '—') { const m3 = document.createElement('span'); m3.className = 'chip'; m3.textContent = a['可复用点']; meta.append(m3); }
+    const links = document.createElement('span'); links.className = 'src';
+    if (/^https:\/\//.test(a['Meta广告库'] || '')) { const s0 = document.createElement('a'); s0.href = a['Meta广告库']; s0.target = '_blank'; s0.rel = 'noopener'; s0.textContent = 'Meta库 ↗'; links.append(s0, ' '); }
+    if (/^https:\/\//.test(a['原始广告页'] || '')) { const s1 = document.createElement('a'); s1.href = a['原始广告页']; s1.target = '_blank'; s1.rel = 'noopener'; s1.textContent = '原始广告 ↗'; links.append(s1); }
+    if (vid) { const s2 = document.createElement('a'); s2.href = vid; s2.target = '_blank'; s2.rel = 'noopener'; s2.textContent = 'MP4 ↗'; links.append(' ', s2); }
+    if (/^https:\/\//.test(a['来源链接'] || '')) { const s3 = document.createElement('a'); s3.href = a['来源链接']; s3.target = '_blank'; s3.rel = 'noopener'; s3.textContent = '品牌库 ↗'; links.append(' ', s3); }
+    meta.append(links);
+    c.append(meta);
+    return c;
+  }
+  function popFor(a) {
+    const p = document.createElement('div'); p.className = 'pop'; p.hidden = true;
+    const h = document.createElement('h4'); h.textContent = a['品牌'] + ' · ' + (a['素材形式'] || a['形式大类']); p.append(h);
+    const dl = document.createElement('dl');
+    const add = (k, v) => { if (!v || v === '—') return; const dt = document.createElement('dt'); dt.textContent = k; const dd = document.createElement('dd'); dd.textContent = v; dl.append(dt, dd); };
+    const bs = (dash.data('brands').data || []).find((d) => d['品牌'] === a['品牌']);
+    if (bs) { add('品牌投放', '在投 ' + P.nf.format(+bs['在投广告数'] || 0) + ' / 累计 ' + P.nf.format(+bs['累计广告数'] || 0) + '，触达 ' + (bs['Meta估算触达'] || '—')); add('触达地区', '美国 ' + bs['美国占比'] + '%，英国 ' + bs['英国占比'] + '%' + (bs['其他市场占比'] !== '' ? '，其他 ' + bs['其他市场占比'] + '%' : '')); if (bs['女性占比'] !== '') add('触达人群', '女性 ' + bs['女性占比'] + '%，主力 ' + bs['主力年龄段'] + ' 岁'); }
+    add('品类', a['品类']); add('投放', a['投放天数']); add('落地页', a['落地页URL'] ? a['落地页URL'].replace(/^https:\/\//, '') + (a['链接类型'] && a['链接类型'] !== '单条广告落地页' ? '（' + a['链接类型'] + '）' : '') : a['落地页']); add('Meta投放', a['开始日期'] ? a['开始日期'] + (a['结束日期'] ? ' → ' + a['结束日期'] : '') + (a['是否在投'] === '是' ? '，在投' : a['是否在投'] === '否' ? '，已停' : '') + (a['投放平台'] ? '，' + a['投放平台'] : '') : ''); add('CTA', a['CTA']); add('标题', a['标题或钩子']);
+    add('心理机制', a['心理机制']); add('钩子类型', a['钩子类型']); add('可复用点', a['可复用点']); add('画面/故事线', a['画面或故事线']); add('关键台词', a['关键台词']); add('来源', a['来源库']); add('媒体', a['视频'] ? '有视频' : (a['缩略图'] ? '有图片' : '无原始媒体'));
+    p.append(dl);
+    if (a['文案摘录（原文）'] && a['文案摘录（原文）'] !== '—') { const f = document.createElement('div'); f.className = 'full'; f.textContent = a['文案摘录（原文）']; p.append(f); }
+    return p;
+  }
+  dash.draw('feed', {
+    mount(el) {
+      const pop = document.createElement('div'); pop.className = 'pop'; pop.hidden = true; el.append(pop);
+      const hover = window.matchMedia('(hover: hover)').matches;
+      const show = (card, a) => {
+        if (pop._card !== card) { pop.replaceChildren(...popFor(a).childNodes); pop._card = card; }
+        pop.hidden = false;
+        const wr = el.getBoundingClientRect(), cr = card.getBoundingClientRect();
+        const pw = pop.offsetWidth, ph = pop.offsetHeight;
+        let left = cr.right - wr.left + 10; if (left + pw > wr.width) left = cr.left - wr.left - pw - 10; if (left < 0) left = Math.max(0, Math.min(wr.width - pw, cr.left - wr.left));
+        let top = cr.top - wr.top; const vh = window.innerHeight; if (cr.top + ph > vh) top = Math.max(0, cr.bottom - wr.top - ph);
+        pop.style.left = left + 'px'; pop.style.top = top + 'px';
+      };
+      el.addEventListener('pointerover', (e) => { if (!hover) return; const card = e.target.closest('.ad'); if (!card || !card._a) return; if (pop._card === card && !pop.hidden) return; show(card, card._a); });
+      el.addEventListener('pointerout', (e) => { const card = e.target.closest('.ad'); if (card && !card.contains(e.relatedTarget)) pop.hidden = true; });
+      el.addEventListener('click', (e) => { if (hover) return; const card = e.target.closest('.ad'); if (!card || !card._a || e.target.closest('a,button,.tx')) return; if (pop.hidden || pop._card !== card) show(card, card._a); else pop.hidden = true; });
+      return { pop };
+    },
+    update(el, made) {
+      made.pop.hidden = true;
+      const r = filtered(); const lim = P.filt().limit;
+      if (!r) { el.replaceChildren(made.pop); made.key = ''; return; }
+      if (!P.filt().brand) {
+        const gkey = 'G|' + fCache.key + '|' + r.length;
+        if (made.key !== gkey) {
+          made.key = gkey; el.replaceChildren(made.pop);
+          const frag = document.createDocumentFragment();
+          d3.rollups(r, (v) => v, (a) => a['品牌']).sort((x, y) => y[1].length - x[1].length).forEach(([name, v]) => {
+            const gh = document.createElement('div'); gh.className = 'gh';
+            const av = document.createElement('span'); av.className = 'av'; av.style.background = P.color(name); av.textContent = (name.replace(/[^A-Za-z0-9]/g, '').slice(0, 1).toUpperCase()) || '?';
+            const h3 = document.createElement('h3'); h3.textContent = name; const ct = document.createElement('span'); ct.className = 'ct'; ct.textContent = v.length + ' 条 · ' + v.filter((a) => MEDIA(a['视频'])).length + ' 条可播放' + (v.length > 6 ? '，先展示 6 条' : '');
+            const bt = document.createElement('button'); bt.type = 'button'; bt.textContent = '查看 ' + name + ' 全部 ' + v.length + ' 条 →'; bt.addEventListener('click', () => { pick(name); document.getElementById('feed-sec')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+            gh.append(av, h3, ct, bt); frag.append(gh);
+            v.slice(0, 6).forEach((a) => { const c = card(a); c._a = a; frag.append(c); });
+          });
+          el.insertBefore(frag, made.pop);
+        }
+        document.querySelectorAll('#more-btn').forEach((btn) => { btn.hidden = true; });
+        return;
+      }
+      const key = fCache.key + '|' + fCache.rows.length;
+      const have = el.querySelectorAll('.ad').length;
+      if (made.key !== key || have > lim) { el.replaceChildren(made.pop); made.key = key; }
+      const from = el.querySelectorAll('.ad').length;
+      if (from < Math.min(lim, r.length)) {
+        const frag = document.createDocumentFragment();
+        r.slice(from, lim).forEach((a) => { const c = card(a); c._a = a; frag.append(c); });
+        el.insertBefore(frag, made.pop);
+      }
+      document.querySelectorAll('#more-btn').forEach((btn) => { btn.hidden = r.length <= lim; });
+    },
+    unmount(el, made) { made.pop.remove(); }
+  });
+  dash.draw('f-rest', (el) => { const r = filtered(); el.textContent = r ? String(Math.max(0, r.length - P.filt().limit)) : '—'; });
+  dash.draw('f-count', (el) => { const r = filtered(); el.textContent = r ? String(r.length) + (P.filt().brand ? '' : '（' + new Set(r.map((a) => a['品牌'])).size + ' 个品牌）') : '—'; });
+  let qt = null;
+  document.querySelectorAll('#f-q').forEach((inp) => { inp.value = P.filt().q; inp.addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => dash.setParams({ q: inp.value || null, limit: null }), 250); }); });
+  document.querySelectorAll('#f-sort').forEach((sel) => { sel.value = P.filt().sort; sel.addEventListener('change', () => dash.setParams({ sort: sel.value })); });
+  document.querySelectorAll('#more-btn').forEach((b) => b.addEventListener('click', () => dash.setParams({ limit: P.filt().limit + 36 })));
+  if ('IntersectionObserver' in window) { const btn = document.getElementById('more-btn'); if (btn) { let busy = 0; new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting) && !btn.hidden && !busy) { busy = 1; dash.setParams({ limit: P.filt().limit + 36 }); setTimeout(() => { busy = 0; }, 400); } }, { rootMargin: '600px 0px' }).observe(btn); } }
+  document.querySelectorAll('.sw0').forEach((e) => { e.style.background = fc[0]; });
+  document.querySelectorAll('.sw1').forEach((e) => { e.style.background = fc[1]; });
+  document.querySelectorAll('.sw2').forEach((e) => { e.style.background = fc[2]; });
+  document.querySelectorAll('.sw3').forEach((e) => { e.style.background = fc[3]; });
+})();
+</script>
+
+<script>
+(function () {
+  const P = window.ADX;
+  const fc = [dash.colors[0], dash.colors[1], 'var(--cds-chart-muted)', dash.colors[3]];
+  const sel = () => P.filt().brand;
+  const N = (v) => (v === '' || v == null || isNaN(+v)) ? 0 : +v;
+  dash.draw('region-bars', (el) => {
+    const s = dash.data('brands'); if (!P.status(el, s)) return;
+    const b = sel();
+    const rows = s.data.slice().sort((x, y) => N(y['美国占比']) - N(x['美国占比']));
+    P.hbar(el, rows.map((d) => ({ label: (b && d['品牌'] !== b ? '· ' : '') + d['品牌'], segs: [{ v: N(d['美国占比']), color: fc[0] }, { v: N(d['英国占比']), color: fc[1] }, { v: N(d['其他市场占比']), color: fc[2] }], text: d['主要市场'] + ' ' + d['主要市场占比'] + '%', tip: [d['品牌'], '美国 ' + N(d['美国占比']) + '%，英国 ' + N(d['英国占比']) + '%，其他 ' + N(d['其他市场占比']) + '%', 'Meta 估算触达 ' + (d['Meta估算触达'] || '—')] })), '各品牌触达地区占比，横向堆叠条形图');
+  });
+  dash.draw('gender-bars', (el) => {
+    const s = dash.data('brands'); if (!P.status(el, s)) return;
+    const rows = s.data.filter((d) => d['女性占比'] !== '' && d['女性占比'] != null).sort((x, y) => N(y['女性占比']) - N(x['女性占比']));
+    P.hbar(el, rows.map((d) => ({ label: d['品牌'], segs: [{ v: N(d['女性占比']), color: fc[1] }, { v: N(d['男性占比']), color: fc[0] }], text: (d['主力年龄段'] || '') + (d['主力年龄段占比'] ? ' ' + d['主力年龄段占比'] + '%' : ''), tip: [d['品牌'], '女性 ' + N(d['女性占比']) + '%，男性 ' + N(d['男性占比']) + '%', '主力年龄段 ' + (d['主力年龄段'] || '—') + ' ' + (d['主力年龄段占比'] || '') + '%'] })), '各品牌触达人群性别占比与主力年龄段');
+  });
+  dash.draw('live-bars', (el) => {
+    const s = dash.data('brands'); if (!P.status(el, s)) return;
+    const rows = s.data.filter((d) => N(d['累计广告数']) > 0).sort((x, y) => N(y['累计广告数']) - N(x['累计广告数']));
+    P.hbar(el, rows.map((d) => ({ label: d['品牌'], segs: [{ v: N(d['在投广告数']), color: fc[0] }, { v: Math.max(0, N(d['累计广告数']) - N(d['在投广告数'])), color: fc[2] }], text: P.nf.format(N(d['在投广告数'])) + ' / ' + P.nf.format(N(d['累计广告数'])), tip: [d['品牌'], '在投 ' + P.nf.format(N(d['在投广告数'])) + '，累计 ' + P.nf.format(N(d['累计广告数'])), '投放起始 ' + (d['投放起始'] || '—') + '，最长 ' + (d['最长投放天数'] || '—') + ' 天'] })), '各品牌在投与累计广告数，横向堆叠条形图');
+  });
+  const MON = { Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5, Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11 };
+  const mkey = (m) => { const [a, y] = m.split(' '); return +y * 12 + MON[a]; };
+  dash.draw('monthly-sub', (el) => { const b = sel(); el.textContent = b ? b + ' 每月新增广告数' : '全部 20 个品牌合计；在下方品牌列表中选择可看单个品牌'; });
+  dash.draw('monthly-line', (el) => {
+    const s = dash.data('monthly'); if (!P.status(el, s)) return;
+    const b = sel();
+    const rows = s.data.filter((d) => !b || d['品牌'] === b);
+    const byM = d3.rollups(rows, (v) => d3.sum(v, (d) => N(d['新增广告数'])), (d) => d['月份']).map(([m, v]) => ({ m, k: mkey(m), v })).sort((x, y) => x.k - y.k).slice(-12);
+    const W = Math.max(260, el.clientWidth || 400), H = 200, ml = 44, mr = 10, mt = 10, mb = 26;
+    const key = W + '|' + b + '|' + JSON.stringify(byM.map((d) => d.v));
+    if (el.dataset.k === key && el.querySelector('svg')) return; el.dataset.k = key;
+    el.replaceChildren();
+    if (!byM.length) { el.textContent = '—'; return; }
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', '每月新增广告数折线图');
+    const x = d3.scalePoint(byM.map((d) => d.m), [ml + 8, W - mr - 8]), y = d3.scaleLinear([0, d3.max(byM, (d) => d.v) || 1], [H - mb, mt]).nice();
+    svg.append('g').attr('transform', 'translate(' + ml + ',0)').call(d3.axisLeft(y).ticks(4).tickSize(-(W - ml - mr))).call((g) => { g.select('.domain').remove(); g.selectAll('line').attr('stroke', 'var(--cds-chart-grid)'); g.selectAll('text').attr('class', 'val-t'); });
+    svg.append('g').attr('transform', 'translate(0,' + (H - mb) + ')').call(d3.axisBottom(x).tickValues((() => { const step = Math.max(1, Math.ceil(byM.length * 58 / Math.max(1, W - ml - mr))); return byM.filter((d, i) => (byM.length - 1 - i) % step === 0).map((d) => d.m); })()).tickFormat((m) => m.replace(' 20', ' ')).tickSize(0)).call((g) => { g.select('.domain').remove(); g.selectAll('text').attr('class', 'lab-t'); });
+    svg.append('path').datum(byM).attr('fill', 'none').attr('stroke', dash.colors[0]).attr('stroke-width', 2).attr('d', d3.line().x((d) => x(d.m)).y((d) => y(d.v)));
+    const tt = P.tip(el);
+    svg.selectAll('circle').data(byM).join('circle').attr('cx', (d) => x(d.m)).attr('cy', (d) => y(d.v)).attr('r', 3.5).attr('fill', dash.colors[0]).on('pointermove', (e, d) => tt.show(e, [d.m, '新增 ' + P.nf.format(d.v) + ' 条'])).on('pointerleave', () => tt.hide());
+  });
+  function cell(tr, v, cls) { const td = document.createElement('td'); if (cls) td.className = cls; td.textContent = v == null || v === '' ? '—' : String(v); tr.append(td); }
+  dash.draw('brand-rows', (tb) => {
+    const s = dash.data('brands'); tb.replaceChildren(); if (s.status !== 'ok') return;
+    const b = sel();
+    s.data.slice().sort((x, y) => N(y['累计广告数']) - N(x['累计广告数'])).forEach((d) => {
+      const tr = document.createElement('tr'); if (b && d['品牌'] !== b) tr.className = 'dim';
+      cell(tr, d['品牌']); cell(tr, d['品类']); cell(tr, P.nf.format(N(d['在投广告数'])), 'num'); cell(tr, P.nf.format(N(d['累计广告数'])), 'num'); cell(tr, d['投放起始']); cell(tr, d['Meta估算触达'], 'num');
+      cell(tr, d['视频占比'] !== '' ? d['视频占比'] + '%' : '', 'num'); cell(tr, d['最长投放天数'] ? d['最长投放天数'] + ' 天' : '', 'num'); cell(tr, d['主要市场'] + ' ' + d['主要市场占比'] + '%'); cell(tr, d['美国占比'] + '%', 'num'); cell(tr, d['英国占比'] + '%', 'num'); cell(tr, d['女性占比'] !== '' ? d['女性占比'] + '%' : '', 'num'); cell(tr, d['主力年龄段']); cell(tr, P.nf.format(N(d['近12月新增广告'])), 'num');
+      tb.append(tr);
+    });
+  });
+  dash.draw('headline-rows', (tb) => {
+    const s = dash.data('headlines'); tb.replaceChildren(); if (s.status !== 'ok') return;
+    const b = sel();
+    s.data.filter((d) => !b || d['品牌'] === b).sort((x, y) => N(y['使用广告数']) - N(x['使用广告数'])).slice(0, b ? 10 : 40).forEach((d) => { const tr = document.createElement('tr'); cell(tr, d['品牌']); cell(tr, d['标题'], 'wrap'); cell(tr, P.nf.format(N(d['使用广告数'])), 'num'); cell(tr, d['最长投放天数'] + ' 天', 'num'); tb.append(tr); });
+  });
+  dash.draw('landing-rows', (tb) => {
+    const s = dash.data('landing'); tb.replaceChildren(); if (s.status !== 'ok') return;
+    const b = sel();
+    s.data.filter((d) => !b || d['品牌'] === b).sort((x, y) => N(y['广告数']) - N(x['广告数'])).slice(0, b ? 10 : 40).forEach((d) => { const tr = document.createElement('tr'); cell(tr, d['品牌']); cell(tr, d['落地页'], 'wrap'); cell(tr, P.nf.format(N(d['广告数'])), 'num'); cell(tr, d['占比'] + '%', 'num'); tb.append(tr); });
+  });
+})();
+</script>
+
+<script>
+const _bootT = performance.now();
+const bootDone = (msg) => { const b = document.getElementById('boot'); if (b) b.remove(); const m = document.getElementById('boot-msg'); if (m) { if (msg) { m.textContent = msg; setTimeout(() => m.remove(), 2200); } else m.remove(); } };
+if ('serviceWorker' in navigator && location.protocol === 'https:') { try { navigator.serviceWorker.register('sw.js').catch(() => {}); } catch (e) {} }
+fetch('data.json').then((r) => r.json()).then((d) => { dash._load(d); bootDone('已加载 ' + (d.ads ? d.ads.length : '') + ' 条素材 · ' + Math.round(performance.now() - _bootT) + ' ms'); }).catch((e) => { bootDone('数据加载失败');  document.querySelectorAll('[data-draw]').forEach((el) => { el.textContent = '数据加载失败'; }); console.error(e); });
+</script>
+</div></body></html>

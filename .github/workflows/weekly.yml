@@ -5,7 +5,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: [templates/**, pipeline/build_site.py, config/**]
+    paths: [templates/**, pipeline/**, config/**, data/raw/**]
 permissions:
   contents: write
   pages: write
@@ -25,21 +25,22 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
+      - name: ffmpeg (poster frames for video-only creatives)
+        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Fetch + normalize + match + media + annotate + site
         if: github.event_name != 'push'
         env:
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: make all
-      - name: Rebuild site only
+      - name: Refresh media + site (no secrets needed)
         if: github.event_name == 'push'
-        run: make site
+        run: make refresh
       - run: make test
       - name: Commit data snapshot
-        if: github.event_name != 'push'
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "data: weekly snapshot ${{ github.run_started_at }}"
+          commit_message: "data: ${{ github.event_name }} snapshot ${{ github.run_started_at }}"
           file_pattern: data/** site/**
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

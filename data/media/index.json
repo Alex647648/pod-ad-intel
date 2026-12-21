@@ -2323,15 +2323,15 @@
  },
  "https://media.adscan.ai/media/1256839803145791.mp4": {
   "error": "HTTPSConnectionPool(host='media.adscan.ai', port=443): Max retries exceeded with url: /media/1256839803145791.mp4 (Cause",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-21"
  },
  "https://media.adscan.ai/media/1278740910402818.mp4": {
   "error": "HTTPSConnectionPool(host='media.adscan.ai', port=443): Max retries exceeded with url: /media/1278740910402818.mp4 (Cause",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-21"
  },
  "https://media.adscan.ai/media/1141354981094099.mp4": {
   "error": "HTTPSConnectionPool(host='media.adscan.ai', port=443): Max retries exceeded with url: /media/1141354981094099.mp4 (Cause",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-21"
  },
  "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR09473740910492647425.webp": {
   "path": "thumbs/google_CR09473740910492647425.webp",
@@ -2341,15 +2341,15 @@
  },
  "https://scontent.fbog10-1.fna.fbcdn.net/v/t39.35426-6/825266879_1689644209440947_3236519810672652113_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=L-R48Ag9J78Q7kNvwGkYaBg&_nc_oc=AdpU4CrGfCtdxYpcKqOnWCChVu5ZkW5IUrl5Vom3bUUYqjREwVIUzoTss8_xzqOFF-A&_nc_zt=14&_nc_ht=scontent.fbog10-1.fna&_nc_gid=pugcSAZFaK01Gx2YhQHgcQ&_nc_ss=73389&oh=00_AQXDN96qEqgJt_aa_PaQ2VBsUK7q1elNAs5UOmgFG3UEuA&oe=6B2D3F02": {
   "error": "HTTPSConnectionPool(host='scontent.fbog10-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/825",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-21"
  },
  "https://scontent.fgcm2-1.fna.fbcdn.net/v/t39.35426-6/901418975_1681016193694485_209468963333650862_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=fEpiWT8qJ8oQ7kNvwH1-_qn&_nc_oc=AdpxDjSAr3DIzMTc-og4MgSZTW8BQc0UwUpjDIWlYy8IEwzYmmyHZCUlskNItRDBctQ&_nc_zt=14&_nc_ht=scontent.fgcm2-1.fna&_nc_gid=VfPAotRKzELSfw1mABSvZQ&_nc_ss=73389&oh=00_AQXMsRyFFitQXtSOCdNjHpwS1pEUQcFhU7IPL_tXnMQ9Yg&oe=6B2D3BC6": {
   "error": "HTTPSConnectionPool(host='scontent.fgcm2-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/9014",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-21"
  },
  "https://video.fgcm2-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNMWcyJ60hTOFx1Fa96S_Eb_DJ8lMI7ULdundnpN8W144IkWW7qgiEErQWtKaL-syZzYSjjb59BDfrPo4WG6RFsB6dpmyZ_bJ1nGloKOLoHGw.mp4?_nc_cat=104&_nc_oc=AdoZh0-XLLu507zGkBG0BJJyZgyTPdGGs9YZGd8hu0lgOc9WOPVzTSSYtqIUEqBwjug&_nc_sid=b66105&_nc_ht=video.fgcm2-1.fna.fbcdn.net&_nc_ohc=Bfpoci1PbOYQ7kNvwHsyfId&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI2MDE4MTYyMDE2OTM0NCwiYXNzZXRfYWdlX2RheXMiOjEyMjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=e8543c4d7ec44a87&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wQTQ1MzlCMEY4MjA4MUNBOEFCNDdEQUQ5ODRDQzc4MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfZXBoZW1lcmFsLzVFNEM1MjM3MzlGMkZDNjg5MUZGNTQ3MDQ1NEZFRkE4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaA6uCQyKh2FQIoAkMzLBdAJjMzMzMzMxgZZGFzaF9oMjY0LWJhc2ljLWdlbjJfNzIwcBEAdQBltp4BAA&_nc_gid=VfPAotRKzELSfw1mABSvZQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8QSCFvltEhuK_WlecAbEXa2zhDB8lumJfiZSwGL8BUFAOdnGGS_uRJIdHStwiCEV86rMM4_443wDGB3beZ3N0hF9jDn3RgMuaNDbsj9Gjl7ijuYLmHQCa2mGgA&oh=00_AQU3AEUd7zPt3VCyshk2TkclOyopqEfbeRy6w65UprY-rA&oe=6B2D3BE4": {
   "error": "HTTPSConnectionPool(host='video.fgcm2-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /o1/v/t2/f2/m366/AQNMW",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-21"
  },
  "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR16980506388486684673.webp": {
   "path": "thumbs/google_CR16980506388486684673.webp",
@@ -2413,23 +2413,23 @@
  },
  "https://scontent-ber1-1.xx.fbcdn.net/v/t39.35426-6/863389924_1072825478913432_4776193867842395647_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=DOR3l2dxWF0Q7kNvwFFMA4n&_nc_oc=AdrNIGHkO6Axo87FQwRNu0hA9xVMSf1nVIGpYxT8c9V2MXGKVzh1YRPcaTS4GS3QcFU&_nc_zt=14&_nc_ht=scontent-ber1-1.xx&_nc_gid=Kf9AqTvhsAxMcwXBGJM_WA&_nc_ss=73389&oh=00_AQU8PiTJVjp9LqwMRsH4WMUadOwscfOYCXhwdrK2iajXFg&oe=6B2D4824": {
   "error": "HTTPSConnectionPool(host='scontent-ber1-1.xx.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/863389",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-21"
  },
  "https://scontent.fmvd2-1.fna.fbcdn.net/v/t39.35426-6/926502692_1690597362651389_6193265196980311752_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=q21XFuXGQfUQ7kNvwFYLuPQ&_nc_oc=AdqrrOcjWpULR0jH2yB_9JDq1tvfvV493yuaH3UNaQJs4-tmXiI5_WcY2S5659Q1VuyskCLTwhT-MYPqLmW8VW64&_nc_zt=14&_nc_ht=scontent.fmvd2-1.fna&_nc_gid=M-uTkI5hs3HStO5nJGyluA&_nc_ss=73389&oh=00_AQWftWlJJlpNvO2hQuPyzpwexpTFo7ys5LnLrlGTqL0z5A&oe=6B2D4B4B": {
   "error": "HTTPSConnectionPool(host='scontent.fmvd2-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/9265",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-21"
  },
  "https://video.fmvd4-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQObpjSmNai154MWA17ybauDbFORe6osZluD2C5ZhgHfkCP1Z-_vfyDjoEg7KgokNVDnAxqFIRlfv6zrS_EMwp-Yh_PVU43tEMcSuDY9Ix8gNA.mp4?_nc_cat=103&_nc_oc=AdptKFW1Gq0rS_rOQgubJOMAF-Kq4mIPlcENp-WAnSb023ejeVecUQbnKdT7tFxj8XT2GCuyc_Byl5Fn8MXaMj-L&_nc_sid=b66105&_nc_ht=video.fmvd4-1.fna.fbcdn.net&_nc_ohc=cFqhIlJybPkQ7kNvwHZ2pUk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIxOTYzOTM5MDc5NTg4NzUsImFzc2V0X2FnZV9kYXlzIjoyNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=58b309ba18523428&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83MDBERjEzRTBBMkE0MURCODQ3MkVFRjAyNjI2Nzc0RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0FDOEI2NDdBMTNBQjRCM0FBMDZBMDgyRDVCMzYxMEU1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa20d3q-ebmBxUCKAJDMywXQD0AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=M-uTkI5hs3HStO5nJGyluA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2ympiDG-IsSJrxZMt3t60_1HErTG_oSqMKYXolgGudpynxlu2SiHbN9zim8z4I7bQurHFWCitI-5mz-UFc5e8DJSbrJ-dIUEQ2jxKc74QrYenHhCVdXPedYNzU&oh=00_AQVM43GEDWADifFLb-hBsuGbP7OuauVHmesCXQAIOlqwVg&oe=6B2D5A99": {
   "error": "HTTPSConnectionPool(host='video.fmvd4-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /o1/v/t2/f2/m366/AQObp",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-21"
  },
  "https://scontent.fmvd2-2.fna.fbcdn.net/v/t39.35426-6/929463630_1690375592743374_5668487215633572857_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Dkn-F6lzmeUQ7kNvwHwfqIB&_nc_oc=AdowR7xb_gh3u_ERYBvfs1xMI1jEuXJ4PC99KStMm5RFGewcoSfdSvB0eygbe05HY-9yab2Hisfl_g2TfBFPE_ID&_nc_zt=14&_nc_ht=scontent.fmvd2-2.fna&_nc_gid=M-uTkI5hs3HStO5nJGyluA&_nc_ss=73389&oh=00_AQV0kyI6l4Lypnd3QxQSD2AKNCC0V2u6u7fbPbwI8ZlY3Q&oe=6B2D2A0B": {
   "error": "HTTPSConnectionPool(host='scontent.fmvd2-2.fna.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/9294",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-21"
  },
  "https://video.fmvd3-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQOn853NmSaoLIHKL2R2cEYwCsCsj9nbUBQVFerbzE_CE-nkp0M4UKKXAgLDmO0yf11vn3xf62veP0MX3mcp059EX8_RBOhlDFdOdet_15Rr5A.mp4?_nc_cat=101&_nc_oc=AdrfPWF7Z3dVVwmBtz7xivu_fHT0DSLjIRE5fhbLd3m6jXUwhgPnn1sBkQQEXeD2BjSNiHGewkc-a7zQOPyW3NuR&_nc_sid=b66105&_nc_ht=video.fmvd3-1.fna.fbcdn.net&_nc_ohc=2bHX6TA_gA8Q7kNvwH1WhZf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2OTMwODYxMzU2NzM1NTUsImFzc2V0X2FnZV9kYXlzIjoyNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=8502292b2d65671e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DQjVEOUZBNzhGQ0I0OEY1OTJENUFBQTE4QUJGQ0NFN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQyMkFEQkFENEQxMzQ5REE5Qzg0NTRBNUZCNzAzOEJBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACami4fbyvaBBhUCKAJDMywXQC4AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=M-uTkI5hs3HStO5nJGyluA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3nj4-PAE3cgNxYzLh6pyzWKp6QrnsvC6UXPRB1VY8d--lkGnv89i32SU-iC2zlCrjrmFbsWUim-zvqx5PtCGpLojkveLzl-PBkUFEqE9gjk8a04QLZNbX1Dim0&oh=00_AQUQYQWkmZ-vmr1BBTB8l589nlnLFCeM0-UNMXxLUYHeJA&oe=6B2D438B": {
   "error": "HTTPSConnectionPool(host='video.fmvd3-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /o1/v/t2/f2/m366/AQOn8",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-21"
  },
  "https://scontent-baq1-1.xx.fbcdn.net/v/t39.35426-6/637494444_2088295688616341_1931092343442240620_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=kjME2tBuuPcQ7kNvwF9b_oo&_nc_oc=AdrhvzkvjeQ2onKzKkfpdGXWJMzHDcdRaES-C8xsUHV0XNFad6JA-u5JhuCB2uUDsrs&_nc_zt=14&_nc_ht=scontent-baq1-1.xx&_nc_gid=dErNXGXjOcGrOpbGTsTFUg&_nc_ss=73389&oh=00_AQXMAjESm-eDFHTtrDxpKpcx3HH1ff1LNdxeiXVnEYlKTQ&oe=6B2D24A8": {
   "error": "HTTPSConnectionPool(host='scontent-baq1-1.xx.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/637494",
@@ -2449,19 +2449,19 @@
  },
  "https://scontent.flim2-1.fna.fbcdn.net/v/t39.35426-6/439090710_443430981693956_3107815125740229890_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=8STrskIWOa0Q7kNvwF9kIXV&_nc_oc=AdoU3CT0KVqqV0akckFpbJ-ZlnDNqpI6G5Ojvc45twcIHDhoKcmwLpToynV_0s5Apoo&_nc_zt=14&_nc_ht=scontent.flim2-1.fna&_nc_gid=Tm0d9Fa-ZFjQ6xcIMKJ1jw&_nc_ss=73389&oh=00_AQVfg4vknM9g1jgv0zCSoi0yzRtKqtqi7z0_2qo7AkZlqQ&oe=6B2D500C": {
   "error": "HTTPSConnectionPool(host='scontent.flim2-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/4390",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-21"
  },
  "https://video.flim2-5.fna.fbcdn.net/o1/v/t2/f2/m412/AQPd1HYISpHHJt6c1EvjU_gu6I5jXW3vGXuSYB81IbgxeBMyl7nozlaQzd0xSOQzina0NMbZ9CYcP_-lcysoaH4.mp4?_nc_cat=100&_nc_oc=Adr4mpECHS_X-6ml1816I3_lKOYcnjHLBtCmfQEGQSC9MgiZxX0dmH_bn6HbcHg7vvE&_nc_sid=ef5aa3&_nc_ht=video.flim2-5.fna.fbcdn.net&_nc_ohc=3VZQQ1Rs3fMQ7kNvwFytKmO&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmFzaWNfaHEyX2hkX3Byb2dyZXNzaXZlIiwieHB2X2Fzc2V0X2lkIjoxMjMwNTE3MTc4ODM1NjI2LCJhc3NldF9hZ2VfZGF5cyI6NDE3LCJ2aV91c2VjYXNlX2lkIjoxMDY4MCwiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=Tm0d9Fa-ZFjQ6xcIMKJ1jw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=U4UtVrLCVk6XF3YkYo2062JcE50P4Nvr2eeV8RDCT8WnchvzstBoOLKc2y8YYcr69rfnHjrf1wzsp8E_Q5VUB5FH1Gj5x7lqWpYre0u9giociMdlYKzgQCy-mls&oh=00_AQV7Qe4R_kqnS5iHLVUvOZghoTRO9JY1l661YbK6KMiuQg&oe=6B2D518E": {
   "error": "HTTPSConnectionPool(host='video.flim2-5.fna.fbcdn.net', port=443): Max retries exceeded with url: /o1/v/t2/f2/m412/AQPd1",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-21"
  },
  "https://scontent-ber1-1.xx.fbcdn.net/v/t39.35426-6/668794046_1281650459972394_833886047690244557_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=aRg-vqAcR2MQ7kNvwGdmE2o&_nc_oc=AdqECkqv8urVpErjDSfDW0znz6r0BeWAUJHBOVdJP8jdGFdnKe39q1_RBH8WUEey0Oc&_nc_zt=14&_nc_ht=scontent-ber1-1.xx&_nc_gid=R_bd9LiVpOBTW8XhamVgsg&_nc_ss=73389&oh=00_AQVzX1r2cXVhVHEVtHcgn4trvghFPbtdMiN8aoKxup4v9Q&oe=6B2D4B55": {
   "error": "HTTPSConnectionPool(host='scontent-ber1-1.xx.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/668794",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-21"
  },
  "https://video-ber1-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPOB0YTECbx7E55gb8arS3pQSRzQwG-myYgrNmQzAkLT_J2I_8RELhM-jYqHmTTh5Hk1kR_CL70YTyO1Yk08sX740HqnN6dIIp86UvApSmHwA.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-ber1-1.xx.fbcdn.net&_nc_ohc=SPuUR2-8HywQ7kNvwGW7V-P&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI4MjI1ODUzOTE0MjY2OTcsImFzc2V0X2FnZV9kYXlzIjoyNjMsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=62dbca4e7bfbf683&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMTRBMDZBQTMwM0IzNjZFOThGRUQ4MEIzOThDNjQ5Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZBNEZFQjE1N0IyNTQzNDYyRTAwNDczQjNGRjE0NEFEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaSstX5i8iDChUCKAJDMywXQDX1P3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=R_bd9LiVpOBTW8XhamVgsg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3PeCa6ZB9ZFKguANOYVCT-3aJCX1m6vN5mK2C6qk7K3FlX4d1X-U_Rpu4mi-OoznCagMkNUvEGvb7Vcfyykvfmtjjv_hC_I1FJWtxhZKL4W4UotfmWOqISaelA&oh=00_AQWrAXNaXNydffVbcpqTJmD7xLvnMNQx0y0-RWmdJxo7Jg&oe=6B2D49D2": {
   "error": "HTTPSConnectionPool(host='video-ber1-1.xx.fbcdn.net', port=443): Max retries exceeded with url: /o1/v/t2/f2/m366/AQPOB0Y",
-  "fetched": "2026-12-20"
+  "fetched": "2026-12-21"
  },
  "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR07867322227237060609.webp": {
   "path": "thumbs/google_CR07867322227237060609.webp",
@@ -2660,5 +2660,769 @@
   "sha256": "98abb7e57dd24fef12f7aef331ad39188b70c036c172a88361f7196e53c3eca9",
   "bytes": 31930,
   "fetched": "2026-12-20"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1537445664636681/6a07fbde08c1a6eaf93c6c6b/07b7077a-7d9c-46cd-9846-14ef2a760894.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/925378603713755/69d03ea14dbfa8a40b21ebfa/1cbca919-b717-4091-8ded-83c5e49cf967.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1293364392409673/6a07fbde08c1a6eaf93c6c69/374c0293-7478-4994-9190-7b9a268b5751.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/854418964357498/6a07fbde08c1a6eaf93c6c68/15a494ea-e172-4eb1-b961-b102b3c5b95a.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1294824572786034/6a07fbde08c1a6eaf93c6c67/ef370b51-e8fa-4554-af5c-3bd1c4dfc7a2.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1380847107171975/69ac4f3a627a9fffb7f2aa36/38912dbc-0ce1-4e49-987a-31bf6b4241c4.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1011972085120405/6a03df5808c1a6eaf9249969/2b776d17-6f2a-473f-afce-d1ca84e4b354.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/965427909748955/69ffcb6608c1a6eaf913295b/7c4d0c57-d9fb-4770-87e0-9a60d618cc6a.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1437996331315207/697d004b09c0e6d8af617bce/3d589f81-5e5d-47c3-a691-8acb98e7de65.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1447738492878299/69d03ea14dbfa8a40b21ec4a/58117af4-acb8-4daa-9d36-359100aefe7d.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1265410695152917/69e7f9d6bdb47646c47d3acd/1dd41d3b-5439-4aac-bdaa-d0c69d700252.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1303521621921223/69ff121408c1a6eaf90f401b/6a4307c2-9a62-4df7-8619-f764b02de484.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1704441824330063/69e7f9d9bdb47646c47d3bb0/09d6bff3-f787-488b-9fbd-aa164d562319.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/749793284796265/69f5a841280f6afea173356c/6840d5b0-fd3a-43bd-9907-24c1b3279c08.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1883414245647242/69d9ef0683f2326ddf0bffbf/87b273b9-b3ee-4f39-9b30-5553e277d513.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1628221968485682/69e7f9d9bdb47646c47d3bac/551aca95-045e-4fb8-bae1-6935b1384839.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1660349711825621/69ff121308c1a6eaf90f4002/7d9ff621-af63-433c-bdaa-2cc967e985c3.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1397272825765665/69f5a841280f6afea173356d/7b32623f-abda-49bf-8839-dd3f3cae7e4a.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1546788933816320/69ff121408c1a6eaf90f4027/ce78f628-eb2d-4300-a3f4-3b4a5b7382f4.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/922875887447878/69ff121408c1a6eaf90f4036/63414a5b-dfe3-44b6-95cf-c6f394d11f32.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1317842783096994/69ff121408c1a6eaf90f402f/5c9f2387-1a32-450b-9d28-bc11b9049e34.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1480168520430200/69ff121408c1a6eaf90f403b/52ced6b2-f816-40be-8fe8-1bf094cb897b.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/26404357679265909/6a1099c724084c7ace1028a1/80d3bd8a-81e6-41ec-9097-cb4301c35fba.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/3302936986546566/6a0e522324084c7ace0313fe/379b6463-183a-4cae-a415-39dd73122ff6.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/3806213496179488/69d66d554dbfa8a40b931884/a54a7b3c-8cfc-4bb7-ad05-5f62bc94806b.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/965547973112375/6a0e522324084c7ace0313fa/b77efeb8-5ea3-4428-b285-b91db82540fa.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1300106831591939/6a0e522324084c7ace031401/57d08856-98c3-4ddb-9b93-48910f27d80a.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1304915195112956/6a1099c724084c7ace102892/f080289f-f7f8-426f-8c51-cb367e4908af.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1171228235030963/69ed9722bdb47646c497077a/840e1a3d-92df-4ae4-9b4d-d0c5eee3fa3b.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/26498629536420937/69d66d554dbfa8a40b931699/6c7e4dc2-c6a6-487d-92f8-05ec86521e2d.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2527783650904829/6892dafeef06ad841e46b09e/90f82e00-4c6b-4a12-a186-4ba59fec3f56.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/850828471408147/6a0e522424084c7ace0314a5/824c68ca-751e-4d70-b2b7-1638c17276ce.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1316223527098910/6a05414f08c1a6eaf92c584f/f7537ed8-d4d7-48f8-af85-16ea2b5a8d08.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/939406262432286/69ed9722bdb47646c4970756/aba99268-5a5f-4c49-b457-52c965b034c5.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2478851849243276/6a10965f24084c7ace10146b/eaafbcd4-9396-4c6d-a2c9-b0f12a1760d6.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1206843594760021/6a0e503b24084c7ace02fff9/da23127c-e900-4dfc-8c81-c49f8c5c363e.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/4157980721199446/6a0c2d0524084c7acef78125/6978b778-122a-40bf-844d-72085207b167.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1766242404356307/6a0c2d0624084c7acef78143/0ba32746-9203-4295-add7-8e6716ef0e02.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1850538445623377/6a0c2d0624084c7acef78144/295e6b3c-9840-419a-a94e-ddc5a2462893.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1453568882749308/6a0c2d0624084c7acef78191/1c183567-db39-46ac-93b0-aecbfcb13426.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1004102395901709/6a0c2d0624084c7acef7814b/fa80cdde-6b31-4605-8ffd-142a79c86e6d.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2214753179295553/6a0c2d0624084c7acef7813c/4b04f611-e220-4249-b067-bd71b6f3ae56.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1490498832544298/6a0c2d0624084c7acef7819c/0f5960e6-024c-457c-9d4c-dcf6ff8dea64.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1722392208918549/6a0c2d0524084c7acef7811f/ae44eb00-57ed-48b5-8239-2dca4ccfcb25.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1418103709997845/6a0e503b24084c7ace02fffe/f7a63e7e-ea4f-415b-9a6b-7478c0e78086.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/26113633814977610/6a0c2d0624084c7acef78148/1cdfc1cd-cfad-40dd-a202-d837de347d7d.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/4425987790971428/6a01253a08c1a6eaf9188478/b14eb725-4c80-4066-a799-6263cb7afc1e.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/3096559963887615/69d8f6d84dbfa8a40b0fdd00/1fa072a7-d3d8-4313-8812-f72c50874730.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/846874855138774/6a0a1b7108c1a6eaf945d0fa/80df9188-4f57-4e74-aba2-faee722a500f.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/995134899574523/6a0a1b7108c1a6eaf945d0fd/7e335774-23b5-407e-8062-5927afe53abb.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1519121596455785/6a0a1b7108c1a6eaf945d101/1b9ec6bf-6274-42bf-861d-b703577a6f22.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/963988299745948/6a05fd3008c1a6eaf930fd0b/349b788f-0a92-49d2-83ec-1d18d755b833.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/968781852191560/6a0a1b7108c1a6eaf945d0fb/ebf5478a-5ba1-45d3-9a53-321594da02a6.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1628026425077434/6a0a1b7108c1a6eaf945d0ff/eb2d12a6-e71a-44f5-81d9-e42da881e163.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1976409922960667/6a0e47c424084c7ace02c111/81472731-3d36-49c2-a0dc-5fad193757f7.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1311535233658413/6a0a1b7108c1a6eaf945d0f8/ba9d16c9-6bfa-48a0-bfa7-57a166025900.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1290202329988793/6a0a1b7108c1a6eaf945d0fe/45f0b9b8-2446-487e-9e3b-72a9454c6331.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1483264086717610/69ef2db5bdb47646c49e61d4/6007baf7-93c2-4084-905e-33405225ddd1.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/813047178292632/6a0b96ef24084c7acef52374/9c08e395-f719-4022-87c1-e7142bceb436.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/959878603686214/6a0dbabc24084c7aceff9a4e/2407395e-4931-4a6d-a297-4c9c11053a67.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/995306909564992/6a0f9ffd24084c7ace0b266a/dc93c0f0-91ef-4f03-ae8c-18f30c942e81.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1183624847199509/6a0987fe08c1a6eaf9440638/5c371947-9e66-4f7b-879a-c98b8136fa29.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1899576160723731/6a077eaf08c1a6eaf939b7c4/b5dea815-6be7-4b9f-b558-cf66d880ea9b.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/27077122205217858/6a077eaf08c1a6eaf939b7c5/6a6003b8-4617-4fcf-b1bb-cb33766d4652.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/986656117156219/6a077eaf08c1a6eaf939b7c7/bb54d996-e552-495a-bffc-b82d07327829.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1297120345944967/6a05669108c1a6eaf92d8507/9df55cc4-6e65-43b4-be6d-d2868de69e5d.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/832178679953584/6a05669108c1a6eaf92d8506/accbb705-75fd-4c75-b65f-2dbe3d63a8c0.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1409123531046073/6a05669108c1a6eaf92d8504/8f4c12d4-79f3-45f6-8326-40a1507d50f6.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/938866432488824/6a080de108c1a6eaf93cd7e6/2ca8450e-265e-4813-87d7-488367454e27.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2125922681585747/6a080de108c1a6eaf93cd7e4/f689e30f-3f27-4938-826f-70ea4447557b.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1629493324797615/6a080de108c1a6eaf93cd7ea/9bc6d104-0b43-4e59-817a-a488a3c8e51a.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1456182925804377/6a080de108c1a6eaf93cd794/45cd5fc4-0902-4020-be86-ca996cc33a55.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/996755982872094/6a080de108c1a6eaf93cd7ee/8cdd37fd-04b3-4982-8795-a266195fe801.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/982011381085450/6a0e498624084c7ace02ca2e/bb53bc24-205c-41a8-a74a-871f18394a9d.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1676022080411134/6a0c25de24084c7acef759fd/58bd25fd-f007-46e3-941f-6b6e6ce5a1d2.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1606019310474218/6a0e498624084c7ace02ca27/a2fdc331-1f2f-4253-9db2-28d153feedfd.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2021754682039732/6a080de108c1a6eaf93cd78e/54c08687-e12c-42d8-987c-ffd23a5f42af.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2157038701815281/6a080de108c1a6eaf93cd7e5/3fec8023-e0d2-414e-b328-4a672ea6f866.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1020896157286994/6a108a2624084c7ace0fcfb1/9ebbfaf7-1500-476e-88b4-01ad67d235b4.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1004731435448872/6a080de108c1a6eaf93cd7af/75920c05-9449-45f6-8869-a0c036fa60f7.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/910857922004506/6a05ed3d08c1a6eaf9308c91/8a423b10-36a1-4576-b8f9-25d898ff0bcc.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1565502054632021/6928e77ee400180cbd78c2f0/523d50cd-bbe4-4b2d-8242-78d194bcd688.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1515541393489679/6993fc11d7b54bd21a925367/af913f55-8cc5-49c3-9dfe-7d827667a25a.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/977524388572399/6a05ed3d08c1a6eaf9308c8c/6aa13f47-54e9-4af7-972e-22812f3a635b.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1492002058992023/6a03dca708c1a6eaf92489ef/58d7a6b2-a759-412c-9ee9-ccbf2e19f995.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1297320482581321/6a01153c08c1a6eaf9181769/abe24924-3c86-4ba3-abe8-f60b2c1cb426.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1156060296647503/6a01153c08c1a6eaf9181750/81030231-c009-4e1a-afec-482754709d95.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1294922338833394/6a01153c08c1a6eaf9181751/0078a5e4-893f-4ee1-9476-d1728ada9eef.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2418615051953980/6a01d6c508c1a6eaf91ab382/0364bd19-4daa-4a75-925d-161007ebe755.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1532528941824125/6a106c9224084c7ace0f2fda/6436dc16-17c3-4ead-9c38-cfbf686f2d91.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1691846348514209/6a0bfe7224084c7acef6bd30/32a1a735-ee5f-43a8-b796-bce471820bb0.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/809843501969297/6a0bfe7224084c7acef6bd31/6edfcbf9-e560-4c91-a80d-b68bcdd36bbf.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1552070199593804/6a03c63908c1a6eaf9240f9a/152615bb-b8ca-4d85-aac2-9106512e5093.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1292990452412299/6a03c63908c1a6eaf9240f98/f6146be1-8ce2-47e5-b8bd-fbd38b3012b2.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/27697670826501479/6a03c63908c1a6eaf9240f91/e4ec7516-30f0-4257-8cdb-275eba96f819.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2225684411525048/6a03c63908c1a6eaf9240f8d/69c6eff8-bbc2-402b-a06b-90f241dbca59.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1525363075840334/6a03c63908c1a6eaf9240f8c/bfe3c8dd-ac19-447e-a6c2-fed21c3af046.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/27039940238972270/6a03c63908c1a6eaf9240f99/12737061-86ca-45dc-b1d4-123e5b86b1dc.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1573744687630847/6a03c63908c1a6eaf9240f8f/ec6f3acb-88da-4f9c-b220-cc7bfd7fe467.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/816475894840767/69db2e15c949388fa9b81e2b/c81f54f0-b790-47de-94d4-b65122fb2370.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1319116450119355/6a03c63908c1a6eaf9240f8e/d892e39c-cba5-483f-b43f-92d2bd4557ea.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1366159421978636/695cb95906f16fea2383338c/904356aa-5b8d-489d-8788-0e2aa2479108.jpeg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/985884160777953/69f4f4f0280f6afea17012d8/d8f1a3b1-8f64-420b-b4e6-9e867b32e5d1.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1658149791854380/69f4f4f0280f6afea17012b5/89a6d065-6a38-402c-894e-1b347981b1de.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/970167102384652/6a059c7d08c1a6eaf92ecfcf/e090cfae-acae-4709-833a-2f4f24f5116d.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1269005788724293/69f4f4f0280f6afea17012c4/2150a37e-a35e-4bff-8c59-a058f38bab4f.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/969515212606552/6a0ded1d24084c7ace00d66c/94f33f52-92e5-412c-94aa-6334c2c75988.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1015942794201049/6a07af9408c1a6eaf93ad8b4/ee7d33c6-79f9-4d17-bac2-4985df263cb8.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/27102980065980365/6a07af9408c1a6eaf93ad8b2/698544fc-4524-4c10-9e01-5c874d2def1c.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1341266534721967/6a07af9408c1a6eaf93ad8b3/bed0291d-1ed0-4deb-a5c0-69da30b39d26.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/967373659588687/6a07af9408c1a6eaf93ad8b7/97d408d9-500e-4e52-a653-dd87d8a1fdef.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1005533095273678/6a07af9408c1a6eaf93ad8b1/f783b6b7-bf5b-42cf-a84e-3eb99c939679.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/898911333181542/69d8e5e64dbfa8a40becba4e/33235d72-3af0-4bfa-af6d-4a5f8de44820.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/966112115929297/69f4f4f0280f6afea17012d9/e1c9abb7-daf2-4889-863e-d0342b424db9.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/26523253987338548/69f4f4f0280f6afea17012d0/e1bdbe72-a20e-4175-a1d7-5dbaf7841965.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1324771989550977/6a07fbde08c1a6eaf93c6c61/4f093302-bb2a-4f70-a474-8fb793acd00a.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1336090221693597/69d03ea14dbfa8a40b21ec02/458dae43-80cc-4a5d-bc88-7330968fc22a.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/27192477120355120/69d6f4534dbfa8a40b5df418/d16c8a99-3c85-40de-ad70-d9fed74546e9.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1923915518329185/69f106aabdb47646c4a5c51e/b0037c5e-623b-415c-8954-d9a73b1278bd.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1589179978839038/69e4c8fbc58c09bbceef4f2a/0fa870bc-d324-4dd3-b74e-8558bb400d26.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1506012781095779/69e4c8fbc58c09bbceef4f2f/93657a1d-7b3c-4d4a-b283-1b5d4fa23f39.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1504704784714724/69ff121408c1a6eaf90f403f/76830f38-88fd-413a-a511-566ffc810ad2.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1331485702232127/69ff121408c1a6eaf90f4029/e5e3053a-65a9-46d9-b2c7-a0542f66df51.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1469706818277449/69f5a841280f6afea1733577/2fa66017-a8a4-4472-b1c1-b7ebe4c4e7d8.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2198400690935703/69ff121408c1a6eaf90f401f/99b01c72-4449-4a71-8a3e-11d7c84f9c23.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1503336871444806/69ff121408c1a6eaf90f4040/9cfdf8ae-d5da-4251-8fee-6dee73f0b1e2.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2139707576879371/69ff121408c1a6eaf90f4021/21a017aa-5c05-46ce-b306-2f79d50134ca.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1476245024160860/69ff121408c1a6eaf90f401e/ffac5551-7a33-4b5a-8024-462b56337f7d.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1687746715807666/69ff121408c1a6eaf90f4049/2c1a98a1-8270-4b16-9fe3-945c3e7c3c6d.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1299712881704766/6a1099c724084c7ace10289b/39a34955-514d-4d6d-8c14-7ede8e0e1534.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1861103917908030/6a1099c724084c7ace102897/ff66604d-6aae-4077-ad2f-1c5c1f4b1d9d.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2223924925076039/6a0e522324084c7ace0313fc/e0cfaa3b-cc65-493e-8e8c-5921eb0a197b.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1293583865543474/6a032ccd08c1a6eaf9208fd5/978c2046-cf35-4991-8344-9571310f4560.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1485931903164943/69e25cbac58c09bbcee5bf48/61c60ddc-0278-4874-9d0e-78a0503e1d88.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1770820003889554/6a0e522424084c7ace0314a6/930fae1a-f5ed-4ba0-bb5f-1980a58fb74d.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1015869747463354/6a0e503b24084c7ace02fff7/0628e2e6-035f-4714-8087-ab7a7f157467.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1363146202323191/6a0e503b24084c7ace02fffa/f7ca9cb1-b521-4b51-955f-33d8369fc591.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1444468854382077/6a0c2d0524084c7acef78124/5c9bbdf3-98ad-4610-8029-186a6077c0ae.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1590778035349082/6a0c2d0624084c7acef7814a/cb9a4898-39a8-48d3-9c88-71f2cebbfc24.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1961292121234537/6a0c2d0524084c7acef78122/f392958b-4d90-48b5-a592-9fd14eae5f9b.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/3433919010118610/6a0c2d0524084c7acef78114/d0346c66-eb2b-417b-9976-dfd6045dbf72.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1002142229130643/6a0c2d0624084c7acef78189/5cee57be-df9c-4f6f-bba9-6c1d97ac7f41.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/26849869478010726/6a0c2d0624084c7acef78153/fd1dd5e6-ea33-47a5-a41c-09d80bc01ed1.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2978929108979158/6a0a1b7108c1a6eaf945d0fc/76cfb1d1-f43f-4671-9315-c789f8b13290.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2487920828332911/6a0a1b7108c1a6eaf945d0f4/32eff4e8-2adc-4794-a63c-5458f811bc39.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1083211671547992/6a0a1b7108c1a6eaf945d0ed/3a380ce3-1476-4a40-bf1a-c6e70fb818b8.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/954435534106835/6a0a1b7108c1a6eaf945d0eb/15247320-401f-4b61-a963-b0509784136d.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/3253991228133788/6a0a1b7108c1a6eaf945d0f2/96c678de-28de-4d15-b4a4-2805cc8875af.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1343794027622175/6a0a1b7108c1a6eaf945d0ec/0b52bee4-4918-4fa9-a23d-f2756a5bc651.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/26554576954242268/6a0a1b7108c1a6eaf945d113/73ec3d4b-7a6f-4823-a5c2-e8f97c0b5ec8.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1660080845229521/6a0a1b7108c1a6eaf945d0ef/d35d35d8-d0b8-4d7e-a6cb-ed578e2e50fe.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2088328408696240/6a077eaf08c1a6eaf939b7c8/a920561c-e42e-45d3-b255-9e5adc6297ce.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1279470551018121/6a077eaf08c1a6eaf939b7c2/78782a71-d817-496b-8eda-6a1dc468a742.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/836313525702047/6a077eaf08c1a6eaf939b7c3/34883c48-61d8-4668-bb67-da67f9462acc.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1890700174924388/6a077eaf08c1a6eaf939b7c9/7967368a-d80b-489b-94a6-9c41b9fbd136.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/27435739346018238/6a077eaf08c1a6eaf939b7ca/48a1eb4b-4e2c-4b3d-bd1b-f972ddb00d27.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/925436563863384/6a05669108c1a6eaf92d84fd/90e9762c-2bd4-48af-a965-efe167436780.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/952439920961979/6a05669108c1a6eaf92d850a/3e19d814-2bcc-463a-baff-08ee327f37d5.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/26977761775211365/6a05669108c1a6eaf92d8503/914b55d7-eae8-4733-9835-c8db39155d8d.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1261615056136844/6a080de108c1a6eaf93cd78c/7c246d13-a0f7-44a1-8840-1d77b1d028ce.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1209717131135220/6a0c25de24084c7acef759f7/abd5400e-880f-4e51-b7c4-e0affb84aceb.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1020964924199359/6a0c25de24084c7acef759f8/0f6344c2-fd9a-4087-9827-242cbcfa2e7f.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1607340564368801/6a080de108c1a6eaf93cd7dc/1e0f0d31-6c89-424c-bb66-7c1c10d0f058.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2091431328251732/6a0c25de24084c7acef759fa/2d231802-d29d-4526-a8c5-1209fbd825bf.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1600358287723595/69e58a6ac58c09bbcef75a89/99639128-7cc6-4185-91b9-d59203c14f21.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2433439947167240/6a080de108c1a6eaf93cd7ae/23fda0c5-dc5e-44d1-9378-5003ffe6b4e5.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1480632646596626/6a0a1e1308c1a6eaf945d8a2/49170129-a870-4ee0-a260-d204a46e0151.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1662738121441508/6a03dca708c1a6eaf92489ee/e4411f57-e241-459f-8dc9-4991812da546.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/952322477411031/6a03dca708c1a6eaf92489f2/f08e7b77-d185-4490-95a3-8f6fd8bd824f.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1262959532666711/6a03dca708c1a6eaf92489e9/ec2c9069-5a2b-4410-aa41-fc99a3db0232.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/863630052687869/6a03dca708c1a6eaf92489f0/b7d12546-1a77-4094-aaa1-fbfcf773a874.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/26597729636560961/6a03dca708c1a6eaf92489f4/0e784e37-f327-4791-a4be-a57375000cb6.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1668260084325867/6a05ed3d08c1a6eaf9308c92/4c4be8ee-2b4e-40de-9606-1065e2cb8bea.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1241667451138899/6a05ed3d08c1a6eaf9308c94/9990876a-2b83-46fd-a396-617e71a1a284.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1287224806303139/6a01153c08c1a6eaf9181767/60d7ebd9-f4c7-4f79-8da7-5b43dfc1abc9.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/975442268194818/6a01153c08c1a6eaf918176a/8cee19a7-337f-4543-bbb0-b203cdb385c9.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/725956960573968/6a01153c08c1a6eaf9181765/76be0c36-301e-4e3a-90f9-d8dcf07f647b.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/852667011208938/6a03c63908c1a6eaf9240f95/0f5f9264-22dd-461f-bb1c-c5ba90db4231.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/829511890218366/6a03c63908c1a6eaf9240f94/f1b4f849-b702-4864-a62b-9ce21b845c53.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/2364441964065556/69e1f08f3f18261d3fd064e1/ebb9bc1c-4299-424f-9126-4013fd67163c.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/27144190388521304/69f67d87280f6afea178248a/b7d812de-ef5e-459a-aead-ac0d8904f95c.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/938699765827372/6a03c63908c1a6eaf9240f8a/e994f9f2-7100-49ee-bbd8-37894158a28a.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1386283023264919/69f67d87280f6afea178247e/50669650-7742-4978-a705-2393827efd76.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1280430733743426/6a03c63908c1a6eaf9240f89/cddd05ad-2946-43a2-bdd6-d4b8c842d3a8.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1503478584741056/6a03c63908c1a6eaf9240f8b/27d49dc3-c6d9-4909-92c0-f0eec1b53862.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/986166293826891/6a07af9408c1a6eaf93ad8b5/f4c6439b-c5e3-4dec-b419-afaeeab0fb83.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1365942435364570/6a07af9408c1a6eaf93ad8b6/df8e4c2f-80a2-478c-a5d2-5e259aa40468.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1323611616347317/69ff6e7a08c1a6eaf9116a99/f602c77b-1923-429d-b38f-6e5c6832e623.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1277814751087555/69f4f4f0280f6afea17012ce/a8a56983-15fa-4267-b825-1ff1d0ae0dfc.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1697700291672231/69f4f4f0280f6afea17012ba/2b94bf5e-ceef-4220-8912-e90259bdf98e.mp4": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
+ },
+ "https://motionswipefile.blob.core.windows.net/swipe-file-cached-links/swipe-file-source-link/1468787338312348/69f4f4f0280f6afea17012b8/7771d7fd-5bc9-44a3-8aca-4087b646216a.jpg": {
+  "error": "HTTPSConnectionPool(host='motionswipefile.blob.core.windows.net', port=443): Max retries exceeded with url: /swipe-file-",
+  "fetched": "2026-12-21"
  }
 }

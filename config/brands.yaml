@@ -59,51 +59,61 @@ brands:
     category: "照片书"
     domain: artifactuprising.com
     admanage_slug: artifact-uprising
+    runneth_slug: artifact-uprising
     meta_page_id: "365955500127580"
   - name: "Cuddle Clones"
     category: "宠物毛绒复刻"
     domain: cuddleclones.com
     admanage_slug: cuddle-clones
+    runneth_slug: cuddle-clones
     meta_page_id: "159786040742961"
   - name: "Mixtiles"
     category: "照片墙饰"
     domain: mixtiles.com
     admanage_slug: mixtiles
+    runneth_slug: mixtiles
     meta_page_id: "809772659057569"
   - name: "West & Willow"
     category: "宠物肖像"
     domain: westandwillow.com
     admanage_slug: west-and-willow
+    runneth_slug: west-and-willow
     meta_page_id: "101676114584040"
   - name: "MYKA"
     category: "定制首饰"
     domain: myka.com
     admanage_slug: myka
+    runneth_slug: myka
     meta_page_id: "112619474984407"
   - name: "Oak and Luna"
     category: "定制首饰"
     domain: oakandluna.com
     admanage_slug: oak-and-luna
+    runneth_slug: oak-and-luna
     meta_page_id: "755782481282515"
   - name: "Made by Mary"
     category: "定制首饰"
     domain: madebymary.com
     admanage_slug: made-by-mary
+    runneth_slug: made-by-mary
     meta_page_id: "365892133521300"
   - name: "Displate"
     category: "金属海报"
     domain: displate.com
     admanage_slug: displate
+    runneth_slug: displate
     meta_page_id: "623375534361141"
   - name: "Desenio"
     category: "墙艺海报"
     domain: desenio.co.uk
     admanage_slug: desenio
+    runneth_slug: desenio
     meta_page_id: "144873565563070"
   - name: "Orbital Clothing"
     category: "服饰"
     domain: orbitalclothing.com
     admanage_slug: ""
+    runneth_slug: orbital-clothing-store
     meta_page_id: ""
     note: "AdManage 未收录"
 
@@ -116,6 +126,7 @@ media:
   download_videos: true          # false 则只下载缩略图
   allowed_hosts: [thumbnail2.admanage.ai, files.adscan.ai, media.adscan.ai]
   allowed_suffixes: [.fbcdn.net]   # Meta 广告库快照媒体（签名链接会过期，每周重新拉取）
+  extra_hosts: [motionswipefile.blob.core.windows.net]   # Motion Inspo Library 缓存素材（runneth.com 品牌页内嵌）
 site:
   include_videos: false          # 公开站点默认只放缩略图，视频跳转原文件
   title: "POD对标品牌广告素材浏览看板"

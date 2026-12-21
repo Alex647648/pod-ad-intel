@@ -3,7 +3,7 @@ match to Meta Ad Library records for landing URL / dates / platforms, keep previ
 import json, csv, re, difflib, ast, hashlib, collections
 from common import *
 
-COLS = ["品牌","品类","来源库","素材形式","标题或钩子","文案摘录（原文）","画面或故事线","关键台词","CTA","投放天数","落地页","钩子类型","心理机制","可复用点","来源链接","id","形式大类","天数数值","缩略图","视频","原始广告页","媒体","缩略图原址","视频原址","落地页URL","Meta广告库","投放平台","开始日期","结束日期","是否在投","链接类型","ad_key","首次出现","最近出现","标注置信度","标注来源"]
+COLS = ["品牌","品类","来源库","素材形式","标题或钩子","文案摘录（原文）","画面或故事线","关键台词","CTA","投放天数","落地页","钩子类型","心理机制","可复用点","来源链接","id","形式大类","天数数值","缩略图","视频","原始广告页","媒体","缩略图原址","视频原址","落地页URL","Meta广告库","投放平台","开始日期","结束日期","是否在投","链接类型","ad_key","首次出现","最近出现","标注置信度","标注来源","媒体来源","Motion卡片"]
 FMT = {"Video": ("视频", "视频"), "Image": ("图片", "图片"), "Dynamic": ("目录", "目录·动态商品"), "Catalog": ("目录", "目录"), "Carousel": ("轮播", "轮播")}
 norm = lambda s: re.sub(r'[^0-9a-z\u4e00-\u9fff]+', '', (s or '').lower())
 
@@ -108,10 +108,12 @@ def main():
         mid = re.search(r'id=(\d+)', r.get("Meta广告库") or "")
         if mid and mid.group(1) in byid:
             mt, mv = meta_media(byid[mid.group(1)])
-            if mt or mv: r["缩略图原址"], r["视频原址"] = mt, mv; filled += 1
+            if mt or mv: r["缩略图原址"], r["视频原址"], r["媒体来源"] = mt, mv, "Meta快照"; filled += 1
     print("meta media fallback", filled)
     out = sorted(rows.values(), key=lambda r: (r["品牌"], -(int(r["天数数值"]) if r.get("天数数值") else 0)))
-    for i, r in enumerate(out, 1): r["id"] = r.get("id") or f"ad{i:03d}"
+    used_ids = [int(m.group(1)) for r in out for m in [re.match(r"ad(\d+)$", r.get("id") or "")] if m]; nxt = max(used_ids or [0]) + 1
+    for r in out:
+        if not r.get("id"): r["id"] = f"ad{nxt:03d}"; nxt += 1
     with open(ENR / "ads.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=COLS, extrasaction="ignore"); w.writeheader(); w.writerows(out)
     print("rows", len(out), "meta matched this run", hit)

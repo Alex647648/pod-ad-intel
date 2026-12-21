@@ -1,0 +1,122 @@
+# Motion(Runneth) 行 → Motion 卡片（Meta ad_archive_id）的对应表。
+# conf: manual = 人工读卡片描述核对；auto = 台词/钩子唯一命中；medium = 同类卡片中最接近的一张。
+# 不在此表的 Motion 行由 apply_runneth.py 自动对齐（只接受唯一高分命中）。
+map:
+  "West & Willow|legacy-ad133": {id: "985884160777953", conf: auto}
+  "West & Willow|legacy-ad134": {id: "1658149791854380", conf: manual}
+  "West & Willow|legacy-ad135": {id: "970167102384652", conf: manual}
+  "West & Willow|legacy-ad136": {id: "1269005788724293", conf: manual}
+  "West & Willow|legacy-ad137": {id: "969515212606552", conf: manual}
+  "West & Willow|legacy-ad138": {id: "1015942794201049", conf: manual}
+  "West & Willow|legacy-ad139": {id: "27102980065980365", conf: manual}
+  "West & Willow|legacy-ad140": {id: "1341266534721967", conf: auto}
+  "West & Willow|legacy-ad141": {id: "967373659588687", conf: manual}
+  "West & Willow|legacy-ad142": {id: "1005533095273678", conf: manual}
+  "West & Willow|legacy-ad143": {id: "898911333181542", conf: auto}
+  "West & Willow|legacy-ad144": {id: "966112115929297", conf: auto}
+  "West & Willow|legacy-ad145": {id: "26523253987338548", conf: auto}
+  "Cuddle Clones|legacy-ad146": {id: "1265410695152917", conf: auto}
+  "Cuddle Clones|legacy-ad147": {id: "1303521621921223", conf: auto}
+  "Cuddle Clones|legacy-ad148": {id: "1704441824330063", conf: manual}
+  "Cuddle Clones|legacy-ad149": {id: "749793284796265", conf: auto}
+  "Cuddle Clones|legacy-ad150": {id: "1883414245647242", conf: auto}
+  "Cuddle Clones|legacy-ad151": {id: "1628221968485682", conf: manual}
+  "Cuddle Clones|legacy-ad152": {id: "1660349711825621", conf: auto}
+  "Cuddle Clones|legacy-ad153": {id: "1397272825765665", conf: auto}
+  "Cuddle Clones|legacy-ad154": {id: "1546788933816320", conf: auto}
+  "Cuddle Clones|legacy-ad155": {id: "922875887447878", conf: auto}
+  "Cuddle Clones|legacy-ad156": {id: "1317842783096994", conf: auto}
+  "Cuddle Clones|legacy-ad157": {id: "1480168520430200", conf: auto}
+  "Mixtiles|legacy-ad158": {id: "938866432488824", conf: auto}
+  "Mixtiles|legacy-ad159": {id: "2125922681585747", conf: auto}
+  "Mixtiles|legacy-ad160": {id: "1629493324797615", conf: manual}
+  "Mixtiles|legacy-ad161": {id: "1456182925804377", conf: auto}
+  "Mixtiles|legacy-ad162": {id: "996755982872094", conf: auto}
+  "Mixtiles|legacy-ad163": {id: "982011381085450", conf: auto}
+  "Mixtiles|legacy-ad164": {id: "1676022080411134", conf: auto}
+  "Mixtiles|legacy-ad165": {id: "1606019310474218", conf: manual}
+  "Mixtiles|legacy-ad166": {id: "2021754682039732", conf: manual}
+  "Mixtiles|legacy-ad167": {id: "2157038701815281", conf: medium}
+  "Mixtiles|legacy-ad168": {id: "1020896157286994", conf: auto}
+  "Mixtiles|legacy-ad169": {id: "1004731435448872", conf: auto}
+  "Oak and Luna|legacy-ad170": {id: "910857922004506", conf: auto}
+  "Oak and Luna|legacy-ad171": {id: "1565502054632021", conf: auto}
+  "Oak and Luna|legacy-ad172": {id: "1515541393489679", conf: auto}
+  "Oak and Luna|legacy-ad173": {id: "977524388572399", conf: manual}
+  "Oak and Luna|legacy-ad175": {id: "1492002058992023", conf: manual}
+  "Oak and Luna|legacy-ad177": {id: "1297320482581321", conf: auto}
+  "Oak and Luna|legacy-ad178": {id: "1156060296647503", conf: auto}
+  "Oak and Luna|legacy-ad179": {id: "1294922338833394", conf: auto}
+  "Oak and Luna|legacy-ad180": {id: "2418615051953980", conf: auto}
+  "Oak and Luna|legacy-ad181": {id: "1532528941824125", conf: auto}
+  "MYKA|legacy-ad182": {id: "4425987790971428", conf: auto}
+  "MYKA|legacy-ad183": {id: "3096559963887615", conf: auto}
+  "MYKA|legacy-ad184": {id: "846874855138774", conf: manual}
+  "MYKA|legacy-ad185": {id: "995134899574523", conf: manual}
+  "MYKA|legacy-ad186": {id: "1519121596455785", conf: auto}
+  "MYKA|legacy-ad187": {id: "963988299745948", conf: manual}
+  "MYKA|legacy-ad188": {id: "968781852191560", conf: manual}
+  "MYKA|legacy-ad189": {id: "1628026425077434", conf: auto}
+  "MYKA|legacy-ad190": {id: "1976409922960667", conf: manual}
+  "MYKA|legacy-ad191": {id: "1311535233658413", conf: auto}
+  "MYKA|legacy-ad192": {id: "1290202329988793", conf: auto}
+  "MYKA|legacy-ad193": {id: "1483264086717610", conf: auto}
+  "Made by Mary|legacy-ad194": {id: "813047178292632", conf: manual}
+  "Made by Mary|legacy-ad195": {id: "959878603686214", conf: auto}
+  "Made by Mary|legacy-ad196": {id: "995306909564992", conf: manual}
+  "Made by Mary|legacy-ad197": {id: "1183624847199509", conf: auto}
+  "Made by Mary|legacy-ad198": {id: "1899576160723731", conf: auto}
+  "Made by Mary|legacy-ad199": {id: "27077122205217858", conf: auto}
+  "Made by Mary|legacy-ad200": {id: "986656117156219", conf: manual}
+  "Made by Mary|legacy-ad201": {id: "1297120345944967", conf: auto}
+  "Made by Mary|legacy-ad202": {id: "832178679953584", conf: auto}
+  "Made by Mary|legacy-ad203": {id: "1409123531046073", conf: auto}
+  "Made by Mary|legacy-ad205": {id: "991794416537458", conf: auto}
+  "Displate|legacy-ad206": {id: "2478851849243276", conf: manual}
+  "Displate|legacy-ad207": {id: "1206843594760021", conf: auto}
+  "Displate|legacy-ad208": {id: "4157980721199446", conf: auto}
+  "Displate|legacy-ad209": {id: "1766242404356307", conf: manual}
+  "Displate|legacy-ad210": {id: "1850538445623377", conf: manual}
+  "Displate|legacy-ad211": {id: "1453568882749308", conf: manual}
+  "Displate|legacy-ad212": {id: "1004102395901709", conf: manual}
+  "Displate|legacy-ad213": {id: "2214753179295553", conf: manual}
+  "Displate|legacy-ad214": {id: "1490498832544298", conf: auto}
+  "Displate|legacy-ad215": {id: "1722392208918549", conf: medium}
+  "Displate|legacy-ad216": {id: "1418103709997845", conf: manual}
+  "Displate|legacy-ad217": {id: "26113633814977610", conf: auto}
+  "Desenio|legacy-ad218": {id: "26404357679265909", conf: auto}
+  "Desenio|legacy-ad219": {id: "3302936986546566", conf: auto}
+  "Desenio|legacy-ad220": {id: "3806213496179488", conf: auto}
+  "Desenio|legacy-ad221": {id: "965547973112375", conf: manual}
+  "Desenio|legacy-ad222": {id: "1300106831591939", conf: auto}
+  "Desenio|legacy-ad223": {id: "1304915195112956", conf: auto}
+  "Desenio|legacy-ad224": {id: "1171228235030963", conf: auto}
+  "Desenio|legacy-ad225": {id: "26498629536420937", conf: auto}
+  "Desenio|legacy-ad226": {id: "2527783650904829", conf: auto}
+  "Desenio|legacy-ad227": {id: "850828471408147", conf: auto}
+  "Desenio|legacy-ad228": {id: "1316223527098910", conf: manual}
+  "Desenio|legacy-ad229": {id: "939406262432286", conf: auto}
+  "Artifact Uprising|legacy-ad230": {id: "1537445664636681", conf: auto}
+  "Artifact Uprising|legacy-ad231": {id: "925378603713755", conf: auto}
+  "Artifact Uprising|legacy-ad232": {id: "826990977124051", conf: auto}
+  "Artifact Uprising|legacy-ad233": {id: "1293364392409673", conf: auto}
+  "Artifact Uprising|legacy-ad234": {id: "854418964357498", conf: auto}
+  "Artifact Uprising|legacy-ad235": {id: "1294824572786034", conf: auto}
+  "Artifact Uprising|legacy-ad236": {id: "1380847107171975", conf: auto}
+  "Artifact Uprising|legacy-ad237": {id: "1011972085120405", conf: auto}
+  "Artifact Uprising|legacy-ad238": {id: "965427909748955", conf: auto}
+  "Artifact Uprising|legacy-ad239": {id: "1437996331315207", conf: auto}
+  "Artifact Uprising|legacy-ad240": {id: "1447738492878299", conf: auto}
+  "Artifact Uprising|legacy-ad241": {id: "1178755260947824", conf: auto}
+  "Orbital Clothing|legacy-ad242": {id: "1691846348514209", conf: auto}
+  "Orbital Clothing|legacy-ad243": {id: "809843501969297", conf: auto}
+  "Orbital Clothing|legacy-ad244": {id: "1552070199593804", conf: auto}
+  "Orbital Clothing|legacy-ad245": {id: "1292990452412299", conf: manual}
+  "Orbital Clothing|legacy-ad246": {id: "27697670826501479", conf: auto}
+  "Orbital Clothing|legacy-ad247": {id: "2225684411525048", conf: auto}
+  "Orbital Clothing|legacy-ad248": {id: "1525363075840334", conf: auto}
+  "Orbital Clothing|legacy-ad249": {id: "27039940238972270", conf: auto}
+  "Orbital Clothing|legacy-ad250": {id: "1573744687630847", conf: auto}
+  "Orbital Clothing|legacy-ad251": {id: "816475894840767", conf: auto}
+  "Orbital Clothing|legacy-ad252": {id: "1319116450119355", conf: manual}
+  "Orbital Clothing|legacy-ad253": {id: "1366159421978636", conf: auto}

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8"><title>POD对标品牌广告素材浏览看板</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="claude:search" content="美国 POD 对标品牌 Meta 广告素材浏览看板：21 个个性化礼品品牌 427 条广告，按 Facebook 信息流卡片展示，可筛选品牌、形式、心理机制，卡片内播放视频，悬停查看投放数据；附品牌投放概览（在投/累计、触达地区与人群、每月新增、标题与落地页）。静态公开版（轻量：视频跳转原始文件），无需登录。">
+<meta name="claude:search" content="美国 POD 对标品牌 Meta 广告素材浏览看板：21 个个性化礼品品牌 503 条广告，按 Facebook 信息流卡片展示，可筛选品牌、形式、心理机制，卡片内播放视频，悬停查看投放数据；附品牌投放概览（在投/累计、触达地区与人群、每月新增、标题与落地页）。静态公开版（轻量：视频跳转原始文件），无需登录。">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <style>
 :root{--font-anthropic-sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;--font-anthropic-serif:Georgia,"Songti SC",serif;
@@ -94,6 +94,9 @@ let _resizeT; addEventListener('resize', () => { clearTimeout(_resizeT); _resize
 @keyframes spin{to{transform:rotate(360deg)}}
 .adx .ad .md .vmsg{position:absolute;left:8px;right:8px;bottom:8px;font-size:11px;color:#fff;background:rgba(0,0,0,.6);border-radius:6px;padding:4px 8px;text-align:center}
 .adx .ad .md .vmsg a{color:#fff}
+.adx .ad .md a.nomedia{color:var(--color-fg);text-decoration:none}
+.adx .ad .md a.nomedia:hover{text-decoration:underline}
+.adx .chip.src-tag{opacity:.8}
 .adx .ad .md .nomedia{font-size:10.5px;color:var(--color-fg-muted);border:1px dashed var(--color-border-line);border-radius:4px;padding:2px 6px}
 .adx .sentinel{height:1px}
 .adx .ad .md .th{display:block;width:100%;max-height:420px;object-fit:contain;background:#000}
@@ -519,7 +522,7 @@ dash.calc('brand_mech', { title: '品牌主打机制', description: '每个品�
         const spin = document.createElement('div'); spin.className = 'spin'; md.append(spin);
         const done = () => { spin.remove(); md.classList.remove('ld'); };
         v.addEventListener('loadeddata', done, { once: true }); v.addEventListener('canplay', done, { once: true }); v.addEventListener('playing', done, { once: true });
-        v.addEventListener('error', () => { done(); const m = document.createElement('div'); m.className = 'vmsg'; m.textContent = '视频加载失败，'; const l = document.createElement('a'); l.href = vid; l.target = '_blank'; l.rel = 'noopener'; l.textContent = '在新标签页打开原始文件 ↗'; m.append(l); md.append(m); }, { once: true });
+        v.addEventListener('error', () => { done(); const m = document.createElement('div'); m.className = 'vmsg'; const lib = /^https:\/\//.test(a['Meta广告库'] || '') ? a['Meta广告库'] : ''; const exp = /fbcdn/.test(vid); m.textContent = exp ? 'Meta 临时链接已过期，' : '视频加载失败，'; const l = document.createElement('a'); l.href = (exp && lib) ? lib : vid; l.target = '_blank'; l.rel = 'noopener'; l.textContent = (exp && lib) ? '到 Meta 广告库观看 ↗' : '在新标签页打开原始文件 ↗'; m.append(l); if (!exp && lib) { const l2 = document.createElement('a'); l2.href = lib; l2.target = '_blank'; l2.rel = 'noopener'; l2.textContent = '，或到 Meta 广告库观看 ↗'; m.append(l2); } md.append(m); }, { once: true });
         v.addEventListener('play', () => { document.querySelectorAll('.adx video').forEach((o) => { if (o !== v && !o.paused) o.pause(); }); });
         v.src = vid; md.append(v); P.watchVideo(v, md, thumb);
         if (autoplay) v.play().catch(() => {});
@@ -540,7 +543,9 @@ dash.calc('brand_mech', { title: '品牌主打机制', description: '每个品�
       }
     } else {
       const ic = document.createElement('div'); ic.className = 'ic'; ic.textContent = a['形式大类'] === '视频' ? '▶' : (a['形式大类'] === '目录' ? '⊞' : '▣'); md.append(ic);
-      const nm = document.createElement('span'); nm.className = 'nomedia'; nm.textContent = '无原始媒体 · ' + (/Motion/.test(a['来源库'] || '') ? 'Motion 库只提供分镜摘要' : /AdManage/.test(a['来源库'] || '') ? 'AdManage 文案/标题汇总条目，非单条素材' : '仅文案与画面描述'); md.append(nm);
+      const nm = document.createElement('span'); nm.className = 'nomedia'; nm.textContent = '无原始媒体 · ' + (/Motion/.test(a['来源库'] || '') ? 'Motion 库只提供分镜摘要' : /AdManage/.test(a['来源库'] || '') ? 'AdManage 文案/标题汇总条目（30–250 条广告共用，原素材已下架）' : '仅文案与画面描述'); md.append(nm);
+      const q0 = (a['文案摘录（原文）'] && a['文案摘录（原文）'] !== '—' ? a['文案摘录（原文）'] : a['标题或钩子'] || '').replace(/[\u{1F000}-\u{1FFFF}\u2600-\u27BF]/gu, '').trim().split(/[.!?—]/)[0].slice(0, 70).trim();
+      if (q0) { const sq = document.createElement('a'); sq.className = 'nomedia'; sq.style.marginLeft = '6px'; sq.href = 'https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&media_type=all&search_type=keyword_exact_phrase&q=' + encodeURIComponent('"' + q0 + '"'); sq.target = '_blank'; sq.rel = 'noopener'; sq.textContent = '在 Meta 广告库搜这句文案 ↗'; md.append(sq); }
       if (a['画面或故事线'] && a['画面或故事线'] !== '—') { const sc = document.createElement('div'); sc.className = 'sc'; sc.textContent = a['画面或故事线']; md.append(sc); }
       if (a['关键台词'] && a['关键台词'] !== '—' && a['关键台词'] !== body) { const ql = document.createElement('div'); ql.className = 'ql'; ql.textContent = '“' + a['关键台词'] + '”'; md.append(ql); }
     }
@@ -556,6 +561,8 @@ dash.calc('brand_mech', { title: '品牌主打机制', description: '每个品�
     const meta = document.createElement('div'); meta.className = 'meta';
     const m1 = document.createElement('span'); m1.className = 'chip m'; m1.style.background = 'color-mix(in srgb, ' + dash.colors[0] + ' 14%, transparent)'; m1.textContent = a['心理机制'] || '未标注'; if (!a['心理机制'] || a['心理机制'] === '未标注') m1.style.background = 'transparent'; meta.append(m1);
     if (a['钩子类型']) { const m2 = document.createElement('span'); m2.className = 'chip'; m2.textContent = a['钩子类型']; meta.append(m2); }
+    const MS = { 'Motion卡片·人工核对': ['媒体：Motion 卡片 · 已核对', ''], 'Motion卡片·自动对齐': ['媒体：Motion 卡片', ''], 'Motion卡片·近似': ['媒体：近似匹配', '同品牌同主题中最接近的一张，可能不是原素材'], 'Motion卡片·品牌页新增': ['Motion 品牌页新增', 'Motion 品牌页上的其他广告，未做心理机制标注'], 'Meta快照': ['媒体：Meta 快照', 'Meta 广告库临时链接，每周刷新'] };
+    const ms = MS[a['媒体来源'] || '']; if (ms) { const m4 = document.createElement('span'); m4.className = 'chip src-tag'; m4.textContent = ms[0]; m4.title = ms[1] || a['媒体来源']; if (/近似/.test(a['媒体来源'])) m4.style.borderStyle = 'dashed'; meta.append(m4); }
     if (a['可复用点'] && a['可复用点'] !== '—') { const m3 = document.createElement('span'); m3.className = 'chip'; m3.textContent = a['可复用点']; meta.append(m3); }
     const links = document.createElement('span'); links.className = 'src';
     if (/^https:\/\//.test(a['Meta广告库'] || '')) { const s0 = document.createElement('a'); s0.href = a['Meta广告库']; s0.target = '_blank'; s0.rel = 'noopener'; s0.textContent = 'Meta库 ↗'; links.append(s0, ' '); }
