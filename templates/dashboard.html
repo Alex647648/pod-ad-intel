@@ -39,7 +39,13 @@ window.dash = (function () {
 })();
 let _resizeT; addEventListener('resize', () => { clearTimeout(_resizeT); _resizeT = setTimeout(() => dash.setParams({}), 150); });
 </script>
-</head><body><div class="page">
+<link rel="preconnect" href="https://files.adscan.ai"><link rel="preconnect" href="https://thumbnail2.admanage.ai">
+<style>
+#boot{position:fixed;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#1877F2,#8A3AB9);transform-origin:left;animation:bootbar 1.4s ease-in-out infinite;z-index:99}
+@keyframes bootbar{0%{transform:scaleX(.05)}50%{transform:scaleX(.7)}100%{transform:scaleX(.05);transform-origin:right}}
+#boot-msg{position:fixed;top:8px;right:12px;font-size:12px;color:var(--color-fg-muted);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:8px;padding:4px 10px;z-index:99}
+</style>
+</head><body><div id="boot"></div><div id="boot-msg">正在加载数据…</div><div class="page">
 <div class="topbar"><span>数据截至 2026-12-20 · 来源：AdManage（Meta 广告库索引）、Meta 广告库（Adyntel）· 静态公开版（轻量：视频跳转原始文件）</span><span><a href="https://admanage.ai/ad-library" target="_blank" rel="noopener">AdManage</a> · <a href="https://www.facebook.com/ads/library/" target="_blank" rel="noopener">Meta Ad Library</a></span></div>
 <style>
 .adx{display:flex;flex-direction:column;gap:var(--cds-gap-xl);font-family:var(--font-anthropic-sans);color:var(--color-fg)}
@@ -79,7 +85,17 @@ let _resizeT; addEventListener('resize', () => { clearTimeout(_resizeT); _resize
 .adx .ad .md .ic{width:44px;height:44px;border-radius:50%;background:var(--color-panel);border:1px solid var(--color-border-line);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:var(--color-fg-muted)}
 .adx .ad .md .sc{font-size:12px;color:var(--color-fg-muted);max-width:28ch}
 .adx .ad .md .ql{font-size:12.5px;color:var(--color-fg);font-style:italic;max-width:30ch}
-.adx .ad .md.has{padding:0;min-height:0;background:#000;display:block}
+.adx .ad .md.has{padding:0;min-height:240px;background:#000;display:block}
+.adx .ad .md.has.ld{background:linear-gradient(100deg,#1c1c1c 30%,#2a2a2a 50%,#1c1c1c 70%);background-size:200% 100%;animation:shim 1.2s linear infinite}
+@keyframes shim{to{background-position:-200% 0}}
+.adx .ad .md .th{opacity:0;transition:opacity .25s}
+.adx .ad .md .th.in{opacity:1}
+.adx .ad .md .spin{position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;border:3px solid rgba(255,255,255,.25);border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+.adx .ad .md .vmsg{position:absolute;left:8px;right:8px;bottom:8px;font-size:11px;color:#fff;background:rgba(0,0,0,.6);border-radius:6px;padding:4px 8px;text-align:center}
+.adx .ad .md .vmsg a{color:#fff}
+.adx .ad .md .nomedia{font-size:10.5px;color:var(--color-fg-muted);border:1px dashed var(--color-border-line);border-radius:4px;padding:2px 6px}
+.adx .sentinel{height:1px}
 .adx .ad .md .th{display:block;width:100%;max-height:420px;object-fit:contain;background:#000}
 .adx .ad .md .vd{display:block;width:100%;max-height:420px;min-height:170px;background:#000}
 .adx .ad .md a.play{display:flex;align-items:center;justify-content:center;text-decoration:none}
@@ -155,7 +171,7 @@ let _resizeT; addEventListener('resize', () => { clearTimeout(_resizeT); _resize
 <div class="adx" data-read lang="zh-CN">
   <header id="top">
     <h1>POD对标品牌广告素材浏览看板</h1>
-    <p class="lead" id="takeaway">素材库共 <b data-draw="h-n" data-source="kpi" data-field="n" data-row="0" class="dash-skeleton">—</b> 组广告，来自 <b data-draw="h-b" data-source="kpi" data-field="brands" data-row="0" class="dash-skeleton">—</b> 个品牌。视频占 <b data-draw="h-v" data-source="kpi" data-field="video_share" data-row="0" class="dash-skeleton">—</b>%，最常见的心理机制是“<b data-draw="h-m" data-source="kpi" data-field="top_mech" data-row="0" class="dash-skeleton">—</b>”。下方信息流按 Facebook 广告卡片版式还原每条素材：主页、正文、素材区、标题、CTA 和落地域名。有 <b data-draw="h-media" data-source="kpi" data-field="with_media" data-row="0" class="dash-skeleton">—</b> 条带原始缩略图，其中 <b data-draw="h-video" data-source="kpi" data-field="with_video" data-row="0" class="dash-skeleton">—</b> 条可在卡片内直接播放视频（文件已存入看板）；没有媒体的用形式标签和画面描述代替。</p>
+    <p class="lead" id="takeaway">素材库共 <b data-draw="h-n" data-source="kpi" data-field="n" data-row="0" class="dash-skeleton">—</b> 组广告，来自 <b data-draw="h-b" data-source="kpi" data-field="brands" data-row="0" class="dash-skeleton">—</b> 个品牌。视频占 <b data-draw="h-v" data-source="kpi" data-field="video_share" data-row="0" class="dash-skeleton">—</b>%，最常见的心理机制是“<b data-draw="h-m" data-source="kpi" data-field="top_mech" data-row="0" class="dash-skeleton">—</b>”。下方信息流按 Facebook 广告卡片版式还原每条素材：主页、正文、素材区、标题、CTA 和落地域名。有 <b data-draw="h-media" data-source="kpi" data-field="with_media" data-row="0" class="dash-skeleton">—</b> 条带原始缩略图，其中 <b data-draw="h-video" data-source="kpi" data-field="with_video" data-row="0" class="dash-skeleton">—</b> 条可在卡片内直接播放视频（点击播放后才开始加载，滚出视野自动暂停）；没有媒体的用形式标签和画面描述代替。</p>
   </header>
 
   <section class="kpis" id="kpis">
@@ -328,7 +344,18 @@ window.ADX = (function () {
   let _def = null;
   const defBrand = () => { if (_def) return _def; const s = dash.data('ads'); if (s.status !== 'ok') return ''; _def = (d3.rollups(s.data, (v) => v.length, (a) => a['品牌']).sort((a, b) => b[1] - a[1])[0] || [''])[0]; return _def; };
   const filt = () => { const p = dash.params() || {}; return { brand: p.brand === '*' ? '' : (p.brand || defBrand()), fmt: p.fmt || '', mech: p.mech || '', media: p.media || '', q: p.q || '', sort: p.sort || 'media', limit: +p.limit || 36 }; };
-  return { N, nf, status, tip, hbar, color, filt };
+  let vio = null;
+  function watchVideo(v, md, thumb) {
+    if (!('IntersectionObserver' in window)) return;
+    if (!vio) vio = new IntersectionObserver((es) => es.forEach((e) => {
+      const el = e.target; if (!e.isIntersecting) {
+        if (!el.paused) el.pause();
+        if (el._src && e.boundingClientRect.top && Math.abs(e.boundingClientRect.top) > innerHeight * 3 && el.readyState > 0) { el._t = el.currentTime; el.removeAttribute('src'); el.load(); el._unloaded = true; }
+      } else if (el._unloaded) { el.src = el._src; el.currentTime = el._t || 0; el._unloaded = false; }
+    }), { rootMargin: '200px 0px' });
+    v._src = v.src; vio.observe(v);
+  }
+  return { N, nf, status, tip, hbar, color, filt, watchVideo };
 })();
 </script>
 
@@ -486,24 +513,34 @@ dash.calc('brand_mech', { title: '品牌主打机制', description: '每个品�
     const vid = /^(https:\/\/|\/_blob\/|media\/)/.test(a['视频'] || '') ? a['视频'] : '';
     if (thumb || vid) {
       md.classList.add('has');
-      const local = /^(\/_blob\/|media\/)/.test(vid);
-      const mountVideo = () => { const v = document.createElement('video'); v.controls = true; v.playsInline = true; v.preload = 'none'; if (thumb) v.poster = thumb; v.src = vid; v.className = 'vd'; return v; };
+      md.classList.add('ld');
+      const mountVideo = (autoplay) => {
+        const v = document.createElement('video'); v.controls = true; v.playsInline = true; v.preload = autoplay ? 'auto' : 'metadata'; v.muted = false; if (thumb) v.poster = thumb; v.className = 'vd'; v.crossOrigin = null;
+        const spin = document.createElement('div'); spin.className = 'spin'; md.append(spin);
+        const done = () => { spin.remove(); md.classList.remove('ld'); };
+        v.addEventListener('loadeddata', done, { once: true }); v.addEventListener('canplay', done, { once: true }); v.addEventListener('playing', done, { once: true });
+        v.addEventListener('error', () => { done(); const m = document.createElement('div'); m.className = 'vmsg'; m.textContent = '视频加载失败，'; const l = document.createElement('a'); l.href = vid; l.target = '_blank'; l.rel = 'noopener'; l.textContent = '在新标签页打开原始文件 ↗'; m.append(l); md.append(m); }, { once: true });
+        v.addEventListener('play', () => { document.querySelectorAll('.adx video').forEach((o) => { if (o !== v && !o.paused) o.pause(); }); });
+        v.src = vid; md.append(v); P.watchVideo(v, md, thumb);
+        if (autoplay) v.play().catch(() => {});
+        return v;
+      };
       if (thumb) {
-        const img = document.createElement('img'); img.className = 'th'; img.loading = 'lazy'; img.decoding = 'async'; img.alt = a['标题或钩子'] || ''; img.src = thumb;
-        md.append(img);
+        const img = document.createElement('img'); img.className = 'th'; img.loading = 'lazy'; img.decoding = 'async'; img.alt = a['标题或钩子'] || '';
+        img.addEventListener('load', () => { img.classList.add('in'); md.classList.remove('ld'); }, { once: true });
+        img.addEventListener('error', () => { md.classList.remove('ld'); img.alt = '缩略图加载失败'; }, { once: true });
+        img.src = thumb; md.append(img);
         if (vid) {
-          const play = document.createElement(local ? 'button' : 'a'); play.className = 'play'; play.setAttribute('aria-label', '播放视频'); play.textContent = '▶';
-          if (local) { play.type = 'button'; play.addEventListener('click', () => { const v = mountVideo(); img.replaceWith(v); play.remove(); v.play().catch(() => {}); }); }
-          else { play.href = vid; play.target = '_blank'; play.rel = 'noopener'; }
+          const play = document.createElement('button'); play.type = 'button'; play.className = 'play'; play.setAttribute('aria-label', '播放视频'); play.textContent = '▶';
+          play.addEventListener('click', () => { play.remove(); md.classList.add('ld'); const v = mountVideo(true); img.remove(); });
           md.append(play);
         }
-      } else if (local) {
-        md.append(mountVideo());
       } else {
-        const l = document.createElement('a'); l.className = 'play'; l.href = vid; l.target = '_blank'; l.rel = 'noopener'; l.textContent = '▶'; md.append(l);
+        md.classList.remove('ld'); mountVideo(false);
       }
     } else {
       const ic = document.createElement('div'); ic.className = 'ic'; ic.textContent = a['形式大类'] === '视频' ? '▶' : (a['形式大类'] === '目录' ? '⊞' : '▣'); md.append(ic);
+      const nm = document.createElement('span'); nm.className = 'nomedia'; nm.textContent = '无原始媒体 · ' + (a['来源库'] && a['来源库'] !== '—' ? a['来源库'] + ' 分镜摘要' : '仅文案与画面描述'); md.append(nm);
       if (a['画面或故事线'] && a['画面或故事线'] !== '—') { const sc = document.createElement('div'); sc.className = 'sc'; sc.textContent = a['画面或故事线']; md.append(sc); }
       if (a['关键台词'] && a['关键台词'] !== '—' && a['关键台词'] !== body) { const ql = document.createElement('div'); ql.className = 'ql'; ql.textContent = '“' + a['关键台词'] + '”'; md.append(ql); }
     }
@@ -601,6 +638,7 @@ dash.calc('brand_mech', { title: '品牌主打机制', description: '每个品�
   document.querySelectorAll('#f-q').forEach((inp) => { inp.value = P.filt().q; inp.addEventListener('input', () => { clearTimeout(qt); qt = setTimeout(() => dash.setParams({ q: inp.value || null, limit: null }), 250); }); });
   document.querySelectorAll('#f-sort').forEach((sel) => { sel.value = P.filt().sort; sel.addEventListener('change', () => dash.setParams({ sort: sel.value })); });
   document.querySelectorAll('#more-btn').forEach((b) => b.addEventListener('click', () => dash.setParams({ limit: P.filt().limit + 36 })));
+  if ('IntersectionObserver' in window) { const btn = document.getElementById('more-btn'); if (btn) { let busy = 0; new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting) && !btn.hidden && !busy) { busy = 1; dash.setParams({ limit: P.filt().limit + 36 }); setTimeout(() => { busy = 0; }, 400); } }, { rootMargin: '600px 0px' }).observe(btn); } }
   document.querySelectorAll('.sw0').forEach((e) => { e.style.background = fc[0]; });
   document.querySelectorAll('.sw1').forEach((e) => { e.style.background = fc[1]; });
   document.querySelectorAll('.sw2').forEach((e) => { e.style.background = fc[2]; });
@@ -676,6 +714,9 @@ dash.calc('brand_mech', { title: '品牌主打机制', description: '每个品�
 </script>
 
 <script>
-fetch('data.json').then((r) => r.json()).then((d) => dash._load(d)).catch((e) => { document.querySelectorAll('[data-draw]').forEach((el) => { el.textContent = '数据加载失败'; }); console.error(e); });
+const _bootT = performance.now();
+const bootDone = (msg) => { const b = document.getElementById('boot'); if (b) b.remove(); const m = document.getElementById('boot-msg'); if (m) { if (msg) { m.textContent = msg; setTimeout(() => m.remove(), 2200); } else m.remove(); } };
+if ('serviceWorker' in navigator && location.protocol === 'https:') { try { navigator.serviceWorker.register('sw.js').catch(() => {}); } catch (e) {} }
+fetch('data.json').then((r) => r.json()).then((d) => { dash._load(d); bootDone('已加载 ' + (d.ads ? d.ads.length : '') + ' 条素材 · ' + Math.round(performance.now() - _bootT) + ' ms'); }).catch((e) => { bootDone('数据加载失败');  document.querySelectorAll('[data-draw]').forEach((el) => { el.textContent = '数据加载失败'; }); console.error(e); });
 </script>
 </div></body></html>

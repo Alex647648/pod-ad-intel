@@ -1,5 +1,5 @@
 """Stage 4: build site/ from templates/dashboard.html + enriched/normalized tables. Also archives a dated copy under site/<RUN_DATE>/."""
-import csv, json, shutil
+import hashlib, csv, json, shutil
 from common import *
 
 SITE = ROOT / "site"
@@ -29,6 +29,8 @@ def main():
     json.dump(data, open(SITE / "data.json", "w", encoding="utf-8"), ensure_ascii=False)
     html = open(ROOT / "templates" / "dashboard.html", encoding="utf-8").read().replace("数据截至 2026-12-20", f"数据截至 {RUN_DATE}")
     open(SITE / "index.html", "w", encoding="utf-8").write(html)
+    sw = open(ROOT / "templates" / "sw.js", encoding="utf-8").read().replace("__VER__", RUN_DATE + "-" + hashlib.sha1(html.encode()).hexdigest()[:8])
+    open(SITE / "sw.js", "w", encoding="utf-8").write(sw)
     # weekly snapshot of the data (not media) + history table
     hist = ENR / "history" / f"ads_{RUN_DATE}.csv"
     if not hist.exists(): shutil.copy(ENR / "ads.csv", hist)
