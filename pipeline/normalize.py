@@ -11,7 +11,8 @@ def parse_ads(md, brand, slug):
     out = []
     for m in pat.finditer(md):
         n, status, body, link, fmt, dom = m.groups()
-        th = re.search(r'thumbnail2\.admanage\.ai/ad-thumb/\d+/(\d+)/([\w-]+)\.webp', body)
+        th = re.search(r'thumbnail2\.admanage\.ai/ad-thumb/\d+/(\d+|google)/([\w-]+)\.webp', body)
+        th_any = re.search(r'https://thumbnail2\.admanage\.ai/ad-thumb/\d+/([\w\-/\.]+?\.(?:webp|jpg|jpeg|png))', body)
         lines = [l.strip().strip("\\") for l in body.split("\n")]
         lines = [l for l in lines if l and not l.startswith("![") and l != "Preview unavailable"]
         copy = lines[0] if lines else ""; tail = lines[1:]
@@ -21,7 +22,7 @@ def parse_ads(md, brand, slug):
         days = re.search(r'(\d+)d live', status); ran = re.search(r'Ran ([A-Za-z]{3} \d{4})', status); var = re.search(r'×(\d+) variants', status)
         out.append(dict(brand=brand, slug=slug, rank=int(n), status=status, days=days.group(1) if days else "", ran=ran.group(1) if ran else "",
             variants=var.group(1) if var else "1", winner="Winner" in status, fmt=fmt.strip(), domain=dom.strip(), copy=copy, headline=headline, cta=cta,
-            thumb=f"https://thumbnail2.admanage.ai/ad-thumb/480/{page}/{tid}.webp" if th else "", video=f"https://files.adscan.ai/{page}/{cid}.mp4" if (th and tid.endswith("-thumb")) else "",
+            thumb=f"https://thumbnail2.admanage.ai/ad-thumb/480/{page}/{tid}.webp" if th else (th_any.group(0) if th_any else ""), video=f"https://files.adscan.ai/{page}/{cid}.mp4" if (th and tid.endswith("-thumb") and page != "google") else "",
             creative_id=cid, page_id=page, admanage=link))
     return out
 
@@ -72,8 +73,8 @@ def main():
         d = json.load(open(f, encoding="utf-8")); vid = ""
         for j in (d.get("metadata", {}).get("jsonLd") or []):
             if isinstance(j, dict) and j.get("@type") == "VideoObject": vid = j.get("contentUrl", "")
-        th = re.search(r'thumbnail2\.admanage\.ai/ad-thumb/480/(\d+)/([\w-]+)\.webp', d["markdown"])
-        fix[d["url"]] = (vid, f"https://thumbnail2.admanage.ai/ad-thumb/480/{th.group(1)}/{th.group(2)}.webp" if th else "")
+        th = re.search(r'https://thumbnail2\.admanage\.ai/ad-thumb/\d+/([\w\-/\.]+?\.(?:webp|jpg|jpeg|png))', d["markdown"])
+        fix[d["url"]] = (vid, th.group(0) if th else "")
     for a in ads:
         v, t = fix.get(a["admanage"], ("", ""))
         a["video"] = a["video"] or v; a["thumb"] = a["thumb"] or t

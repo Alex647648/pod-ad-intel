@@ -22,7 +22,9 @@ def main():
                     if not dst.exists(): shutil.copy(src, dst)
                     r[col] = "media/" + src.name
                 else:
-                    r[col] = r.get("视频原址", "") if col == "视频" else ""
+                    r[col] = r.get("视频原址", "") if col == "视频" else r.get("缩略图原址", "")
+            elif not p:
+                r[col] = r.get("视频原址", "") if col == "视频" else r.get("缩略图原址", "")
         r["媒体"] = "有" if (r["缩略图"] or r["视频"]) else "无"
     data = {"ads": ads, "generated": RUN_DATE}
     for n in ("brands", "monthly", "headlines", "landing", "regions", "ages"): data[n] = read(n, NORM)

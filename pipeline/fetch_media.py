@@ -10,10 +10,11 @@ def main():
     for r in rows:
         for col, sub in (("缩略图原址", "thumbs"), ("视频原址", "videos")):
             u = r.get(col, "")
-            if not u.startswith("http") or u in index or (sub == "videos" and not dl_video): continue
-            host = urllib.parse.urlparse(u).hostname
-            if host not in allowed: index[u] = {"error": "host not allowed"}; continue
-            name = u.split("ad-thumb/480/")[-1].replace("https://", "").replace("/", "_")
+            if not u.startswith("http") or index.get(u, {}).get("path") or (sub == "videos" and not dl_video): continue
+            host = urllib.parse.urlparse(u).hostname or ""
+            if host not in allowed and not any(host.endswith(suf) for suf in CONFIG["media"].get("allowed_suffixes", [])): index[u] = {"error": "host not allowed"}; continue
+            if "ad-thumb/480/" in u: name = u.split("ad-thumb/480/")[-1].replace("/", "_"); name = name if len(name) < 120 else hashlib.sha1(name.encode()).hexdigest()[:16] + "." + name.rsplit(".", 1)[-1]
+            else: name = hashlib.sha1(u.split("?")[0].encode()).hexdigest()[:16] + (".mp4" if sub == "videos" else ".jpg")
             dst = MEDIA / sub / name
             try:
                 resp = requests.get(u, timeout=120); resp.raise_for_status()

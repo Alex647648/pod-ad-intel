@@ -171,7 +171,7 @@ let _resizeT; addEventListener('resize', () => { clearTimeout(_resizeT); _resize
 <div class="adx" data-read lang="zh-CN">
   <header id="top">
     <h1>POD对标品牌广告素材浏览看板</h1>
-    <p class="lead" id="takeaway">素材库共 <b data-draw="h-n" data-source="kpi" data-field="n" data-row="0" class="dash-skeleton">—</b> 组广告，来自 <b data-draw="h-b" data-source="kpi" data-field="brands" data-row="0" class="dash-skeleton">—</b> 个品牌。视频占 <b data-draw="h-v" data-source="kpi" data-field="video_share" data-row="0" class="dash-skeleton">—</b>%，最常见的心理机制是“<b data-draw="h-m" data-source="kpi" data-field="top_mech" data-row="0" class="dash-skeleton">—</b>”。下方信息流按 Facebook 广告卡片版式还原每条素材：主页、正文、素材区、标题、CTA 和落地域名。有 <b data-draw="h-media" data-source="kpi" data-field="with_media" data-row="0" class="dash-skeleton">—</b> 条带原始缩略图，其中 <b data-draw="h-video" data-source="kpi" data-field="with_video" data-row="0" class="dash-skeleton">—</b> 条可在卡片内直接播放视频（点击播放后才开始加载，滚出视野自动暂停）；没有媒体的用形式标签和画面描述代替。</p>
+    <p class="lead" id="takeaway">素材库共 <b data-draw="h-n" data-source="kpi" data-field="n" data-row="0" class="dash-skeleton">—</b> 组广告，来自 <b data-draw="h-b" data-source="kpi" data-field="brands" data-row="0" class="dash-skeleton">—</b> 个品牌。视频占 <b data-draw="h-v" data-source="kpi" data-field="video_share" data-row="0" class="dash-skeleton">—</b>%，最常见的心理机制是“<b data-draw="h-m" data-source="kpi" data-field="top_mech" data-row="0" class="dash-skeleton">—</b>”。下方信息流按 Facebook 广告卡片版式还原每条素材：主页、正文、素材区、标题、CTA 和落地域名。有 <b data-draw="h-media" data-source="kpi" data-field="with_media" data-row="0" class="dash-skeleton">—</b> 条带原始缩略图，其中 <b data-draw="h-video" data-source="kpi" data-field="with_video" data-row="0" class="dash-skeleton">—</b> 条可在卡片内直接播放视频（点击播放后才开始加载，滚出视野自动暂停）；没有媒体的用形式标签和画面描述代替（主要是 Motion 库来源，该库只提供分镜摘要）。</p>
   </header>
 
   <section class="kpis" id="kpis">
@@ -540,7 +540,7 @@ dash.calc('brand_mech', { title: '品牌主打机制', description: '每个品�
       }
     } else {
       const ic = document.createElement('div'); ic.className = 'ic'; ic.textContent = a['形式大类'] === '视频' ? '▶' : (a['形式大类'] === '目录' ? '⊞' : '▣'); md.append(ic);
-      const nm = document.createElement('span'); nm.className = 'nomedia'; nm.textContent = '无原始媒体 · ' + (a['来源库'] && a['来源库'] !== '—' ? a['来源库'] + ' 分镜摘要' : '仅文案与画面描述'); md.append(nm);
+      const nm = document.createElement('span'); nm.className = 'nomedia'; nm.textContent = '无原始媒体 · ' + (/Motion/.test(a['来源库'] || '') ? 'Motion 库只提供分镜摘要' : /AdManage/.test(a['来源库'] || '') ? 'AdManage 文案/标题汇总条目，非单条素材' : '仅文案与画面描述'); md.append(nm);
       if (a['画面或故事线'] && a['画面或故事线'] !== '—') { const sc = document.createElement('div'); sc.className = 'sc'; sc.textContent = a['画面或故事线']; md.append(sc); }
       if (a['关键台词'] && a['关键台词'] !== '—' && a['关键台词'] !== body) { const ql = document.createElement('div'); ql.className = 'ql'; ql.textContent = '“' + a['关键台词'] + '”'; md.append(ql); }
     }

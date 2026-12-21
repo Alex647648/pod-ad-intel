@@ -115,6 +115,7 @@ limits:
 media:
   download_videos: true          # false 则只下载缩略图
   allowed_hosts: [thumbnail2.admanage.ai, files.adscan.ai, media.adscan.ai]
+  allowed_suffixes: [.fbcdn.net]   # Meta 广告库快照媒体（签名链接会过期，每周重新拉取）
 site:
   include_videos: false          # 公开站点默认只放缩略图，视频跳转原文件
   title: "POD对标品牌广告素材浏览看板"

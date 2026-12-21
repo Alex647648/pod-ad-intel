@@ -2332,5 +2332,333 @@
  "https://media.adscan.ai/media/1141354981094099.mp4": {
   "error": "HTTPSConnectionPool(host='media.adscan.ai', port=443): Max retries exceeded with url: /media/1141354981094099.mp4 (Cause",
   "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR09473740910492647425.webp": {
+  "path": "thumbs/google_CR09473740910492647425.webp",
+  "sha256": "91107da5529e69ecc59093991bcb3b22d9c806a9fd39642592ba4f878daa64ff",
+  "bytes": 12738,
+  "fetched": "2026-12-20"
+ },
+ "https://scontent.fbog10-1.fna.fbcdn.net/v/t39.35426-6/825266879_1689644209440947_3236519810672652113_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=L-R48Ag9J78Q7kNvwGkYaBg&_nc_oc=AdpU4CrGfCtdxYpcKqOnWCChVu5ZkW5IUrl5Vom3bUUYqjREwVIUzoTss8_xzqOFF-A&_nc_zt=14&_nc_ht=scontent.fbog10-1.fna&_nc_gid=pugcSAZFaK01Gx2YhQHgcQ&_nc_ss=73389&oh=00_AQXDN96qEqgJt_aa_PaQ2VBsUK7q1elNAs5UOmgFG3UEuA&oe=6B2D3F02": {
+  "error": "HTTPSConnectionPool(host='scontent.fbog10-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/825",
+  "fetched": "2026-12-20"
+ },
+ "https://scontent.fgcm2-1.fna.fbcdn.net/v/t39.35426-6/901418975_1681016193694485_209468963333650862_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=fEpiWT8qJ8oQ7kNvwH1-_qn&_nc_oc=AdpxDjSAr3DIzMTc-og4MgSZTW8BQc0UwUpjDIWlYy8IEwzYmmyHZCUlskNItRDBctQ&_nc_zt=14&_nc_ht=scontent.fgcm2-1.fna&_nc_gid=VfPAotRKzELSfw1mABSvZQ&_nc_ss=73389&oh=00_AQXMsRyFFitQXtSOCdNjHpwS1pEUQcFhU7IPL_tXnMQ9Yg&oe=6B2D3BC6": {
+  "error": "HTTPSConnectionPool(host='scontent.fgcm2-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/9014",
+  "fetched": "2026-12-20"
+ },
+ "https://video.fgcm2-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNMWcyJ60hTOFx1Fa96S_Eb_DJ8lMI7ULdundnpN8W144IkWW7qgiEErQWtKaL-syZzYSjjb59BDfrPo4WG6RFsB6dpmyZ_bJ1nGloKOLoHGw.mp4?_nc_cat=104&_nc_oc=AdoZh0-XLLu507zGkBG0BJJyZgyTPdGGs9YZGd8hu0lgOc9WOPVzTSSYtqIUEqBwjug&_nc_sid=b66105&_nc_ht=video.fgcm2-1.fna.fbcdn.net&_nc_ohc=Bfpoci1PbOYQ7kNvwHsyfId&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI2MDE4MTYyMDE2OTM0NCwiYXNzZXRfYWdlX2RheXMiOjEyMjEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=e8543c4d7ec44a87&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wQTQ1MzlCMEY4MjA4MUNBOEFCNDdEQUQ5ODRDQzc4MV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfZXBoZW1lcmFsLzVFNEM1MjM3MzlGMkZDNjg5MUZGNTQ3MDQ1NEZFRkE4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaA6uCQyKh2FQIoAkMzLBdAJjMzMzMzMxgZZGFzaF9oMjY0LWJhc2ljLWdlbjJfNzIwcBEAdQBltp4BAA&_nc_gid=VfPAotRKzELSfw1mABSvZQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8QSCFvltEhuK_WlecAbEXa2zhDB8lumJfiZSwGL8BUFAOdnGGS_uRJIdHStwiCEV86rMM4_443wDGB3beZ3N0hF9jDn3RgMuaNDbsj9Gjl7ijuYLmHQCa2mGgA&oh=00_AQU3AEUd7zPt3VCyshk2TkclOyopqEfbeRy6w65UprY-rA&oe=6B2D3BE4": {
+  "error": "HTTPSConnectionPool(host='video.fgcm2-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /o1/v/t2/f2/m366/AQNMW",
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR16980506388486684673.webp": {
+  "path": "thumbs/google_CR16980506388486684673.webp",
+  "sha256": "447752fd159272cdb7f56ce74f759168a718222f6fc472d2b44fac11a26cd98e",
+  "bytes": 6520,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR08431286505904799745.webp": {
+  "path": "thumbs/google_CR08431286505904799745.webp",
+  "sha256": "35b3993651298e9c468daae32cafb85cc21bf52c91cd1845d2dca5adad1c6cf4",
+  "bytes": 11692,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR06171177631308840961.webp": {
+  "path": "thumbs/google_CR06171177631308840961.webp",
+  "sha256": "b3d379f8e974c00624d4b69266385162e03707ed3cd388ac3b6ee7396f7b723c",
+  "bytes": 38148,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR14209880864816365569.webp": {
+  "path": "thumbs/google_CR14209880864816365569.webp",
+  "sha256": "65ea1d7726eac7576f836758624f0330a7491b30c853a217ae265abf641256c3",
+  "bytes": 31136,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR14855627892099907585.webp": {
+  "path": "thumbs/google_CR14855627892099907585.webp",
+  "sha256": "cf64202b4f15149315f0035377209b7e8cc1cb6ec8b9492202df5a5033b7ddde",
+  "bytes": 6072,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR12465505667349741569.webp": {
+  "path": "thumbs/google_CR12465505667349741569.webp",
+  "sha256": "22db3c79dc9461dcdf7b16de8671c512d10cc316830996acefa6848da64bb5fa",
+  "bytes": 6132,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR13741713211755855873.webp": {
+  "path": "thumbs/google_CR13741713211755855873.webp",
+  "sha256": "771882a690269bc4bf68d01d443f60b76c611cdc01f44c7437acc94e1246d66e",
+  "bytes": 31382,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR08459447695931604993.webp": {
+  "path": "thumbs/google_CR08459447695931604993.webp",
+  "sha256": "a7070fdd842a098a3f8c3d6f2f8a75fe600c82eec6a8ce8fd90bcbdf4018b148",
+  "bytes": 15330,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR13003050957934690305.webp": {
+  "path": "thumbs/google_CR13003050957934690305.webp",
+  "sha256": "39648f2fe68a4ae596ca9e9f85107c90b42200a51e436f10d491016166c0b4a2",
+  "bytes": 23756,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR05594128872212791297.webp": {
+  "path": "thumbs/google_CR05594128872212791297.webp",
+  "sha256": "0c8a840a1fc00b731ef18898e65064becb65eb74382fd809a4eb7445f2d998f9",
+  "bytes": 11868,
+  "fetched": "2026-12-20"
+ },
+ "https://scontent-ber1-1.xx.fbcdn.net/v/t39.35426-6/863389924_1072825478913432_4776193867842395647_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=DOR3l2dxWF0Q7kNvwFFMA4n&_nc_oc=AdrNIGHkO6Axo87FQwRNu0hA9xVMSf1nVIGpYxT8c9V2MXGKVzh1YRPcaTS4GS3QcFU&_nc_zt=14&_nc_ht=scontent-ber1-1.xx&_nc_gid=Kf9AqTvhsAxMcwXBGJM_WA&_nc_ss=73389&oh=00_AQU8PiTJVjp9LqwMRsH4WMUadOwscfOYCXhwdrK2iajXFg&oe=6B2D4824": {
+  "error": "HTTPSConnectionPool(host='scontent-ber1-1.xx.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/863389",
+  "fetched": "2026-12-20"
+ },
+ "https://scontent.fmvd2-1.fna.fbcdn.net/v/t39.35426-6/926502692_1690597362651389_6193265196980311752_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=q21XFuXGQfUQ7kNvwFYLuPQ&_nc_oc=AdqrrOcjWpULR0jH2yB_9JDq1tvfvV493yuaH3UNaQJs4-tmXiI5_WcY2S5659Q1VuyskCLTwhT-MYPqLmW8VW64&_nc_zt=14&_nc_ht=scontent.fmvd2-1.fna&_nc_gid=M-uTkI5hs3HStO5nJGyluA&_nc_ss=73389&oh=00_AQWftWlJJlpNvO2hQuPyzpwexpTFo7ys5LnLrlGTqL0z5A&oe=6B2D4B4B": {
+  "error": "HTTPSConnectionPool(host='scontent.fmvd2-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/9265",
+  "fetched": "2026-12-20"
+ },
+ "https://video.fmvd4-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQObpjSmNai154MWA17ybauDbFORe6osZluD2C5ZhgHfkCP1Z-_vfyDjoEg7KgokNVDnAxqFIRlfv6zrS_EMwp-Yh_PVU43tEMcSuDY9Ix8gNA.mp4?_nc_cat=103&_nc_oc=AdptKFW1Gq0rS_rOQgubJOMAF-Kq4mIPlcENp-WAnSb023ejeVecUQbnKdT7tFxj8XT2GCuyc_Byl5Fn8MXaMj-L&_nc_sid=b66105&_nc_ht=video.fmvd4-1.fna.fbcdn.net&_nc_ohc=cFqhIlJybPkQ7kNvwHZ2pUk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIxOTYzOTM5MDc5NTg4NzUsImFzc2V0X2FnZV9kYXlzIjoyNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=58b309ba18523428&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC83MDBERjEzRTBBMkE0MURCODQ3MkVFRjAyNjI2Nzc0RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0FDOEI2NDdBMTNBQjRCM0FBMDZBMDgyRDVCMzYxMEU1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa20d3q-ebmBxUCKAJDMywXQD0AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=M-uTkI5hs3HStO5nJGyluA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2ympiDG-IsSJrxZMt3t60_1HErTG_oSqMKYXolgGudpynxlu2SiHbN9zim8z4I7bQurHFWCitI-5mz-UFc5e8DJSbrJ-dIUEQ2jxKc74QrYenHhCVdXPedYNzU&oh=00_AQVM43GEDWADifFLb-hBsuGbP7OuauVHmesCXQAIOlqwVg&oe=6B2D5A99": {
+  "error": "HTTPSConnectionPool(host='video.fmvd4-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /o1/v/t2/f2/m366/AQObp",
+  "fetched": "2026-12-20"
+ },
+ "https://scontent.fmvd2-2.fna.fbcdn.net/v/t39.35426-6/929463630_1690375592743374_5668487215633572857_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Dkn-F6lzmeUQ7kNvwHwfqIB&_nc_oc=AdowR7xb_gh3u_ERYBvfs1xMI1jEuXJ4PC99KStMm5RFGewcoSfdSvB0eygbe05HY-9yab2Hisfl_g2TfBFPE_ID&_nc_zt=14&_nc_ht=scontent.fmvd2-2.fna&_nc_gid=M-uTkI5hs3HStO5nJGyluA&_nc_ss=73389&oh=00_AQV0kyI6l4Lypnd3QxQSD2AKNCC0V2u6u7fbPbwI8ZlY3Q&oe=6B2D2A0B": {
+  "error": "HTTPSConnectionPool(host='scontent.fmvd2-2.fna.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/9294",
+  "fetched": "2026-12-20"
+ },
+ "https://video.fmvd3-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQOn853NmSaoLIHKL2R2cEYwCsCsj9nbUBQVFerbzE_CE-nkp0M4UKKXAgLDmO0yf11vn3xf62veP0MX3mcp059EX8_RBOhlDFdOdet_15Rr5A.mp4?_nc_cat=101&_nc_oc=AdrfPWF7Z3dVVwmBtz7xivu_fHT0DSLjIRE5fhbLd3m6jXUwhgPnn1sBkQQEXeD2BjSNiHGewkc-a7zQOPyW3NuR&_nc_sid=b66105&_nc_ht=video.fmvd3-1.fna.fbcdn.net&_nc_ohc=2bHX6TA_gA8Q7kNvwH1WhZf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2OTMwODYxMzU2NzM1NTUsImFzc2V0X2FnZV9kYXlzIjoyNiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=8502292b2d65671e&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DQjVEOUZBNzhGQ0I0OEY1OTJENUFBQTE4QUJGQ0NFN19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQyMkFEQkFENEQxMzQ5REE5Qzg0NTRBNUZCNzAzOEJBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACami4fbyvaBBhUCKAJDMywXQC4AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=M-uTkI5hs3HStO5nJGyluA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3nj4-PAE3cgNxYzLh6pyzWKp6QrnsvC6UXPRB1VY8d--lkGnv89i32SU-iC2zlCrjrmFbsWUim-zvqx5PtCGpLojkveLzl-PBkUFEqE9gjk8a04QLZNbX1Dim0&oh=00_AQUQYQWkmZ-vmr1BBTB8l589nlnLFCeM0-UNMXxLUYHeJA&oe=6B2D438B": {
+  "error": "HTTPSConnectionPool(host='video.fmvd3-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /o1/v/t2/f2/m366/AQOn8",
+  "fetched": "2026-12-20"
+ },
+ "https://scontent-baq1-1.xx.fbcdn.net/v/t39.35426-6/637494444_2088295688616341_1931092343442240620_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=kjME2tBuuPcQ7kNvwF9b_oo&_nc_oc=AdrhvzkvjeQ2onKzKkfpdGXWJMzHDcdRaES-C8xsUHV0XNFad6JA-u5JhuCB2uUDsrs&_nc_zt=14&_nc_ht=scontent-baq1-1.xx&_nc_gid=dErNXGXjOcGrOpbGTsTFUg&_nc_ss=73389&oh=00_AQXMAjESm-eDFHTtrDxpKpcx3HH1ff1LNdxeiXVnEYlKTQ&oe=6B2D24A8": {
+  "error": "HTTPSConnectionPool(host='scontent-baq1-1.xx.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/637494",
+  "fetched": "2026-12-20"
+ },
+ "https://scontent.fsjk2-1.fna.fbcdn.net/v/t39.35426-6/453148168_1164631741440026_9113240637966787506_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=AInACCGobQMQ7kNvwH6dNJE&_nc_oc=AdokIphLPnii0qRMDJilsUmGVFCrerEzYm6COYAMDrRrPHHbwrTEqzeh23BjJzrOw3o&_nc_zt=14&_nc_ht=scontent.fsjk2-1.fna&_nc_gid=JWewchrMysliyD4LvN5-zA&_nc_ss=73389&oh=00_AQUt-8a4vwi9f6FJf95Pn48y1l-A8YB-8TD8i-atAUoEzw&oe=6B2D48C4": {
+  "error": "HTTPSConnectionPool(host='scontent.fsjk2-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/4531",
+  "fetched": "2026-12-20"
+ },
+ "https://scontent.fgcm2-1.fna.fbcdn.net/v/t39.35426-6/584545356_874712998346580_3253520702362715809_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=SR14vU217KAQ7kNvwGIoPFb&_nc_oc=AdqJ2Ns8Bvws1bLMkIPvtTDsvcdamgXp-L4E5ns3o1N5fHWBsWQGjizbEWgPTmkofxk&_nc_zt=14&_nc_ht=scontent.fgcm2-1.fna&_nc_gid=HinDRpE416NcNZ9t7zPzcw&_nc_ss=73389&oh=00_AQU-fs1NDFwtq0FGDXql0kWj7r1Q-1nGtaOiAQEXCJEnOg&oe=6B2D3765": {
+  "error": "HTTPSConnectionPool(host='scontent.fgcm2-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/5845",
+  "fetched": "2026-12-20"
+ },
+ "https://scontent.fgcm2-1.fna.fbcdn.net/v/t39.35426-6/547800557_2375315636216987_1340299488761627662_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-5081IyZCfYQ7kNvwEhoYA1&_nc_oc=Adr9gw45FnvaIHi88NirozREZHzIEBVLljPjgYT61ASu7z7xnP7P_IZMIz9rNCAcFes&_nc_zt=14&_nc_ht=scontent.fgcm2-1.fna&_nc_gid=HinDRpE416NcNZ9t7zPzcw&_nc_ss=73389&oh=00_AQX_rVa9VJLbtIcYuxynDafxgu5a-AcpmRIF1b_697WctA&oe=6B2D4513": {
+  "error": "HTTPSConnectionPool(host='scontent.fgcm2-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/5478",
+  "fetched": "2026-12-20"
+ },
+ "https://scontent.flim2-1.fna.fbcdn.net/v/t39.35426-6/439090710_443430981693956_3107815125740229890_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=8STrskIWOa0Q7kNvwF9kIXV&_nc_oc=AdoU3CT0KVqqV0akckFpbJ-ZlnDNqpI6G5Ojvc45twcIHDhoKcmwLpToynV_0s5Apoo&_nc_zt=14&_nc_ht=scontent.flim2-1.fna&_nc_gid=Tm0d9Fa-ZFjQ6xcIMKJ1jw&_nc_ss=73389&oh=00_AQVfg4vknM9g1jgv0zCSoi0yzRtKqtqi7z0_2qo7AkZlqQ&oe=6B2D500C": {
+  "error": "HTTPSConnectionPool(host='scontent.flim2-1.fna.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/4390",
+  "fetched": "2026-12-20"
+ },
+ "https://video.flim2-5.fna.fbcdn.net/o1/v/t2/f2/m412/AQPd1HYISpHHJt6c1EvjU_gu6I5jXW3vGXuSYB81IbgxeBMyl7nozlaQzd0xSOQzina0NMbZ9CYcP_-lcysoaH4.mp4?_nc_cat=100&_nc_oc=Adr4mpECHS_X-6ml1816I3_lKOYcnjHLBtCmfQEGQSC9MgiZxX0dmH_bn6HbcHg7vvE&_nc_sid=ef5aa3&_nc_ht=video.flim2-5.fna.fbcdn.net&_nc_ohc=3VZQQ1Rs3fMQ7kNvwFytKmO&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmFzaWNfaHEyX2hkX3Byb2dyZXNzaXZlIiwieHB2X2Fzc2V0X2lkIjoxMjMwNTE3MTc4ODM1NjI2LCJhc3NldF9hZ2VfZGF5cyI6NDE3LCJ2aV91c2VjYXNlX2lkIjoxMDY4MCwiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=Tm0d9Fa-ZFjQ6xcIMKJ1jw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=U4UtVrLCVk6XF3YkYo2062JcE50P4Nvr2eeV8RDCT8WnchvzstBoOLKc2y8YYcr69rfnHjrf1wzsp8E_Q5VUB5FH1Gj5x7lqWpYre0u9giociMdlYKzgQCy-mls&oh=00_AQV7Qe4R_kqnS5iHLVUvOZghoTRO9JY1l661YbK6KMiuQg&oe=6B2D518E": {
+  "error": "HTTPSConnectionPool(host='video.flim2-5.fna.fbcdn.net', port=443): Max retries exceeded with url: /o1/v/t2/f2/m412/AQPd1",
+  "fetched": "2026-12-20"
+ },
+ "https://scontent-ber1-1.xx.fbcdn.net/v/t39.35426-6/668794046_1281650459972394_833886047690244557_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=aRg-vqAcR2MQ7kNvwGdmE2o&_nc_oc=AdqECkqv8urVpErjDSfDW0znz6r0BeWAUJHBOVdJP8jdGFdnKe39q1_RBH8WUEey0Oc&_nc_zt=14&_nc_ht=scontent-ber1-1.xx&_nc_gid=R_bd9LiVpOBTW8XhamVgsg&_nc_ss=73389&oh=00_AQVzX1r2cXVhVHEVtHcgn4trvghFPbtdMiN8aoKxup4v9Q&oe=6B2D4B55": {
+  "error": "HTTPSConnectionPool(host='scontent-ber1-1.xx.fbcdn.net', port=443): Max retries exceeded with url: /v/t39.35426-6/668794",
+  "fetched": "2026-12-20"
+ },
+ "https://video-ber1-1.xx.fbcdn.net/o1/v/t2/f2/m366/AQPOB0YTECbx7E55gb8arS3pQSRzQwG-myYgrNmQzAkLT_J2I_8RELhM-jYqHmTTh5Hk1kR_CL70YTyO1Yk08sX740HqnN6dIIp86UvApSmHwA.mp4?_nc_cat=106&_nc_sid=b66105&_nc_ht=video-ber1-1.xx.fbcdn.net&_nc_ohc=SPuUR2-8HywQ7kNvwGW7V-P&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI4MjI1ODUzOTE0MjY2OTcsImFzc2V0X2FnZV9kYXlzIjoyNjMsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=62dbca4e7bfbf683&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9CMTRBMDZBQTMwM0IzNjZFOThGRUQ4MEIzOThDNjQ5Ql9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZBNEZFQjE1N0IyNTQzNDYyRTAwNDczQjNGRjE0NEFEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaSstX5i8iDChUCKAJDMywXQDX1P3ztkWgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=R_bd9LiVpOBTW8XhamVgsg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3PeCa6ZB9ZFKguANOYVCT-3aJCX1m6vN5mK2C6qk7K3FlX4d1X-U_Rpu4mi-OoznCagMkNUvEGvb7Vcfyykvfmtjjv_hC_I1FJWtxhZKL4W4UotfmWOqISaelA&oh=00_AQWrAXNaXNydffVbcpqTJmD7xLvnMNQx0y0-RWmdJxo7Jg&oe=6B2D49D2": {
+  "error": "HTTPSConnectionPool(host='video-ber1-1.xx.fbcdn.net', port=443): Max retries exceeded with url: /o1/v/t2/f2/m366/AQPOB0Y",
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR07867322227237060609.webp": {
+  "path": "thumbs/google_CR07867322227237060609.webp",
+  "sha256": "c64abdc420b11d33617d884a7bee1f7c1b59984c7fd1ee6fad8a5dbecf84f231",
+  "bytes": 16000,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR17185601668260036609.webp": {
+  "path": "thumbs/google_CR17185601668260036609.webp",
+  "sha256": "c3863759ee12bf59b957a1b015b7d63758b8678de8f68f907f774c521181eb40",
+  "bytes": 12262,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR09002037777793024001.webp": {
+  "path": "thumbs/google_CR09002037777793024001.webp",
+  "sha256": "7426d3cb37acb2cce397edda4ab11d5f92285be4345eb335c93fde9455ebfaf5",
+  "bytes": 13888,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR00717991718686818305.webp": {
+  "path": "thumbs/google_CR00717991718686818305.webp",
+  "sha256": "8b4f613ca45ea6aab737d88eedeca82dc5649deeb89de2c557bfa1ab5293b685",
+  "bytes": 12632,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR13510772124465233921.webp": {
+  "path": "thumbs/google_CR13510772124465233921.webp",
+  "sha256": "5a08a7e12ec02fa12911c60e0d47e88769eb0d8f54dc9693909d90273930ff60",
+  "bytes": 2366,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR02609476701456957441.webp": {
+  "path": "thumbs/google_CR02609476701456957441.webp",
+  "sha256": "59f80c3c1ad7a2ef48ed35b173496bf5d3fb3b5e9b063cce71e4a9fd5aad1685",
+  "bytes": 17408,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/google/CR12609970044856696833.webp": {
+  "path": "thumbs/google_CR12609970044856696833.webp",
+  "sha256": "804b973654b11aecf1cae09682a658a669ed08de53d1e417405f13d319239531",
+  "bytes": 13820,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media/thumb-8407026-1797321600484.jpg": {
+  "path": "thumbs/media_thumb-8407026-1797321600484.jpg",
+  "sha256": "b86aefe7a8cf7fcad0273f535592a535bc27476e76c0f7bcd874250ffab56897",
+  "bytes": 11154,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media/thumb-8407019-1797321595322.jpg": {
+  "path": "thumbs/media_thumb-8407019-1797321595322.jpg",
+  "sha256": "5d6286ad0b19585c096f47c3db3e864b02bdc1e7d24845e63e062e583ba8eb28",
+  "bytes": 29140,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media/thumb-8407028-1797321600668.jpg": {
+  "path": "thumbs/media_thumb-8407028-1797321600668.jpg",
+  "sha256": "a01a0b0d493d28d368648325270b48b8731696fd68e85c1ef6129257b280700f",
+  "bytes": 31340,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media/thumb-8517765-1797511539295.jpg": {
+  "path": "thumbs/media_thumb-8517765-1797511539295.jpg",
+  "sha256": "ea7041e4941824b016c0c526293c8430f027953c8577e32c82fcfaeb57f7f5e6",
+  "bytes": 18202,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media/thumb-8517784-1797511543810.jpg": {
+  "path": "thumbs/media_thumb-8517784-1797511543810.jpg",
+  "sha256": "86f4a460c13018ea5098baf2cffabcc3d74530e5fbfd743025ddb4525e802fe8",
+  "bytes": 23544,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/pinterest/4610700945398814336.webp": {
+  "path": "thumbs/pinterest_4610700945398814336.webp",
+  "sha256": "d79b649a27ea48dcf699c26c068a2e94f917283485ca3d6185aa934ca69b17a6",
+  "bytes": 29748,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media/thumb-7653204-1796080782707.jpg": {
+  "path": "thumbs/media_thumb-7653204-1796080782707.jpg",
+  "sha256": "67d9807a86874d564ea9af3c4d06a3297d37a8a574ab9fbb92f7ba21f7dfeffa",
+  "bytes": 14470,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media-adscan/media/25773874288928394.jpg": {
+  "path": "thumbs/media-adscan_media_25773874288928394.jpg",
+  "sha256": "336f4601fdf2e6b6477945fb14120bda5de982759c223ef3ac692163468efd70",
+  "bytes": 15656,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media-adscan/media/806685605432817.jpg": {
+  "path": "thumbs/media-adscan_media_806685605432817.jpg",
+  "sha256": "a49b29db2622ef1c4c04b3d4b4f3482a57b2b2d37adb3d8a38661e22ff8fafc4",
+  "bytes": 20958,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media-adscan/media/881008008000148.jpg": {
+  "path": "thumbs/media-adscan_media_881008008000148.jpg",
+  "sha256": "ba1819c3eb518ad096e3f3a2e41888c6915b7657cacbd203e28690424b07a7d9",
+  "bytes": 24092,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media-adscan/media/1256839803145791-thumb.jpg": {
+  "path": "thumbs/media-adscan_media_1256839803145791-thumb.jpg",
+  "sha256": "310ecd3977f0b349444adcbfb154e26fc8a267b914cfde17a56b17980f19f9b2",
+  "bytes": 19280,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media-adscan/media/1243446337708555.jpg": {
+  "path": "thumbs/media-adscan_media_1243446337708555.jpg",
+  "sha256": "712d325c18db025612f3c116f26c0640548b6d4acdbab468898e247a7037561d",
+  "bytes": 20602,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media-adscan/media/1179493061043624.jpg": {
+  "path": "thumbs/media-adscan_media_1179493061043624.jpg",
+  "sha256": "3e267e69837afeb88eae29287ab29243847721fc122b061a430b65fbe16663ed",
+  "bytes": 11366,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media-adscan/media/1278740910402818-thumb.jpg": {
+  "path": "thumbs/media-adscan_media_1278740910402818-thumb.jpg",
+  "sha256": "4d66b6a7f32fff27f90124e200e7b3a9d4748bd1583582a235335212c9e9dd36",
+  "bytes": 24252,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media-adscan/media/34002610402686817-thumb.jpg": {
+  "path": "thumbs/media-adscan_media_34002610402686817-thumb.jpg",
+  "sha256": "8a033de87e430107dbc7e8f541a2dfca5c2ce9f9adb61ef82f03e9fd8b8ac725",
+  "bytes": 18036,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/pinterest/388857749100672691.webp": {
+  "path": "thumbs/pinterest_388857749100672691.webp",
+  "sha256": "ceb2d2e390ecba2816fb227ed73ca2e0669fefb091c0d1da00b477f9eb610b03",
+  "bytes": 33548,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media/thumb-7695056-1796149743835.jpg": {
+  "path": "thumbs/media_thumb-7695056-1796149743835.jpg",
+  "sha256": "49e7af1571e97589dfb54a114041376b4069a3bf83c838c5ba9614474603450b",
+  "bytes": 9944,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media-adscan/media/1253088156784589-3.jpg": {
+  "path": "thumbs/media-adscan_media_1253088156784589-3.jpg",
+  "sha256": "6c7f68702ca76cb0f8bf7fecf685d16d368e853937fa51ef6499142f028c1d19",
+  "bytes": 25720,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media/thumb-6370691-1794516643480.jpg": {
+  "path": "thumbs/media_thumb-6370691-1794516643480.jpg",
+  "sha256": "258db7e72de3dc3f61404d38f36e6a061f4d82c1075949a6cbcc0875d4d2871e",
+  "bytes": 59770,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/102286709170123/1397320481901425.jpg": {
+  "path": "thumbs/102286709170123_1397320481901425.jpg",
+  "sha256": "bc41d83437ff3fdf2266a6fa7ad1c286d228476a270d1fbe45d7d53aafd889d0",
+  "bytes": 42554,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/102286709170123/1369511367539352-thumb.jpg": {
+  "path": "thumbs/102286709170123_1369511367539352-thumb.jpg",
+  "sha256": "8f225e7caa4554edde192de8295a85f72715e13d8fc881e903d8e4bb01e103bd",
+  "bytes": 40632,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/102286709170123/1618945066188101-thumb.jpg": {
+  "path": "thumbs/102286709170123_1618945066188101-thumb.jpg",
+  "sha256": "0a530bb80ef6e6bf702ca12b509b7a67917e16d714540e967a89955c3198ce9a",
+  "bytes": 19072,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media/thumb-8307054-1797141462424.jpg": {
+  "path": "thumbs/media_thumb-8307054-1797141462424.jpg",
+  "sha256": "3e27e7139a0ffffcdb3b924ee31e6172ffd56c5d7d20de24a08e0d8d5d340e9c",
+  "bytes": 23418,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media/thumb-7363858-1795702386169.jpg": {
+  "path": "thumbs/media_thumb-7363858-1795702386169.jpg",
+  "sha256": "86c119581c4590f0be3e820586a9cfc10f7773131712bc8ffc7cd1d13aaa15e4",
+  "bytes": 22060,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media/thumb-8307058-1797141466967.jpg": {
+  "path": "thumbs/media_thumb-8307058-1797141466967.jpg",
+  "sha256": "bfe6bf7ce3ff2107d66855da488d5703b9ef1b736ed889a705c0efa3087f5d68",
+  "bytes": 43912,
+  "fetched": "2026-12-20"
+ },
+ "https://thumbnail2.admanage.ai/ad-thumb/480/media/thumb-8307059-1797141465030.jpg": {
+  "path": "thumbs/media_thumb-8307059-1797141465030.jpg",
+  "sha256": "98abb7e57dd24fef12f7aef331ad39188b70c036c172a88361f7196e53c3eca9",
+  "bytes": 31930,
+  "fetched": "2026-12-20"
  }
 }

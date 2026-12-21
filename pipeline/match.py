@@ -44,6 +44,18 @@ def meta_body(a):
         except Exception: pass
     return (b.get("text") if isinstance(b, dict) else b) or ""
 
+def meta_media(a):
+    """(thumb_url, video_url) from a Meta Ad Library snapshot: videos > images > first card."""
+    s = a.get("snapshot", {}) or {}
+    for v in (s.get("videos") or []):
+        if v.get("video_hd_url") or v.get("video_sd_url"): return v.get("video_preview_image_url") or "", v.get("video_hd_url") or v.get("video_sd_url") or ""
+    for im in (s.get("images") or []):
+        if im.get("original_image_url") or im.get("resized_image_url"): return im.get("original_image_url") or im.get("resized_image_url"), ""
+    for c in (s.get("cards") or []):
+        if c.get("video_hd_url") or c.get("video_sd_url"): return c.get("video_preview_image_url") or "", c.get("video_hd_url") or c.get("video_sd_url")
+        if c.get("original_image_url") or c.get("resized_image_url"): return c.get("original_image_url") or c.get("resized_image_url"), ""
+    return "", ""
+
 def meta_link(a):
     u = a.get("snapshot", {}).get("link_url") or ""
     return u if isinstance(u, str) and u.startswith("http") else ""
@@ -89,6 +101,15 @@ def main():
             dom = doms.get(r["品牌"], ""); m1 = re.search(r'https?://[\w\.-]+/[\w\-/\.\?=&%]+', r["文案摘录（原文）"] or "")
             if m1: r["落地页URL"], r["链接类型"] = m1.group(0).rstrip('.)'), "文案内链接"
             elif dom: r["落地页URL"], r["链接类型"] = "https://" + dom, "品牌主页（未匹配到单条）"
+    # media fallback: rows without AdManage media but matched to a Meta record get the snapshot's preview/video (signed CDN urls, refreshed weekly)
+    filled = 0
+    for r in rows.values():
+        if r.get("缩略图原址") or r.get("视频原址"): continue
+        mid = re.search(r'id=(\d+)', r.get("Meta广告库") or "")
+        if mid and mid.group(1) in byid:
+            mt, mv = meta_media(byid[mid.group(1)])
+            if mt or mv: r["缩略图原址"], r["视频原址"] = mt, mv; filled += 1
+    print("meta media fallback", filled)
     out = sorted(rows.values(), key=lambda r: (r["品牌"], -(int(r["天数数值"]) if r.get("天数数值") else 0)))
     for i, r in enumerate(out, 1): r["id"] = r.get("id") or f"ad{i:03d}"
     with open(ENR / "ads.csv", "w", newline="", encoding="utf-8") as f:
